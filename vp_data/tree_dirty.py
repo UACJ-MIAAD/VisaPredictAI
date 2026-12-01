@@ -75,19 +75,35 @@ def tree_dirty(scope: Scope = Scope.ALL, root: Path | None = None) -> bool | Non
 
 
 def dirty_paths(scope: Scope = Scope.ALL, root: Path | None = None) -> list[str] | None:
-    """Las rutas sin commitear de este alcance, ordenadas, o `None` sin git.
+    """Los archivos sin commitear de este alcance, ordenados, o `None` sin git.
 
     Un booleano «sucio» no dice qué estaba sucio: el corte de diciembre de 2026 se selló con
     `worktree_dirty: true` y probar que eran sólo artefactos del propio corte exigió comparar
-    commits a mano. La lista lo deja escrito. En un renombre se registra la ruta nueva.
+    commits a mano. La lista lo deja escrito: archivo por archivo (los directorios sin
+    seguimiento se expanden), con rutas separadas por NUL para no partir ni escapar nombres; en
+    un renombre se registran el origen y el destino.
     """
-    salida = porcelain(scope, root)
-    if salida is None:
+    try:
+        run = subprocess.run(
+            ["git", "status", "--porcelain", "-z", "--untracked-files=all", *scope.pathspec],
+            capture_output=True,
+            cwd=root or REPO_ROOT,
+            check=False,
+        )
+    except OSError:
         return None
-    rutas = []
-    for linea in salida.splitlines():
-        if len(linea) < 4:
+    if run.returncode != 0:
+        return None
+    campos = run.stdout.decode("utf-8", "surrogateescape").split("\0")
+    rutas: set[str] = set()
+    i = 0
+    while i < len(campos):
+        entrada = campos[i]
+        i += 1
+        if len(entrada) < 4:
             continue
-        ruta = linea[3:].split(" -> ")[-1].strip().strip('"')
-        rutas.append(ruta)
-    return sorted(set(rutas))
+        rutas.add(entrada[3:])
+        if entrada[0] in "RC":  # -z: el origen del renombre viene en el campo siguiente
+            rutas.add(campos[i])
+            i += 1
+    return sorted(rutas)

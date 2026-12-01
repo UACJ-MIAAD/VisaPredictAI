@@ -124,6 +124,11 @@ class TestDirtyPaths:
             ["git", "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "x"], cwd=tmp_path, check=True
         )
 
+    def test_names_with_arrows_spaces_and_accents_survive(self, tmp_path) -> None:
+        self._repo(tmp_path)
+        (tmp_path / "a -> b ñ.txt").write_text("x\n")
+        assert dirty_paths(Scope.ALL, root=tmp_path) == ["a -> b ñ.txt"]
+
     def test_a_clean_tree_lists_nothing(self, tmp_path) -> None:
         self._repo(tmp_path)
         assert dirty_paths(Scope.ALL, root=tmp_path) == []
@@ -134,7 +139,7 @@ class TestDirtyPaths:
         (tmp_path / "reports").mkdir()
         (tmp_path / "reports" / "new.json").write_text("{}\n")
         subprocess.run(["git", "mv", "old.md", "new.md"], cwd=tmp_path, check=True)
-        assert dirty_paths(Scope.ALL, root=tmp_path) == ["a.py", "new.md", "reports/"]
+        assert dirty_paths(Scope.ALL, root=tmp_path) == ["a.py", "new.md", "old.md", "reports/new.json"]
 
     def test_without_git_it_says_it_does_not_know(self, tmp_path) -> None:
         assert dirty_paths(Scope.ALL, root=tmp_path / "missing") is None
