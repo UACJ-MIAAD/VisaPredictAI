@@ -224,6 +224,7 @@ def build(root: Path = ROOT, card_renderer: Callable[[str], str] | None = None) 
 
     from vp_data.tracking import pipeline_run_id  # C3: enlaza el corte con el run que lo produjo
 
+    dirty = ledger.dirty_paths(ledger.Scope.ALL, root=ledger.ROOT)
     return {
         "schema_version": SCHEMA_VERSION,
         "release_id": release_id,
@@ -234,7 +235,10 @@ def build(root: Path = ROOT, card_renderer: Callable[[str], str] | None = None) 
         # commitean). La suciedad se registra aparte como worktree_dirty; un manifiesto
         # commiteado con worktree_dirty=true por CODIGO local sucio es rastreable aqui.
         "git_sha": ledger.git_sha().removesuffix("-dirty"),
-        "worktree_dirty": ledger.git_sha().endswith("-dirty"),
+        # Qué estaba sucio, no sólo si lo estaba (fuera del digest: no cambia el release_id). Una
+        # sola lectura del árbol alimenta los dos campos, para que no puedan contradecirse.
+        "worktree_dirty": None if dirty is None else bool(dirty),
+        "worktree_dirty_paths": dirty,
         "panel_vintage": vintage,
         "panel_hash_md5_12": ledger.panel_hash(root / "data" / "processed" / "visa_panel_long.csv"),
         "champion_recipes": {t: r.get("models") for t, r in champions.items()} if champions else {},

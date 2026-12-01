@@ -18,7 +18,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 import sys  # noqa: E402
 
 sys.path.insert(0, str(ROOT))
-from vp_data.tree_dirty import REPO_ROOT, Scope, porcelain, tree_dirty  # noqa: E402
+from vp_data.tree_dirty import REPO_ROOT, Scope, dirty_paths, porcelain, tree_dirty  # noqa: E402
 
 
 class TestTheDefinition:
@@ -110,3 +110,44 @@ class TestTheConsumersUseIt:
         tree = ast.parse(src)
         assert any(isinstance(n, ast.ClassDef) and n.name == "Scope" for n in tree.body)
         assert "reports" in src and "data" in src
+
+
+class TestDirtyPaths:
+    """El manifiesto registra QUÉ estaba sucio, no sólo si lo estaba (pendiente (d), 1-dic-2026)."""
+
+    def _repo(self, tmp_path):
+        subprocess.run(["git", "init", "-q"], cwd=tmp_path, check=True)
+        (tmp_path / "a.py").write_text("x = 1\n")
+        (tmp_path / "old.md").write_text("doc\n")
+        subprocess.run(["git", "add", "-A"], cwd=tmp_path, check=True)
+        subprocess.run(
+            ["git", "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "x"], cwd=tmp_path, check=True
+        )
+
+    def test_names_with_arrows_spaces_and_accents_survive(self, tmp_path) -> None:
+        self._repo(tmp_path)
+        (tmp_path / "a -> b ñ.txt").write_text("x\n")
+        assert dirty_paths(Scope.ALL, root=tmp_path) == ["a -> b ñ.txt"]
+
+    def test_a_clean_tree_lists_nothing(self, tmp_path) -> None:
+        self._repo(tmp_path)
+        assert dirty_paths(Scope.ALL, root=tmp_path) == []
+
+    def test_modified_untracked_and_renamed_paths_are_listed_sorted(self, tmp_path) -> None:
+        self._repo(tmp_path)
+        (tmp_path / "a.py").write_text("x = 2\n")
+        (tmp_path / "reports").mkdir()
+        (tmp_path / "reports" / "new.json").write_text("{}\n")
+        subprocess.run(["git", "mv", "old.md", "new.md"], cwd=tmp_path, check=True)
+        assert dirty_paths(Scope.ALL, root=tmp_path) == ["a.py", "new.md", "old.md", "reports/new.json"]
+
+    def test_without_git_it_says_it_does_not_know(self, tmp_path) -> None:
+        assert dirty_paths(Scope.ALL, root=tmp_path / "missing") is None
+
+    def test_the_release_manifest_records_the_paths(self) -> None:
+        src = (ROOT / "experiments/build_release_manifest.py").read_text(encoding="utf-8")
+        tree = ast.parse(src)
+        keys = {
+            k.value for n in ast.walk(tree) if isinstance(n, ast.Dict) for k in n.keys if isinstance(k, ast.Constant)
+        }
+        assert "worktree_dirty_paths" in keys

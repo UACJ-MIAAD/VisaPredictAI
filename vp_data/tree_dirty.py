@@ -27,7 +27,7 @@ import subprocess
 from enum import Enum
 from pathlib import Path
 
-__all__ = ["Scope", "REPO_ROOT", "porcelain", "tree_dirty"]
+__all__ = ["Scope", "REPO_ROOT", "dirty_paths", "porcelain", "tree_dirty"]
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -72,3 +72,38 @@ def tree_dirty(scope: Scope = Scope.ALL, root: Path | None = None) -> bool | Non
     """
     salida = porcelain(scope, root)
     return None if salida is None else bool(salida.strip())
+
+
+def dirty_paths(scope: Scope = Scope.ALL, root: Path | None = None) -> list[str] | None:
+    """Los archivos sin commitear de este alcance, ordenados, o `None` sin git.
+
+    Un booleano «sucio» no dice qué estaba sucio: el corte de diciembre de 2026 se selló con
+    `worktree_dirty: true` y probar que eran sólo artefactos del propio corte exigió comparar
+    commits a mano. La lista lo deja escrito: archivo por archivo (los directorios sin
+    seguimiento se expanden), con rutas separadas por NUL para no partir ni escapar nombres; en
+    un renombre se registran el origen y el destino.
+    """
+    try:
+        run = subprocess.run(
+            ["git", "status", "--porcelain", "-z", "--untracked-files=all", *scope.pathspec],
+            capture_output=True,
+            cwd=root or REPO_ROOT,
+            check=False,
+        )
+    except OSError:
+        return None
+    if run.returncode != 0:
+        return None
+    campos = run.stdout.decode("utf-8", "surrogateescape").split("\0")
+    rutas: set[str] = set()
+    i = 0
+    while i < len(campos):
+        entrada = campos[i]
+        i += 1
+        if len(entrada) < 4:
+            continue
+        rutas.add(entrada[3:])
+        if {"R", "C"} & set(entrada[:2]):  # -z: el origen del renombre viene en el campo siguiente
+            rutas.add(campos[i])
+            i += 1
+    return sorted(rutas)

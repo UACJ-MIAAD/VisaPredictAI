@@ -39,6 +39,7 @@ from pathlib import Path
 import pandas as pd
 
 from vp_data.tree_dirty import Scope, tree_dirty
+from vp_data.tree_dirty import dirty_paths as dirty_paths  # re-export: build_release_manifest lo usa vía ledger
 
 ROOT = Path(__file__).resolve().parent.parent
 PANEL_CSV = ROOT / "data" / "processed" / "visa_panel_long.csv"
