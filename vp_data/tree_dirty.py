@@ -27,7 +27,7 @@ import subprocess
 from enum import Enum
 from pathlib import Path
 
-__all__ = ["Scope", "REPO_ROOT", "porcelain", "tree_dirty"]
+__all__ = ["Scope", "REPO_ROOT", "dirty_paths", "porcelain", "tree_dirty"]
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -72,3 +72,22 @@ def tree_dirty(scope: Scope = Scope.ALL, root: Path | None = None) -> bool | Non
     """
     salida = porcelain(scope, root)
     return None if salida is None else bool(salida.strip())
+
+
+def dirty_paths(scope: Scope = Scope.ALL, root: Path | None = None) -> list[str] | None:
+    """Las rutas sin commitear de este alcance, ordenadas, o `None` sin git.
+
+    Un booleano «sucio» no dice qué estaba sucio: el corte de diciembre de 2026 se selló con
+    `worktree_dirty: true` y probar que eran sólo artefactos del propio corte exigió comparar
+    commits a mano. La lista lo deja escrito. En un renombre se registra la ruta nueva.
+    """
+    salida = porcelain(scope, root)
+    if salida is None:
+        return None
+    rutas = []
+    for linea in salida.splitlines():
+        if len(linea) < 4:
+            continue
+        ruta = linea[3:].split(" -> ")[-1].strip().strip('"')
+        rutas.append(ruta)
+    return sorted(set(rutas))

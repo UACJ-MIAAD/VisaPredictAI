@@ -34,6 +34,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
+from vp_data.tree_dirty import Scope, dirty_paths  # noqa: E402
 from vp_model import config, ledger  # noqa: E402
 
 log = config.get_logger("release_manifest")
@@ -235,6 +236,8 @@ def build(root: Path = ROOT, card_renderer: Callable[[str], str] | None = None) 
         # commiteado con worktree_dirty=true por CODIGO local sucio es rastreable aqui.
         "git_sha": ledger.git_sha().removesuffix("-dirty"),
         "worktree_dirty": ledger.git_sha().endswith("-dirty"),
+        # Qué estaba sucio, no sólo si lo estaba (fuera del digest: no cambia el release_id).
+        "worktree_dirty_paths": dirty_paths(Scope.ALL, root=ledger.ROOT),
         "panel_vintage": vintage,
         "panel_hash_md5_12": ledger.panel_hash(root / "data" / "processed" / "visa_panel_long.csv"),
         "champion_recipes": {t: r.get("models") for t, r in champions.items()} if champions else {},
