@@ -441,5 +441,6 @@ def test_dirty_paths_stay_out_of_the_digest(tmp_path, monkeypatch) -> None:
     monkeypatch.setattr(brm.ledger, "dirty_paths", lambda scope, root=None: ["docs/x.svg", "reports/y.json"])
     dirty = brm.build(tmp_path)
     assert dirty["worktree_dirty_paths"] == ["docs/x.svg", "reports/y.json"]
+    assert dirty["worktree_dirty"] is True and clean["worktree_dirty"] is False
     assert clean["release_id"] == dirty["release_id"]
     assert clean["identity"]["digest"] == dirty["identity"]["digest"]

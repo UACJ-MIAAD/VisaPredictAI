@@ -103,7 +103,7 @@ def dirty_paths(scope: Scope = Scope.ALL, root: Path | None = None) -> list[str]
         if len(entrada) < 4:
             continue
         rutas.add(entrada[3:])
-        if entrada[0] in "RC":  # -z: el origen del renombre viene en el campo siguiente
+        if {"R", "C"} & set(entrada[:2]):  # -z: el origen del renombre viene en el campo siguiente
             rutas.add(campos[i])
             i += 1
     return sorted(rutas)
