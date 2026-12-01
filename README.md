@@ -255,7 +255,7 @@ Componente de adquisición de datos del proyecto de tesis **"VisaPredict AI"** (
 | | |
 |---|---|
 | **Autor** | Javier Rebull |
-| **Asesor** | Dr. Vicente García Jiménez |
+| **Asesor** | Dr. Vicente García |
 | **Programa** | MIAAD -- UACJ |
 
 ## Licencia
