@@ -436,9 +436,9 @@ def test_absent_manifest_is_governed_by_its_contract_not_by_the_identity_check(t
 def test_dirty_paths_stay_out_of_the_digest(tmp_path, monkeypatch) -> None:
     """worktree_dirty_paths describe el árbol, no el corte: no puede mover el release_id."""
     _seed_tree(tmp_path)
-    monkeypatch.setattr(brm, "dirty_paths", lambda scope, root=None: [])
+    monkeypatch.setattr(brm.ledger, "dirty_paths", lambda scope, root=None: [])
     clean = brm.build(tmp_path)
-    monkeypatch.setattr(brm, "dirty_paths", lambda scope, root=None: ["docs/x.svg", "reports/y.json"])
+    monkeypatch.setattr(brm.ledger, "dirty_paths", lambda scope, root=None: ["docs/x.svg", "reports/y.json"])
     dirty = brm.build(tmp_path)
     assert dirty["worktree_dirty_paths"] == ["docs/x.svg", "reports/y.json"]
     assert clean["release_id"] == dirty["release_id"]
