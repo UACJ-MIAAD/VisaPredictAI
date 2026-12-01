@@ -202,6 +202,9 @@ forbidden:
   - pattern: 'holgura|holgada'
     in: [deliverable, paper, proposal, docs]
     reason: 'el deep NO gana DFF "con holgura"; es ventaja modesta ~11% y frágil'
+  - pattern: 'mejor que un\s+Auto-ARIMA|better than (an?\s+)?(fair\s+)?Auto-ARIMA|le saca un\s+margen'
+    in: [deliverable, paper]
+    reason: 'documental #31 (28-nov-2026): el control Auto-ARIMA tenía tres defectos de selección; la referencia de BiTCN en DFF es el naïve-1, no un margen frente al Auto-ARIMA (deep_dff_margin_pct ya no es cifra de los entregables)'
   - pattern: 'gana en DFF e iguala en FAD'
     in: [deliverable, paper]
     reason: 'frase vieja triunfalista; usar "supera por un margen modesto en DFF"'
@@ -305,10 +308,6 @@ required:
     forms: ['{n_series_structural}\s+series', '{n_series_structural}[^.0-9]{0,15}estructural', '\\factNSeriesStructural']
     in: [deliverable, paper]
     reason: 'el tamaño del panel (194 series) debe figurar'
-  - fact: deep_dff_margin_pct
-    forms: ['{deep_dff_margin_pct}\s*\\?,?\s*\\?%', '\\sim\s*\$?{deep_dff_margin_pct}', '\\factDeepDffMarginPct']
-    in: [deliverable, paper]
-    reason: 'el margen DFF deep-vs-Auto-ARIMA (~21%, re-anclado: el naïve-1 lo disuelve) debe figurar'
   # --- re-campaña AQ: el piso del naïve-1 es LA cifra insignia; su claim MCS debe figurar ---
   # gaps con [^.] (no [^.\n]): la prosa LaTeX envuelve líneas y el claim cruza saltos de línea
   - fact: naive1_fad_mean
