@@ -1,10 +1,13 @@
 {
   "schema_version": 1,
-  "release_id": "2026-12-fcd7c16407a2",
-  "generated_at": "2026-11-28T00:27:10+00:00",
-  "pipeline_run_id": "46084918315",
-  "git_sha": "74cd12a57ed2",
+  "release_id": "2026-12-e140c8e10c58",
+  "generated_at": "2026-12-16T22:55:27+00:00",
+  "pipeline_run_id": "49925805548",
+  "git_sha": "47e9bd356280",
   "worktree_dirty": true,
+  "worktree_dirty_paths": [
+    "reports/governance/MODEL_CARD.md"
+  ],
   "panel_vintage": "2026-12",
   "panel_hash_md5_12": "d56e41368679",
   "champion_recipes": {
@@ -27,8 +30,8 @@
     "schema": 2,
     "card_path": "reports/governance/MODEL_CARD.md",
     "sentinel": "@@RELEASE_ID_SENTINEL@@",
-    "digest": "fcd7c16407a21dccccc90d133237174789aa7c69c83654b164f04833ee604cbf",
-    "card_sha256_normalized": "889969719a72926f2813383446f25963624266d046a389c989725c98585c0384"
+    "digest": "e140c8e10c5832ac9a6692b7cd3b127dd10832a8e3c94183c2a7ab2fa7e4d2ee",
+    "card_sha256_normalized": "ac9d08a6e1b003f6e65659ab62189c875bd1a1ca36f291f7e769ccdfa0d9e812"
   },
   "n_artifacts": 115,
   "missing_optional": [],
@@ -189,8 +192,8 @@
     },
     {
       "path": "reports/governance/ingestion_state.json",
-      "sha256": "448aa01c0b449944a5b00383c36b24312579fbee4448faba3eecb36923d429f0",
-      "size": 350,
+      "sha256": "d12cd9a68a650072b5edf9da2955f3f4d91652ed89c66d6df7afd3bcfc4eacf5",
+      "size": 367,
       "mime": "application/json",
       "criticality": "required"
     },
@@ -217,7 +220,7 @@
     },
     {
       "path": "reports/governance/MODEL_CARD.md",
-      "sha256": "52acafbb3877e52fbf95c6272e5b147c387e5c10ada97d73d0a7863362e2e34f",
+      "sha256": "82b66b0a03a36da8af8f1c13fccb92201c05e066142c1feb850db518c66aebcf",
       "size": 4954,
       "mime": "text/markdown",
       "criticality": "required"
