@@ -11,8 +11,8 @@ _Auditoría exhaustiva generada por `mega_audit.py` sobre `data/processed/visa_p
 
 ## 2. Completitud a nivel boletín
 
-- Span: **2001-12 → 2026-12** (301 meses)
-- Meses con ≥1 fila en el panel: **301** (100.0%)
+- Span: **2001-12 → 2027-01** (302 meses)
+- Meses con ≥1 fila en el panel: **302** (100.0%)
 - Meses sin ninguna fila: ninguno
 - Muertos confirmados (404 + Wayback-only): `[]`
 - ✓ Sin meses ausentes inexplicados.
@@ -20,39 +20,39 @@ _Auditoría exhaustiva generada por `mega_audit.py` sobre `data/processed/visa_p
 ## 3. Inventario de series (país × categoría × tabla)
 
 - Total series: **194**
-- Filas: **28,361** · filas status=F: **16,426**
+- Filas: **28,511** · filas status=F: **16,529**
 - Por bloque×tabla:
 
 | bloque | tabla | series | filas | F |
 |---|---|--:|--:|--:|
-| employment | DFF | 64 | 5,948 | 2,304 |
-| employment | FAD | 80 | 11,798 | 3,888 |
-| family | DFF | 25 | 3,375 | 3,245 |
-| family | FAD | 25 | 7,240 | 6,989 |
+| employment | DFF | 64 | 5,998 | 2,333 |
+| employment | FAD | 80 | 11,848 | 3,917 |
+| family | DFF | 25 | 3,400 | 3,265 |
+| family | FAD | 25 | 7,265 | 7,014 |
 
 - Series más cortas (n_F menor), candidatas a exclusión:
 
 | país | cat | tabla | n | n_F | rango |
 |---|---|---|--:|--:|---|
-| all_chargeability | EB5_HIGHUNEMP | DFF | 56 | 0 | 2022-05→2026-12 |
-| all_chargeability | EB5_HIGHUNEMP | FAD | 56 | 0 | 2022-05→2026-12 |
-| all_chargeability | EB5_INFRA | DFF | 56 | 0 | 2022-05→2026-12 |
-| all_chargeability | EB5_INFRA | FAD | 56 | 0 | 2022-05→2026-12 |
+| all_chargeability | EB5_HIGHUNEMP | DFF | 57 | 0 | 2022-05→2027-01 |
+| all_chargeability | EB5_HIGHUNEMP | FAD | 57 | 0 | 2022-05→2027-01 |
+| all_chargeability | EB5_INFRA | DFF | 57 | 0 | 2022-05→2027-01 |
+| all_chargeability | EB5_INFRA | FAD | 57 | 0 | 2022-05→2027-01 |
 | all_chargeability | EB5_NONRC | DFF | 78 | 0 | 2015-11→2022-04 |
 | all_chargeability | EB5_NONRC | FAD | 80 | 0 | 2015-09→2022-04 |
 | all_chargeability | EB5_PILOT | FAD | 21 | 0 | 2009-04→2012-10 |
 | all_chargeability | EB5_RC | DFF | 78 | 0 | 2015-11→2022-04 |
 | all_chargeability | EB5_RC | FAD | 83 | 0 | 2005-08→2022-04 |
-| all_chargeability | EB5_RURAL | DFF | 56 | 0 | 2022-05→2026-12 |
-| all_chargeability | EB5_RURAL | FAD | 56 | 0 | 2022-05→2026-12 |
-| all_chargeability | EB5_UNRESERVED | DFF | 56 | 0 | 2022-05→2026-12 |
+| all_chargeability | EB5_RURAL | DFF | 57 | 0 | 2022-05→2027-01 |
+| all_chargeability | EB5_RURAL | FAD | 57 | 0 | 2022-05→2027-01 |
+| all_chargeability | EB5_UNRESERVED | DFF | 57 | 0 | 2022-05→2027-01 |
 
 ## 4. Distribución de estado e∈{C,F,U,UNK}
 
 | status | filas | % |
 |---|--:|--:|
-| F | 16,426 | 57.9% |
-| C | 11,309 | 39.9% |
+| F | 16,529 | 58.0% |
+| C | 11,356 | 39.8% |
 | U | 625 | 2.2% |
 | UNK | 1 | 0.0% |
 
@@ -60,10 +60,10 @@ _Auditoría exhaustiva generada por `mega_audit.py` sobre `data/processed/visa_p
 
 | bloque | tabla | F | total | %F |
 |---|---|--:|--:|--:|
-| employment | DFF | 2,304 | 5,948 | 39% |
-| employment | FAD | 3,888 | 11,798 | 33% |
-| family | DFF | 3,245 | 3,375 | 96% |
-| family | FAD | 6,989 | 7,240 | 97% |
+| employment | DFF | 2,333 | 5,998 | 39% |
+| employment | FAD | 3,917 | 11,848 | 33% |
+| family | DFF | 3,265 | 3,400 | 96% |
+| family | FAD | 7,014 | 7,265 | 97% |
 
 ## 6. Unicidad de clave
 
@@ -72,7 +72,7 @@ _Auditoría exhaustiva generada por `mega_audit.py` sobre `data/processed/visa_p
 ## 7. Validez de fechas
 
 - `days_since_base` negativos: **0** ✓
-- priority_date fuera de [1975,2026]: **0** ✓
+- priority_date fuera de [1975,2027]: **0** ✓
 - priority_date > bulletin_date (fecha futura): **0**
 - status=C con raw≠'C': 0 · status=U con raw≠'U': 0
 - status fuera del dominio {F,C,U,UNK}: **0** ✓
@@ -80,7 +80,7 @@ _Auditoría exhaustiva generada por `mega_audit.py` sobre `data/processed/visa_p
 
 ## 8. Coherencia DFF vs FAD (DFF debe ser ≥ avanzada que FAD)
 
-- Pares (mismo país/cat/mes) con FAD y DFF: **5,242**
+- Pares (mismo país/cat/mes) con FAD y DFF: **5,291**
 - Violaciones DFF < FAD: **6** (0.11%)
 - _Interpretación: inversiones reales de pocos días publicadas por el Depto. de Estado (los `raw_value` parsean bien), NO errores de parseo._
 
@@ -117,8 +117,8 @@ _Auditoría exhaustiva generada por `mega_audit.py` sobre `data/processed/visa_p
 
 ## 10. Reconciliación fuente ↔ panel
 
-- Filas por status en las 10 fuentes (suma): **{'C': 11309, 'F': 16426, 'U': 625, 'UNK': 1}**
-- Filas por status en el panel: **{'F': 16426, 'C': 11309, 'U': 625, 'UNK': 1}**
+- Filas por status en las 10 fuentes (suma): **{'C': 11356, 'F': 16529, 'U': 625, 'UNK': 1}**
+- Filas por status en el panel: **{'F': 16529, 'C': 11356, 'U': 625, 'UNK': 1}**
 
 ## 11. Matriz de cobertura categoría × país (nº de tablas con datos)
 

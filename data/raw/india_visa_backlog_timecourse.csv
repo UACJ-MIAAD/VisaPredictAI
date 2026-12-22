@@ -1,4 +1,24 @@
 EB_level,priority_date,visa_bulletin_date,table_type,raw_value,status,visa_wait_time,raw_category
+EB1,2024-07-01,2027-01-01,dates_for_filing,01JUL24,F,2.5023956194387407,1st
+EB2,2015-01-15,2027-01-01,dates_for_filing,15JAN15,F,11.961670088980151,2nd
+EB3,2015-01-15,2027-01-01,dates_for_filing,15JAN15,F,11.961670088980151,3rd
+EB3_OW,2015-01-15,2027-01-01,dates_for_filing,15JAN15,F,11.961670088980151,Other Workers
+EB4,2025-01-01,2027-01-01,dates_for_filing,01JAN25,F,1.998631074606434,4th
+EB4_RW,2025-01-01,2027-01-01,dates_for_filing,01JAN25,F,1.998631074606434,Certain Religious Workers
+EB5_HIGHUNEMP,2027-01-01,2027-01-01,dates_for_filing,C,C,0.0,5th Set Aside High Unemployment
+EB5_INFRA,2027-01-01,2027-01-01,dates_for_filing,C,C,0.0,5th Set Aside Infrastructure
+EB5_RURAL,2027-01-01,2027-01-01,dates_for_filing,C,C,0.0,5th Set Aside Rural
+EB5_UNRESERVED,2025-05-01,2027-01-01,dates_for_filing,01MAY25,F,1.6700889801505818,5th Unreserved
+EB1,2023-06-01,2027-01-01,final_action,01JUN23,F,3.586584531143053,1st
+EB2,2014-03-01,2027-01-01,final_action,01MAR14,F,12.837782340862423,2nd
+EB3,2014-05-22,2027-01-01,final_action,22MAY14,F,12.61327857631759,3rd
+EB3_OW,2014-05-22,2027-01-01,final_action,22MAY14,F,12.61327857631759,Other Workers
+EB4,2022-12-15,2027-01-01,final_action,15DEC22,F,4.046543463381246,4th
+EB4_RW,2022-12-15,2027-01-01,final_action,15DEC22,F,4.046543463381246,Certain Religious Workers
+EB5_HIGHUNEMP,2027-01-01,2027-01-01,final_action,C,C,0.0,5th Set Aside High Unemployment
+EB5_INFRA,2027-01-01,2027-01-01,final_action,C,C,0.0,5th Set Aside Infrastructure
+EB5_RURAL,2027-01-01,2027-01-01,final_action,C,C,0.0,5th Set Aside Rural
+EB5_UNRESERVED,2024-05-01,2027-01-01,final_action,01MAY24,F,2.6694045174537986,5th Unreserved
 EB1,2024-07-01,2026-12-01,dates_for_filing,01JUL24,F,2.4175222450376452,1st
 EB2,2015-01-15,2026-12-01,dates_for_filing,15JAN15,F,11.876796714579056,2nd
 EB3,2015-01-15,2026-12-01,dates_for_filing,15JAN15,F,11.876796714579056,3rd
