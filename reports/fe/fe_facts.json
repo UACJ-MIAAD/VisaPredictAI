@@ -1,6 +1,6 @@
 {
  "_source": "experiments/build_fe_facts.py — NO editar a mano",
- "vintage": "2026-12",
+ "vintage": "2027-01",
  "fe_version": "2.0.0",
  "constants": {
   "base_epoch": "1975-01-01",
@@ -241,12 +241,12 @@
   }
  ],
  "cleaning_ledger": {
-  "vintage": "2026-12",
-  "n_rows": 28361,
+  "vintage": "2027-01",
+  "n_rows": 28511,
   "n_series": 194,
   "rows_by_status": {
-   "F": 16426,
-   "C": 11309,
+   "F": 16529,
+   "C": 11356,
    "U": 625,
    "UNK": 1
   },
