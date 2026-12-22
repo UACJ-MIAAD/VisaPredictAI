@@ -3,22 +3,22 @@
   "n_series_structural": 194,
   "n_series_with_F": 136,
   "n_series_evaluable": 74,
-  "n_obs": 28361,
-  "n_obs_F": 16426,
+  "n_obs": 28511,
+  "n_obs_F": 16529,
   "pct_trainable_F": 58,
   "date_first": "2001-12",
-  "date_last": "2026-12",
-  "n_months": 301,
+  "date_last": "2027-01",
+  "n_months": 302,
   "n_retro_events": 389,
   "pct_retro": 2.4,
-  "pct_frozen": 45,
+  "pct_frozen": 46,
   "dv_n_rows": 1659,
   "prosp_n_scored": 2944,
   "prosp_mae_days": 146,
   "prosp_mase": 0.347,
   "prosp_cov95": 0.92,
   "prosp_cov80_heldout": 0.81,
-  "prosp_n_vintages_effective": 9,
+  "prosp_n_vintages_effective": 10,
   "band80_ratio": 0.4744,
   "ets_fad_mean": 0.167,
   "theta_fad_mean": 0.171,
@@ -55,9 +55,9 @@
   "aci_coverage_fad": 0.87,
   "aci_coverage_dff": 0.92,
   "naive1_fad_holdout_wins": 16,
-  "panel_vintage": "2026-12",
-  "panel_hash_short": "d56e41368679",
-  "live_pairs_scored": 911,
+  "panel_vintage": "2027-01",
+  "panel_hash_short": "12a119ecf7bd",
+  "live_pairs_scored": 1334,
   "v2": {
     "data": {
       "n_series_structural": {
@@ -65,63 +65,63 @@
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "n_series_with_F": {
         "value": 136,
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "n_series_evaluable": {
         "value": 74,
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "n_obs": {
-        "value": 28361,
+        "value": 28511,
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "n_obs_F": {
-        "value": 16426,
+        "value": 16529,
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "n_months": {
-        "value": 301,
+        "value": 302,
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "dv_n_rows": {
         "value": 1659,
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "panel_vintage": {
-        "value": "2026-12",
+        "value": "2027-01",
         "unit": "valor",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "panel_hash_short": {
-        "value": "d56e41368679",
+        "value": "12a119ecf7bd",
         "unit": "valor",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       }
     },
     "model": {
@@ -130,203 +130,203 @@
         "unit": "proporción",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "date_first": {
         "value": "2001-12",
         "unit": "valor",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "date_last": {
-        "value": "2026-12",
+        "value": "2027-01",
         "unit": "valor",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "band80_ratio": {
         "value": 0.4744,
         "unit": "valor",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "ets_fad_mean": {
         "value": 0.167,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "theta_fad_mean": {
         "value": 0.171,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "naive1_fad_mean": {
         "value": 0.157,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "naive1_fad_median": {
         "value": 0.135,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "fad_champion_mase": {
         "value": 0.114,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "ets_dff_mean": {
         "value": 0.129,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "theta_dff_mean": {
         "value": 0.125,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "naive1_dff_mean": {
         "value": 0.125,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "naive1_dff_median": {
         "value": 0.101,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "autoarima_fad_mean": {
         "value": 0.212,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "autoarima_fad_median": {
         "value": 0.169,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "autoarima_dff_mean": {
         "value": 0.146,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "autoarima_dff_median": {
         "value": 0.138,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "bitcn_dff_mean": {
         "value": 0.122,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "autobitcn_fad_mean": {
         "value": 0.162,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "deep_dff_margin_pct": {
         "value": 16,
         "unit": "conteo",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "fad_champion_mean": {
         "value": 0.152,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "crps_fad": {
         "value": 41.5,
         "unit": "valor",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "naive1_fad_dedup_mean": {
         "value": 0.14,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "dff_champion_mean": {
         "value": 0.121,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "crps_dff": {
         "value": 27.9,
         "unit": "valor",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "naive1_dff_dedup_mean": {
         "value": 0.103,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "crps_estado": {
         "value": "acreditado",
         "unit": "valor",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "aci_coverage_fad": {
         "value": 0.87,
         "unit": "proporción",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "aci_coverage_dff": {
         "value": 0.92,
         "unit": "proporción",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       }
     },
     "eda": {
@@ -335,35 +335,35 @@
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "pct_retro": {
         "value": 2.4,
         "unit": "proporción",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "pct_frozen": {
-        "value": 45,
+        "value": 46,
         "unit": "proporción",
         "population": "panel completo (todas las series y meses)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "stationarity_difference": {
         "value": 71,
         "unit": "proporción",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "stationarity_mixed": {
         "value": 3,
         "unit": "proporción",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       }
     },
     "backfill": {
@@ -372,42 +372,42 @@
         "unit": "conteo",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "prosp_mae_days": {
         "value": 146,
         "unit": "días",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "prosp_mase": {
         "value": 0.347,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "prosp_cov95": {
         "value": 0.92,
         "unit": "proporción",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "prosp_cov80_heldout": {
         "value": 0.81,
         "unit": "proporción",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "prosp_n_vintages_effective": {
-        "value": 9,
+        "value": 10,
         "unit": "conteo",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       }
     },
     "governance": {
@@ -416,65 +416,65 @@
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "tuning_groups": {
         "value": 12,
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "tuning_accepted": {
         "value": 9,
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "tuning_accepted_family": {
         "value": 5,
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "tuning_accepted_employment": {
         "value": 4,
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "friedman_rank_naive1_fad": {
         "value": 1.6,
         "unit": "valor",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "friedman_rank_naive1_dff": {
         "value": 2.86,
         "unit": "valor",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       },
       "naive1_fad_holdout_wins": {
         "value": 16,
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       }
     },
     "prospective": {
       "live_pairs_scored": {
-        "value": 911,
+        "value": 1334,
         "unit": "conteo",
         "population": "pares campeón-sombra con evaluation_mode=live en ambos lados",
         "source": "reports/governance/promotion_decision.json",
-        "vintage": "2026-12"
+        "vintage": "2027-01"
       }
     }
   }

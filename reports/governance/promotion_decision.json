@@ -39,12 +39,12 @@
       "reasons": [
         "bandas con muestra insuficiente (<30 pares): ['h7_12']"
       ],
-      "n_pairs_live": 359,
-      "n_live_vintages": 5,
+      "n_pairs_live": 526,
+      "n_live_vintages": 6,
       "n_pairs_by_band": {
-        "h1_3": 246,
-        "h4_6": 52,
-        "h7_12": 6
+        "h1_3": 333,
+        "h4_6": 105,
+        "h7_12": 8
       },
       "candidate": {
         "champion": "sarima",
@@ -53,21 +53,22 @@
           "median(sarima+ets+theta)",
           "naive1"
         ],
-        "release_id": "2026-11-a539be1944da",
+        "release_id": "2026-12-e140c8e10c58",
         "vintages": [
           "2026-03",
           "2026-07",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ],
-        "decided_at": "2026-11-28T00:16:16+00:00",
+        "decided_at": "2026-12-22T23:51:28+00:00",
         "evidence": {
-          "scorecard_champion": "620d647c4b25",
-          "scorecard_shadow": "a3ef63532129",
-          "shadow_ledger": "34f09e3add90"
+          "scorecard_champion": "933f27fa65e6",
+          "scorecard_shadow": "fc7716f1afe7",
+          "shadow_ledger": "da6b75291451"
         },
-        "hash": "88b94b55d0df"
+        "hash": "e13c415ab136"
       }
     },
     "FAD": {
@@ -75,12 +76,12 @@
       "reasons": [
         "bandas con muestra insuficiente (<30 pares): ['h7_12']"
       ],
-      "n_pairs_live": 552,
-      "n_live_vintages": 6,
+      "n_pairs_live": 808,
+      "n_live_vintages": 7,
       "n_pairs_by_band": {
-        "h1_3": 393,
-        "h4_6": 89,
-        "h7_12": 3
+        "h1_3": 540,
+        "h4_6": 179,
+        "h7_12": 5
       },
       "candidate": {
         "champion": "median(theta+ets+sarima)",
@@ -88,25 +89,26 @@
         "challenger_recipes": [
           "naive1"
         ],
-        "release_id": "2026-11-a539be1944da",
+        "release_id": "2026-12-e140c8e10c58",
         "vintages": [
           "2026-03",
           "2026-06",
           "2026-07",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ],
-        "decided_at": "2026-11-28T00:16:16+00:00",
+        "decided_at": "2026-12-22T23:51:28+00:00",
         "evidence": {
-          "scorecard_champion": "10a21078f5a7",
-          "scorecard_shadow": "95f333d3fe3c",
-          "shadow_ledger": "bc3ad0b9d257"
+          "scorecard_champion": "f78a8c765439",
+          "scorecard_shadow": "672fda5d4638",
+          "shadow_ledger": "56ffa9bc1669"
         },
-        "hash": "eed7599c3d01"
+        "hash": "68044a15e790"
       }
     }
   },
-  "n_pairs_total": 911,
-  "n_pairs_live": 911
+  "n_pairs_total": 1334,
+  "n_pairs_live": 1334
 }

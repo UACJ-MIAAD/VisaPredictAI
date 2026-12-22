@@ -1,84 +1,84 @@
 {
   "what": "scoring del ledger SOMBRA (retador) con la misma maquinaria y universo que el campeón (A3)",
   "caveat": "backfill congelado en jun-2026, antes del relleno causal de huecos: los orígenes dentro de un hueco heredaron una interpolación bidireccional (orientativo hasta regenerarlo); NO equivale a haber servido los pronósticos en tiempo real",
-  "n_scored": 916,
-  "n_pending": 4304,
+  "n_scored": 1340,
+  "n_pending": 3880,
   "by_mode": {
     "live": {
       "overall": {
-        "n": 916,
-        "mae_days": 197.2,
-        "mase": 0.6046,
-        "cov80": 0.769,
-        "cov95": 0.902,
+        "n": 1340,
+        "mae_days": 195.1,
+        "mase": 0.5897,
+        "cov80": 0.767,
+        "cov95": 0.905,
         "cov80_ci95": [
-          0.74,
-          0.795
+          0.744,
+          0.789
         ],
         "cov95_ci95": [
-          0.881,
+          0.889,
           0.92
         ]
       },
       "by_horizon": {
         "1": {
-          "n": 332,
-          "mae_days": 75.9,
-          "mase": 0.2224,
-          "cov80": 0.901,
-          "cov95": 0.946,
+          "n": 418,
+          "mae_days": 71.1,
+          "mase": 0.2011,
+          "cov80": 0.902,
+          "cov95": 0.938,
           "cov80_ci95": [
-            0.865,
-            0.929
+            0.871,
+            0.928
           ],
           "cov95_ci95": [
-            0.917,
-            0.966
+            0.912,
+            0.958
           ]
         },
         "2": {
-          "n": 246,
-          "mae_days": 177.0,
-          "mase": 0.5542,
-          "cov80": 0.785,
-          "cov95": 0.902,
+          "n": 332,
+          "mae_days": 154.3,
+          "mase": 0.4773,
+          "cov80": 0.807,
+          "cov95": 0.898,
           "cov80_ci95": [
-            0.73,
-            0.832
+            0.762,
+            0.847
           ],
           "cov95_ci95": [
-            0.861,
-            0.935
+            0.862,
+            0.927
           ]
         },
         "3": {
-          "n": 160,
-          "mae_days": 256.6,
-          "mase": 0.7853,
-          "cov80": 0.669,
-          "cov95": 0.887,
+          "n": 246,
+          "mae_days": 215.8,
+          "mase": 0.6451,
+          "cov80": 0.715,
+          "cov95": 0.919,
           "cov80_ci95": [
-            0.593,
-            0.738
+            0.657,
+            0.769
           ],
           "cov95_ci95": [
-            0.832,
-            0.929
+            0.88,
+            0.948
           ]
         },
         "4": {
-          "n": 81,
-          "mae_days": 413.1,
-          "mase": 1.2983,
-          "cov80": 0.593,
-          "cov95": 0.815,
+          "n": 161,
+          "mae_days": 318.4,
+          "mase": 0.9902,
+          "cov80": 0.671,
+          "cov95": 0.894,
           "cov80_ci95": [
-            0.484,
-            0.695
+            0.596,
+            0.74
           ],
           "cov95_ci95": [
-            0.72,
-            0.888
+            0.84,
+            0.935
           ]
         },
         "5": {
@@ -97,33 +97,32 @@
           ]
         },
         "6": {
-          "n": 1,
-          "mae_days": 61.0,
-          "mase": 0.1073,
-          "cov80": 1.0,
-          "cov95": 1.0,
+          "n": 81,
+          "mae_days": 454.4,
+          "mase": 1.4144,
+          "cov80": 0.519,
+          "cov95": 0.815,
           "cov80_ci95": [
-            0.147,
-            1.0
+            0.411,
+            0.625
           ],
           "cov95_ci95": [
-            0.147,
-            1.0
-          ],
-          "insufficient_n": true
+            0.72,
+            0.888
+          ]
         },
         "7": {
-          "n": 5,
-          "mae_days": 126.4,
-          "mase": 0.1541,
-          "cov80": 0.6,
+          "n": 6,
+          "mae_days": 135.5,
+          "mase": 0.1815,
+          "cov80": 0.667,
           "cov95": 1.0,
           "cov80_ci95": [
-            0.209,
-            0.906
+            0.286,
+            0.923
           ],
           "cov95_ci95": [
-            0.621,
+            0.67,
             1.0
           ],
           "insufficient_n": true
@@ -153,6 +152,22 @@
           "cov80_ci95": [
             0.621,
             1.0
+          ],
+          "cov95_ci95": [
+            0.621,
+            1.0
+          ],
+          "insufficient_n": true
+        },
+        "10": {
+          "n": 5,
+          "mae_days": 382.2,
+          "mase": 0.3864,
+          "cov80": 0.0,
+          "cov95": 1.0,
+          "cov80_ci95": [
+            0.0,
+            0.379
           ],
           "cov95_ci95": [
             0.621,

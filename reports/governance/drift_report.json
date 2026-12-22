@@ -1,17 +1,17 @@
 {
-  "drift_detected": false,
+  "drift_detected": true,
   "performance": {
     "status": "ok",
-    "latest_vintage": "2026-11",
+    "latest_vintage": "2026-12",
     "latest_n": 86,
-    "latest_mase": 0.171,
-    "baseline_mase": 0.168,
-    "baseline_n": 495,
+    "latest_mase": 0.1479,
+    "baseline_mase": 0.1685,
+    "baseline_n": 581,
     "horizons_matched": [
       1
     ],
-    "perf_ratio": 1.018,
-    "latest_cov95": 0.977,
+    "perf_ratio": 0.878,
+    "latest_cov95": 0.907,
     "coverage_evaluated": true,
     "performance_drift": false,
     "coverage_drift": false,
@@ -20,19 +20,55 @@
   },
   "data": {
     "status": "ok",
-    "latest_month": "2026-12-01",
+    "latest_month": "2027-01-01",
     "flagged": [
       {
-        "series": "mexico/F3/FAD",
-        "delta_days": 365,
+        "series": "all_chargeability/EB2/FAD",
+        "delta_days": 275,
+        "hist_median_delta": 3,
+        "mad": 12.0
+      },
+      {
+        "series": "china/EB1/FAD",
+        "delta_days": 61,
+        "hist_median_delta": 0,
+        "mad": 7.0
+      },
+      {
+        "series": "china/EB3/FAD",
+        "delta_days": 516,
+        "hist_median_delta": 30,
+        "mad": 30.0
+      },
+      {
+        "series": "india/EB2/FAD",
+        "delta_days": 120,
+        "hist_median_delta": 3,
+        "mad": 6.0
+      },
+      {
+        "series": "india/EB3/FAD",
+        "delta_days": 120,
         "hist_median_delta": 7,
         "mad": 7.0
       },
       {
-        "series": "philippines/F4/FAD",
-        "delta_days": 365,
-        "hist_median_delta": 30,
-        "mad": 23.0
+        "series": "india/EB3_OW/FAD",
+        "delta_days": 120,
+        "hist_median_delta": 7,
+        "mad": 7.0
+      },
+      {
+        "series": "mexico/EB2/FAD",
+        "delta_days": 275,
+        "hist_median_delta": 3,
+        "mad": 12.0
+      },
+      {
+        "series": "philippines/EB2/FAD",
+        "delta_days": 275,
+        "hist_median_delta": 3,
+        "mad": 12.0
       }
     ]
   }
