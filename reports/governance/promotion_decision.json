@@ -62,13 +62,13 @@
           "2026-11",
           "2026-12"
         ],
-        "decided_at": "2026-12-23T20:34:47+00:00",
+        "decided_at": "2026-12-23T21:04:07+00:00",
         "evidence": {
           "scorecard_champion": "05bffddfc461",
           "scorecard_shadow": "6d60b73f7636",
           "shadow_ledger": "da6b75291451"
         },
-        "hash": "f1f52edbe9a7"
+        "hash": "0a498405beaf"
       }
     },
     "FAD": {
@@ -99,13 +99,13 @@
           "2026-11",
           "2026-12"
         ],
-        "decided_at": "2026-12-23T20:34:47+00:00",
+        "decided_at": "2026-12-23T21:04:07+00:00",
         "evidence": {
           "scorecard_champion": "95e9101d1a2f",
           "scorecard_shadow": "b4790b3806c8",
           "shadow_ledger": "56ffa9bc1669"
         },
-        "hash": "dd6c2cc5f14a"
+        "hash": "e67fa7b4f0da"
       }
     }
   },

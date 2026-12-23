@@ -222,7 +222,7 @@ stages:
       size: 8677
     - path: reports/governance/promotion_decision.json
       hash: md5
-      md5: c53edcf4d65938b683bc884a088898e3
+      md5: 11bd6425c6d24bdb4b3400af1a7bb14f
       size: 2869
     - path: reports/prospective/forecast_scorecard_meta.json
       hash: md5
