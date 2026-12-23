@@ -1,23 +1,12 @@
 {
   "schema_version": 1,
-  "release_id": "2027-01-d2da1bc0f31c",
-  "generated_at": "2026-12-23T06:21:46+00:00",
-  "pipeline_run_id": "51258293102",
-  "git_sha": "bae55589d430",
+  "release_id": "2027-01-38d0d77ecb2f",
+  "generated_at": "2026-12-23T18:42:41+00:00",
+  "pipeline_run_id": "local",
+  "git_sha": "5c91c1773527",
   "worktree_dirty": true,
   "worktree_dirty_paths": [
-    "README.md",
-    "docs/CONSISTENCY.md",
-    "docs/MLOPS_ARCHITECTURE.md",
-    "docs/mlops_architecture.svg",
-    "docs/schema_er.svg",
-    "dvc.yaml",
-    "reports/governance/MODEL_CARD.md",
-    "reports/release/release_manifest.json",
-    "tests/test_monthly_views.py",
-    "tests/test_panel_integrity.py",
-    "tools/consistency_rules.yml",
-    "tools/refresh_monthly_views.py"
+    "reports/governance/MODEL_CARD.md"
   ],
   "panel_vintage": "2027-01",
   "panel_hash_md5_12": "aa55ae74e3c7",
@@ -41,8 +30,8 @@
     "schema": 2,
     "card_path": "reports/governance/MODEL_CARD.md",
     "sentinel": "@@RELEASE_ID_SENTINEL@@",
-    "digest": "d2da1bc0f31ce80a389472b6cb90ef8ec2313a867e75dd3aef9f038ca1a3d644",
-    "card_sha256_normalized": "ee5d88f19552c0a2865f77a85d1de781c58161f26796ed1d75a1833b797466bc"
+    "digest": "38d0d77ecb2f4fb031e2fd4e6e579cefb634959f28f805f034edf699737bd132",
+    "card_sha256_normalized": "755b0e9d8e00fe51743194b6f5856dbb528d4109690f4bcfd8648bb347d10e39"
   },
   "n_artifacts": 115,
   "missing_optional": [],
@@ -63,15 +52,15 @@
     },
     {
       "path": "reports/prospective/web_forecasts.csv",
-      "sha256": "44601465daf242b98a3b31bca1a47a74d613bbb3b6685ec5ef26582e13e7a512",
-      "size": 68350,
+      "sha256": "314b7047769acfc2b2bf4109236e0d75487050f6d0bf6135d2c1542a37768d88",
+      "size": 68324,
       "mime": "text/csv",
       "criticality": "critical"
     },
     {
       "path": "reports/prospective/web_forecasts_meta.json",
-      "sha256": "bd6e8b8d32919e01c4216c7adc0c851280d5386aaf86b7f92e9d49888e2f98ff",
-      "size": 54369,
+      "sha256": "c536a92688d3192a7852d194b50b70e8e71a2c417fe551325c2ef6fa919bbb8f",
+      "size": 54398,
       "mime": "application/json",
       "criticality": "critical"
     },
@@ -231,8 +220,8 @@
     },
     {
       "path": "reports/governance/MODEL_CARD.md",
-      "sha256": "dfb70f17e144f98f68239e1af769ee8ed4f863081ddfa726289f5d6608b4d050",
-      "size": 4954,
+      "sha256": "bb5e52b1687eec467cd08bc0b5e42901e95634b6bc796ec78b28e8b28e5b3a91",
+      "size": 4948,
       "mime": "text/markdown",
       "criticality": "required"
     },
