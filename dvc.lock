@@ -246,8 +246,8 @@ stages:
     deps:
     - path: data/processed/visa_panel_long.csv
       hash: md5
-      md5: aa55ae74e3c7474e1a4e4ace30bc3495
-      size: 1664121
+      md5: 644190abf43456f2c694c1d47f3f3806
+      size: 1664136
     - path: experiments/build_eda_facts.py
       hash: md5
       md5: de79a9bb46e40b027221e50aef1c7c9b
@@ -263,15 +263,15 @@ stages:
     outs:
     - path: reports/eda/eda_facts.json
       hash: md5
-      md5: b3770370a6d26d4cca7faa009b1e8f74
+      md5: a50f4c9d2235b2cc4e8c83c78a5988f3
       size: 184924
   fe_facts:
     cmd: python experiments/build_fe_facts.py
     deps:
     - path: data/processed/visa_panel_long.csv
       hash: md5
-      md5: aa55ae74e3c7474e1a4e4ace30bc3495
-      size: 1664121
+      md5: 644190abf43456f2c694c1d47f3f3806
+      size: 1664136
     - path: experiments/build_fe_facts.py
       hash: md5
       md5: c1eefa595ff9ee6debd679b13455c705
