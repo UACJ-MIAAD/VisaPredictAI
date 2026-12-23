@@ -54,7 +54,7 @@ regenera, la prueba `test_committed_artifacts_match_the_generator` lo dice.
 | Campeones | DFF: sarima · FAD: theta+ets+sarima | `reports/governance/champion_manifest.json` |
 | Deriva | detectada · datos ok | `reports/governance/drift_report.json` |
 | DAG | scrape → panel → bulletins → database → key_facts → eda_facts → fe_facts | `dvc.yaml` |
-| Procedencia del panel | hash `aa55ae74e3c7` | `reports/governance/key_facts.json` |
+| Procedencia del panel | hash `644190abf434` | `reports/governance/key_facts.json` |
 
 La identidad del corte se consulta en `reports/release/release_manifest.json`.
 Su presencia en este árbol no acredita que se haya desplegado en producción.
