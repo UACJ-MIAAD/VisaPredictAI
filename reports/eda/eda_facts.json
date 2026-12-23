@@ -2,23 +2,23 @@
  "_source": "experiments/build_eda_facts.py — NO editar a mano",
  "vintage": "2027-01",
  "panel": {
-  "n_obs": 28511,
-  "n_series_structural": 194,
+  "n_obs": 28891,
+  "n_series_structural": 195,
   "n_series_with_F": 136,
   "n_series_evaluable": 74,
-  "n_obs_F": 16529,
+  "n_obs_F": 16640,
   "pct_trainable_F": 58,
   "n_months": 302,
   "date_first": "2001-12",
   "date_last": "2027-01",
-  "pct_retro": 2.37,
-  "pct_frozen": 45.56,
+  "pct_retro": 2.36,
+  "pct_frozen": 45.47,
   "median_step_days": 7.0
  },
  "regime": {
-  "F": 16529,
-  "C": 11356,
-  "U": 625,
+  "F": 16640,
+  "C": 11603,
+  "U": 647,
   "UNK": 1
  },
  "stationarity_summary": {
@@ -31,9 +31,9 @@
    "block": "employment",
    "category": "EB1",
    "table": "DFF",
-   "n_total": 135,
+   "n_total": 136,
    "n_F": 14,
-   "n_C": 121,
+   "n_C": 122,
    "n_U": 0,
    "n_UNK": 0,
    "first_F": "2018-10",
@@ -60,9 +60,9 @@
    "block": "employment",
    "category": "EB1",
    "table": "FAD",
-   "n_total": 299,
+   "n_total": 302,
    "n_F": 24,
-   "n_C": 274,
+   "n_C": 277,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -89,9 +89,9 @@
    "block": "employment",
    "category": "EB2",
    "table": "DFF",
-   "n_total": 135,
+   "n_total": 136,
    "n_F": 43,
-   "n_C": 92,
+   "n_C": 93,
    "n_U": 0,
    "n_UNK": 0,
    "first_F": "2022-12",
@@ -118,9 +118,9 @@
    "block": "employment",
    "category": "EB2",
    "table": "FAD",
-   "n_total": 299,
+   "n_total": 302,
    "n_F": 56,
-   "n_C": 242,
+   "n_C": 245,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -147,20 +147,20 @@
    "block": "employment",
    "category": "EB3",
    "table": "DFF",
-   "n_total": 135,
-   "n_F": 52,
+   "n_total": 136,
+   "n_F": 53,
    "n_C": 83,
    "n_U": 0,
    "n_UNK": 0,
-   "first_F": "2015-11",
+   "first_F": "2015-10",
    "last_F": "2027-01",
-   "span_months": 135,
-   "continuity": 0.3852,
+   "span_months": 136,
+   "continuity": 0.3897,
    "n_gaps": 83,
    "n_retro": 1,
    "worst_retro_days": 89.0,
    "median_step_days": 0.0,
-   "pct_frozen": 0.7451,
+   "pct_frozen": 0.75,
    "evaluable": false,
    "adf_p": null,
    "kpss_p": null,
@@ -176,10 +176,10 @@
    "block": "employment",
    "category": "EB3",
    "table": "FAD",
-   "n_total": 299,
+   "n_total": 302,
    "n_F": 187,
-   "n_C": 102,
-   "n_U": 10,
+   "n_C": 103,
+   "n_U": 12,
    "n_UNK": 0,
    "first_F": "2005-10",
    "last_F": "2027-01",
@@ -205,20 +205,20 @@
    "block": "employment",
    "category": "EB3_OW",
    "table": "DFF",
-   "n_total": 135,
-   "n_F": 65,
+   "n_total": 136,
+   "n_F": 66,
    "n_C": 70,
    "n_U": 0,
    "n_UNK": 0,
-   "first_F": "2015-11",
+   "first_F": "2015-10",
    "last_F": "2027-01",
-   "span_months": 135,
-   "continuity": 0.4815,
+   "span_months": 136,
+   "continuity": 0.4853,
    "n_gaps": 70,
    "n_retro": 2,
    "worst_retro_days": 950.0,
    "median_step_days": 0.0,
-   "pct_frozen": 0.7188,
+   "pct_frozen": 0.7231,
    "evaluable": false,
    "adf_p": null,
    "kpss_p": null,
@@ -234,27 +234,27 @@
    "block": "employment",
    "category": "EB3_OW",
    "table": "FAD",
-   "n_total": 299,
-   "n_F": 196,
+   "n_total": 302,
+   "n_F": 197,
    "n_C": 87,
-   "n_U": 16,
+   "n_U": 18,
    "n_UNK": 0,
    "first_F": "2005-03",
    "last_F": "2027-01",
    "span_months": 263,
-   "continuity": 0.7452,
-   "n_gaps": 67,
+   "continuity": 0.749,
+   "n_gaps": 66,
    "n_retro": 9,
    "worst_retro_days": 912.0,
-   "median_step_days": 16.0,
-   "pct_frozen": 0.4103,
+   "median_step_days": 15.5,
+   "pct_frozen": 0.4133,
    "evaluable": true,
-   "adf_p": 0.9218,
+   "adf_p": 0.9256,
    "kpss_p": 0.01,
-   "dfgls_p": 0.5202,
+   "dfgls_p": 0.475,
    "verdict": "difference",
-   "lb_p": 0.4593,
-   "arch_p": 0.908,
+   "lb_p": 0.439,
+   "arch_p": 0.9099,
    "skew": -1.68,
    "kurtosis": 18.8
   },
@@ -263,9 +263,9 @@
    "block": "employment",
    "category": "EB4",
    "table": "DFF",
-   "n_total": 135,
+   "n_total": 136,
    "n_F": 50,
-   "n_C": 85,
+   "n_C": 86,
    "n_U": 0,
    "n_UNK": 0,
    "first_F": "2022-12",
@@ -292,10 +292,10 @@
    "block": "employment",
    "category": "EB4",
    "table": "FAD",
-   "n_total": 299,
+   "n_total": 302,
    "n_F": 45,
-   "n_C": 246,
-   "n_U": 8,
+   "n_C": 248,
+   "n_U": 9,
    "n_UNK": 0,
    "first_F": "2007-09",
    "last_F": "2027-01",
@@ -321,9 +321,9 @@
    "block": "employment",
    "category": "EB4_RW",
    "table": "DFF",
-   "n_total": 135,
+   "n_total": 136,
    "n_F": 47,
-   "n_C": 85,
+   "n_C": 86,
    "n_U": 3,
    "n_UNK": 0,
    "first_F": "2022-12",
@@ -350,10 +350,10 @@
    "block": "employment",
    "category": "EB4_RW",
    "table": "FAD",
-   "n_total": 297,
+   "n_total": 300,
    "n_F": 36,
-   "n_C": 219,
-   "n_U": 42,
+   "n_C": 221,
+   "n_U": 43,
    "n_UNK": 0,
    "first_F": "2007-09",
    "last_F": "2027-01",
@@ -408,9 +408,9 @@
    "block": "employment",
    "category": "EB5",
    "table": "FAD",
-   "n_total": 110,
+   "n_total": 113,
    "n_F": 1,
-   "n_C": 108,
+   "n_C": 111,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -755,10 +755,39 @@
    "country": "all_chargeability",
    "block": "employment",
    "category": "EB5_TEA",
+   "table": "DFF",
+   "n_total": 1,
+   "n_F": 0,
+   "n_C": 1,
+   "n_U": 0,
+   "n_UNK": 0,
+   "first_F": null,
+   "last_F": null,
+   "span_months": 0,
+   "continuity": 0.0,
+   "n_gaps": 0,
+   "n_retro": 0,
+   "worst_retro_days": null,
+   "median_step_days": null,
+   "pct_frozen": null,
+   "evaluable": false,
+   "adf_p": null,
+   "kpss_p": null,
+   "dfgls_p": null,
+   "verdict": null,
+   "lb_p": null,
+   "arch_p": null,
+   "skew": null,
+   "kurtosis": null
+  },
+  {
+   "country": "all_chargeability",
+   "block": "employment",
+   "category": "EB5_TEA",
    "table": "FAD",
-   "n_total": 159,
+   "n_total": 162,
    "n_F": 1,
-   "n_C": 157,
+   "n_C": 160,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -872,29 +901,29 @@
    "block": "family",
    "category": "F1",
    "table": "FAD",
-   "n_total": 295,
-   "n_F": 295,
+   "n_total": 302,
+   "n_F": 302,
    "n_C": 0,
    "n_U": 0,
    "n_UNK": 0,
    "first_F": "2001-12",
    "last_F": "2027-01",
    "span_months": 302,
-   "continuity": 0.9768,
-   "n_gaps": 7,
+   "continuity": 1.0,
+   "n_gaps": 0,
    "n_retro": 8,
    "worst_retro_days": 1339.0,
-   "median_step_days": 16.5,
-   "pct_frozen": 0.3231,
+   "median_step_days": 17.0,
+   "pct_frozen": 0.3156,
    "evaluable": true,
-   "adf_p": 0.9864,
+   "adf_p": 0.9877,
    "kpss_p": 0.01,
-   "dfgls_p": 0.1203,
+   "dfgls_p": 0.1384,
    "verdict": "difference",
-   "lb_p": 0.0013,
+   "lb_p": 0.0009,
    "arch_p": 0.0,
-   "skew": -3.56,
-   "kurtosis": 48.1
+   "skew": -3.61,
+   "kurtosis": 49.5
   },
   {
    "country": "all_chargeability",
@@ -930,29 +959,29 @@
    "block": "family",
    "category": "F2A",
    "table": "FAD",
-   "n_total": 295,
-   "n_F": 248,
+   "n_total": 302,
+   "n_F": 255,
    "n_C": 47,
    "n_U": 0,
    "n_UNK": 0,
    "first_F": "2001-12",
    "last_F": "2027-01",
    "span_months": 302,
-   "continuity": 0.8212,
-   "n_gaps": 54,
+   "continuity": 0.8444,
+   "n_gaps": 47,
    "n_retro": 6,
    "worst_retro_days": 1066.0,
    "median_step_days": 31.0,
-   "pct_frozen": 0.1619,
+   "pct_frozen": 0.1575,
    "evaluable": true,
-   "adf_p": 0.9949,
+   "adf_p": 0.9954,
    "kpss_p": 0.01,
-   "dfgls_p": 0.0975,
+   "dfgls_p": 0.1237,
    "verdict": "difference",
-   "lb_p": 0.0016,
-   "arch_p": 0.0064,
-   "skew": -0.63,
-   "kurtosis": 27.3
+   "lb_p": 0.0013,
+   "arch_p": 0.0046,
+   "skew": -0.62,
+   "kurtosis": 28.2
   },
   {
    "country": "all_chargeability",
@@ -988,29 +1017,29 @@
    "block": "family",
    "category": "F2B",
    "table": "FAD",
-   "n_total": 295,
-   "n_F": 295,
+   "n_total": 302,
+   "n_F": 302,
    "n_C": 0,
    "n_U": 0,
    "n_UNK": 0,
    "first_F": "2001-12",
    "last_F": "2027-01",
    "span_months": 302,
-   "continuity": 0.9768,
-   "n_gaps": 7,
+   "continuity": 1.0,
+   "n_gaps": 0,
    "n_retro": 1,
    "worst_retro_days": 778.0,
    "median_step_days": 30.0,
-   "pct_frozen": 0.2619,
+   "pct_frozen": 0.2558,
    "evaluable": true,
-   "adf_p": 0.9346,
+   "adf_p": 0.9434,
    "kpss_p": 0.01,
-   "dfgls_p": 0.3402,
+   "dfgls_p": 0.305,
    "verdict": "difference",
    "lb_p": 0.0,
-   "arch_p": 0.8851,
-   "skew": -2.32,
-   "kurtosis": 69.5
+   "arch_p": 0.8648,
+   "skew": -2.36,
+   "kurtosis": 72.3
   },
   {
    "country": "all_chargeability",
@@ -1046,29 +1075,29 @@
    "block": "family",
    "category": "F3",
    "table": "FAD",
-   "n_total": 295,
-   "n_F": 295,
+   "n_total": 302,
+   "n_F": 302,
    "n_C": 0,
    "n_U": 0,
    "n_UNK": 0,
    "first_F": "2001-12",
    "last_F": "2027-01",
    "span_months": 302,
-   "continuity": 0.9768,
-   "n_gaps": 7,
+   "continuity": 1.0,
+   "n_gaps": 0,
    "n_retro": 2,
    "worst_retro_days": 516.0,
    "median_step_days": 16.0,
-   "pct_frozen": 0.2687,
+   "pct_frozen": 0.2691,
    "evaluable": true,
-   "adf_p": 0.9984,
+   "adf_p": 0.9985,
    "kpss_p": 0.01,
-   "dfgls_p": 0.4593,
+   "dfgls_p": 0.5318,
    "verdict": "difference",
-   "lb_p": 0.0136,
-   "arch_p": 0.9658,
-   "skew": 5.78,
-   "kurtosis": 101.1
+   "lb_p": 0.0118,
+   "arch_p": 0.9608,
+   "skew": 5.88,
+   "kurtosis": 104.0
   },
   {
    "country": "all_chargeability",
@@ -1104,29 +1133,29 @@
    "block": "family",
    "category": "F4",
    "table": "FAD",
-   "n_total": 295,
-   "n_F": 295,
+   "n_total": 302,
+   "n_F": 302,
    "n_C": 0,
    "n_U": 0,
    "n_UNK": 0,
    "first_F": "2001-12",
    "last_F": "2027-01",
    "span_months": 302,
-   "continuity": 0.9768,
-   "n_gaps": 7,
+   "continuity": 1.0,
+   "n_gaps": 0,
    "n_retro": 3,
    "worst_retro_days": 858.0,
    "median_step_days": 23.0,
-   "pct_frozen": 0.2415,
+   "pct_frozen": 0.2359,
    "evaluable": true,
-   "adf_p": 0.8663,
+   "adf_p": 0.8772,
    "kpss_p": 0.01,
-   "dfgls_p": 0.5012,
+   "dfgls_p": 0.4967,
    "verdict": "difference",
-   "lb_p": 0.4786,
-   "arch_p": 0.0038,
+   "lb_p": 0.4369,
+   "arch_p": 0.0029,
    "skew": -0.29,
-   "kurtosis": 54.5
+   "kurtosis": 56.8
   },
   {
    "country": "china",
@@ -1162,29 +1191,29 @@
    "block": "employment",
    "category": "EB1",
    "table": "FAD",
-   "n_total": 256,
-   "n_F": 97,
-   "n_C": 158,
+   "n_total": 265,
+   "n_F": 101,
+   "n_C": 163,
    "n_U": 1,
    "n_UNK": 0,
-   "first_F": "2006-02",
+   "first_F": "2005-10",
    "last_F": "2027-01",
-   "span_months": 252,
-   "continuity": 0.3849,
+   "span_months": 256,
+   "continuity": 0.3945,
    "n_gaps": 155,
    "n_retro": 2,
    "worst_retro_days": 912.0,
-   "median_step_days": 0.0,
-   "pct_frozen": 0.4896,
+   "median_step_days": 3.5,
+   "pct_frozen": 0.48,
    "evaluable": true,
-   "adf_p": 0.1974,
+   "adf_p": 0.1897,
    "kpss_p": 0.01,
-   "dfgls_p": 0.796,
+   "dfgls_p": 0.7227,
    "verdict": "difference",
    "lb_p": 0.0002,
-   "arch_p": 0.0023,
-   "skew": 2.74,
-   "kurtosis": 17.9
+   "arch_p": 0.0016,
+   "skew": 2.59,
+   "kurtosis": 16.9
   },
   {
    "country": "china",
@@ -1220,29 +1249,29 @@
    "block": "employment",
    "category": "EB2",
    "table": "FAD",
-   "n_total": 256,
-   "n_F": 246,
-   "n_C": 5,
+   "n_total": 265,
+   "n_F": 250,
+   "n_C": 10,
    "n_U": 5,
    "n_UNK": 0,
-   "first_F": "2006-02",
+   "first_F": "2005-10",
    "last_F": "2027-01",
-   "span_months": 252,
-   "continuity": 0.9762,
+   "span_months": 256,
+   "continuity": 0.9766,
    "n_gaps": 6,
    "n_retro": 9,
    "worst_retro_days": 2905.0,
    "median_step_days": 30.0,
-   "pct_frozen": 0.3061,
+   "pct_frozen": 0.3052,
    "evaluable": true,
-   "adf_p": 0.9634,
+   "adf_p": 0.9082,
    "kpss_p": 0.01,
-   "dfgls_p": 0.0,
+   "dfgls_p": 0.0003,
    "verdict": "difference",
-   "lb_p": 0.0001,
+   "lb_p": 0.0002,
    "arch_p": 0.0,
-   "skew": -2.54,
-   "kurtosis": 39.1
+   "skew": -2.56,
+   "kurtosis": 39.4
   },
   {
    "country": "china",
@@ -1278,29 +1307,29 @@
    "block": "employment",
    "category": "EB3",
    "table": "FAD",
-   "n_total": 256,
-   "n_F": 244,
+   "n_total": 265,
+   "n_F": 251,
    "n_C": 1,
-   "n_U": 11,
+   "n_U": 13,
    "n_UNK": 0,
-   "first_F": "2005-04",
+   "first_F": "2005-01",
    "last_F": "2027-01",
-   "span_months": 262,
-   "continuity": 0.9313,
-   "n_gaps": 18,
+   "span_months": 265,
+   "continuity": 0.9472,
+   "n_gaps": 14,
    "n_retro": 13,
    "worst_retro_days": 2648.0,
-   "median_step_days": 30.0,
-   "pct_frozen": 0.2881,
+   "median_step_days": 30.5,
+   "pct_frozen": 0.288,
    "evaluable": true,
-   "adf_p": 0.901,
+   "adf_p": 0.8846,
    "kpss_p": 0.01,
-   "dfgls_p": 0.2947,
+   "dfgls_p": 0.3204,
    "verdict": "difference",
-   "lb_p": 0.0003,
-   "arch_p": 0.0002,
-   "skew": -1.87,
-   "kurtosis": 35.7
+   "lb_p": 0.0002,
+   "arch_p": 0.0001,
+   "skew": -1.88,
+   "kurtosis": 35.6
   },
   {
    "country": "china",
@@ -1336,29 +1365,29 @@
    "block": "employment",
    "category": "EB3_OW",
    "table": "FAD",
-   "n_total": 256,
-   "n_F": 240,
-   "n_C": 0,
-   "n_U": 16,
+   "n_total": 265,
+   "n_F": 245,
+   "n_C": 2,
+   "n_U": 18,
    "n_UNK": 0,
-   "first_F": "2005-04",
+   "first_F": "2005-03",
    "last_F": "2027-01",
-   "span_months": 262,
-   "continuity": 0.916,
-   "n_gaps": 22,
+   "span_months": 263,
+   "continuity": 0.9316,
+   "n_gaps": 18,
    "n_retro": 8,
    "worst_retro_days": 3561.0,
    "median_step_days": 0.0,
-   "pct_frozen": 0.5021,
+   "pct_frozen": 0.5041,
    "evaluable": true,
-   "adf_p": 0.9722,
+   "adf_p": 0.9771,
    "kpss_p": 0.01,
-   "dfgls_p": 0.4939,
+   "dfgls_p": 0.5425,
    "verdict": "difference",
-   "lb_p": 0.0066,
-   "arch_p": 0.0374,
-   "skew": -4.21,
-   "kurtosis": 66.0
+   "lb_p": 0.0034,
+   "arch_p": 0.0318,
+   "skew": -4.46,
+   "kurtosis": 69.9
   },
   {
    "country": "china",
@@ -1394,9 +1423,9 @@
    "block": "employment",
    "category": "EB4",
    "table": "FAD",
-   "n_total": 256,
+   "n_total": 265,
    "n_F": 45,
-   "n_C": 202,
+   "n_C": 211,
    "n_U": 9,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -1452,9 +1481,9 @@
    "block": "employment",
    "category": "EB4_RW",
    "table": "FAD",
-   "n_total": 256,
+   "n_total": 265,
    "n_F": 36,
-   "n_C": 177,
+   "n_C": 186,
    "n_U": 43,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -1510,9 +1539,9 @@
    "block": "employment",
    "category": "EB5",
    "table": "FAD",
-   "n_total": 67,
+   "n_total": 76,
    "n_F": 1,
-   "n_C": 65,
+   "n_C": 74,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -1887,9 +1916,9 @@
    "block": "employment",
    "category": "EB5_TEA",
    "table": "FAD",
-   "n_total": 116,
+   "n_total": 125,
    "n_F": 5,
-   "n_C": 110,
+   "n_C": 119,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -2293,29 +2322,29 @@
    "block": "employment",
    "category": "EB1",
    "table": "FAD",
-   "n_total": 286,
-   "n_F": 98,
-   "n_C": 186,
+   "n_total": 295,
+   "n_F": 102,
+   "n_C": 191,
    "n_U": 2,
    "n_UNK": 0,
-   "first_F": "2006-02",
+   "first_F": "2005-10",
    "last_F": "2027-01",
-   "span_months": 252,
-   "continuity": 0.3889,
+   "span_months": 256,
+   "continuity": 0.3984,
    "n_gaps": 154,
    "n_retro": 4,
    "worst_retro_days": 3684.0,
    "median_step_days": 0.0,
-   "pct_frozen": 0.567,
+   "pct_frozen": 0.5545,
    "evaluable": true,
-   "adf_p": 0.1448,
+   "adf_p": 0.1532,
    "kpss_p": 0.01,
-   "dfgls_p": 0.2507,
+   "dfgls_p": 0.3141,
    "verdict": "difference",
-   "lb_p": 0.2249,
-   "arch_p": 0.9862,
-   "skew": -3.34,
-   "kurtosis": 35.5
+   "lb_p": 0.2,
+   "arch_p": 0.9833,
+   "skew": -3.42,
+   "kurtosis": 36.9
   },
   {
    "country": "india",
@@ -2351,29 +2380,29 @@
    "block": "employment",
    "category": "EB2",
    "table": "FAD",
-   "n_total": 286,
-   "n_F": 239,
-   "n_C": 35,
+   "n_total": 295,
+   "n_F": 243,
+   "n_C": 40,
    "n_U": 12,
    "n_UNK": 0,
-   "first_F": "2006-02",
+   "first_F": "2005-10",
    "last_F": "2027-01",
-   "span_months": 252,
-   "continuity": 0.9484,
+   "span_months": 256,
+   "continuity": 0.9492,
    "n_gaps": 13,
    "n_retro": 17,
    "worst_retro_days": 1536.0,
-   "median_step_days": 3.0,
-   "pct_frozen": 0.395,
+   "median_step_days": 3.5,
+   "pct_frozen": 0.3926,
    "evaluable": true,
-   "adf_p": 0.7705,
+   "adf_p": 0.7027,
    "kpss_p": 0.01,
-   "dfgls_p": 0.0002,
+   "dfgls_p": 0.0145,
    "verdict": "difference",
    "lb_p": 0.0001,
-   "arch_p": 0.0443,
-   "skew": -1.02,
-   "kurtosis": 12.8
+   "arch_p": 0.0389,
+   "skew": -1.04,
+   "kurtosis": 13.0
   },
   {
    "country": "india",
@@ -2409,29 +2438,29 @@
    "block": "employment",
    "category": "EB3",
    "table": "FAD",
-   "n_total": 286,
-   "n_F": 244,
+   "n_total": 295,
+   "n_F": 251,
    "n_C": 31,
-   "n_U": 11,
+   "n_U": 13,
    "n_UNK": 0,
-   "first_F": "2005-04",
+   "first_F": "2005-01",
    "last_F": "2027-01",
-   "span_months": 262,
-   "continuity": 0.9313,
-   "n_gaps": 18,
+   "span_months": 265,
+   "continuity": 0.9472,
+   "n_gaps": 14,
    "n_retro": 12,
    "worst_retro_days": 2192.0,
    "median_step_days": 7.0,
-   "pct_frozen": 0.3004,
+   "pct_frozen": 0.3,
    "evaluable": true,
-   "adf_p": 0.9736,
+   "adf_p": 0.9643,
    "kpss_p": 0.01,
-   "dfgls_p": 0.7975,
+   "dfgls_p": 0.7612,
    "verdict": "difference",
-   "lb_p": 0.0002,
+   "lb_p": 0.002,
    "arch_p": 0.0,
-   "skew": -0.38,
-   "kurtosis": 36.8
+   "skew": -0.89,
+   "kurtosis": 34.5
   },
   {
    "country": "india",
@@ -2467,29 +2496,29 @@
    "block": "employment",
    "category": "EB3_OW",
    "table": "FAD",
-   "n_total": 286,
-   "n_F": 240,
-   "n_C": 30,
-   "n_U": 16,
+   "n_total": 295,
+   "n_F": 245,
+   "n_C": 32,
+   "n_U": 18,
    "n_UNK": 0,
-   "first_F": "2005-04",
+   "first_F": "2005-03",
    "last_F": "2027-01",
-   "span_months": 262,
-   "continuity": 0.916,
-   "n_gaps": 22,
+   "span_months": 263,
+   "continuity": 0.9316,
+   "n_gaps": 18,
    "n_retro": 11,
    "worst_retro_days": 2192.0,
    "median_step_days": 7.0,
-   "pct_frozen": 0.3515,
+   "pct_frozen": 0.3566,
    "evaluable": true,
-   "adf_p": 0.9763,
+   "adf_p": 0.9713,
    "kpss_p": 0.01,
-   "dfgls_p": 0.6298,
+   "dfgls_p": 0.6579,
    "verdict": "difference",
    "lb_p": 0.0004,
    "arch_p": 0.0,
-   "skew": -0.25,
-   "kurtosis": 35.3
+   "skew": -0.39,
+   "kurtosis": 37.5
   },
   {
    "country": "india",
@@ -2525,9 +2554,9 @@
    "block": "employment",
    "category": "EB4",
    "table": "FAD",
-   "n_total": 286,
+   "n_total": 295,
    "n_F": 52,
-   "n_C": 225,
+   "n_C": 234,
    "n_U": 9,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -2583,9 +2612,9 @@
    "block": "employment",
    "category": "EB4_RW",
    "table": "FAD",
-   "n_total": 285,
+   "n_total": 294,
    "n_F": 43,
-   "n_C": 199,
+   "n_C": 208,
    "n_U": 43,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -2641,9 +2670,9 @@
    "block": "employment",
    "category": "EB5",
    "table": "FAD",
-   "n_total": 97,
+   "n_total": 106,
    "n_F": 1,
-   "n_C": 95,
+   "n_C": 104,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -3018,9 +3047,9 @@
    "block": "employment",
    "category": "EB5_TEA",
    "table": "FAD",
-   "n_total": 146,
+   "n_total": 155,
    "n_F": 1,
-   "n_C": 144,
+   "n_C": 153,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -3424,9 +3453,9 @@
    "block": "employment",
    "category": "EB1",
    "table": "FAD",
-   "n_total": 293,
+   "n_total": 302,
    "n_F": 24,
-   "n_C": 268,
+   "n_C": 277,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -3482,9 +3511,9 @@
    "block": "employment",
    "category": "EB2",
    "table": "FAD",
-   "n_total": 293,
+   "n_total": 302,
    "n_F": 56,
-   "n_C": 236,
+   "n_C": 245,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -3540,29 +3569,29 @@
    "block": "employment",
    "category": "EB3",
    "table": "FAD",
-   "n_total": 293,
-   "n_F": 177,
-   "n_C": 100,
-   "n_U": 16,
+   "n_total": 302,
+   "n_F": 181,
+   "n_C": 103,
+   "n_U": 18,
    "n_UNK": 0,
-   "first_F": "2006-02",
+   "first_F": "2005-10",
    "last_F": "2027-01",
-   "span_months": 252,
-   "continuity": 0.7024,
+   "span_months": 256,
+   "continuity": 0.707,
    "n_gaps": 75,
    "n_retro": 12,
    "worst_retro_days": 770.0,
    "median_step_days": 21.0,
-   "pct_frozen": 0.3125,
+   "pct_frozen": 0.3111,
    "evaluable": true,
-   "adf_p": 0.9433,
+   "adf_p": 0.9502,
    "kpss_p": 0.01,
-   "dfgls_p": 0.2985,
+   "dfgls_p": 0.3455,
    "verdict": "difference",
-   "lb_p": 0.4722,
-   "arch_p": 0.4716,
-   "skew": 0.91,
-   "kurtosis": 14.1
+   "lb_p": 0.4604,
+   "arch_p": 0.4452,
+   "skew": 0.93,
+   "kurtosis": 14.4
   },
   {
    "country": "mexico",
@@ -3598,29 +3627,29 @@
    "block": "employment",
    "category": "EB3_OW",
    "table": "FAD",
-   "n_total": 293,
-   "n_F": 187,
-   "n_C": 85,
-   "n_U": 21,
+   "n_total": 302,
+   "n_F": 192,
+   "n_C": 87,
+   "n_U": 23,
    "n_UNK": 0,
-   "first_F": "2005-04",
+   "first_F": "2005-03",
    "last_F": "2027-01",
-   "span_months": 262,
-   "continuity": 0.7137,
-   "n_gaps": 75,
+   "span_months": 263,
+   "continuity": 0.73,
+   "n_gaps": 71,
    "n_retro": 12,
    "worst_retro_days": 912.0,
-   "median_step_days": 16.5,
-   "pct_frozen": 0.3871,
+   "median_step_days": 16.0,
+   "pct_frozen": 0.3927,
    "evaluable": true,
-   "adf_p": 0.8706,
+   "adf_p": 0.6476,
    "kpss_p": 0.01,
-   "dfgls_p": 0.5947,
+   "dfgls_p": 0.4401,
    "verdict": "difference",
-   "lb_p": 0.1126,
-   "arch_p": 0.0933,
-   "skew": -0.45,
-   "kurtosis": 17.2
+   "lb_p": 0.0788,
+   "arch_p": 0.1139,
+   "skew": -1.43,
+   "kurtosis": 15.5
   },
   {
    "country": "mexico",
@@ -3656,9 +3685,9 @@
    "block": "employment",
    "category": "EB4",
    "table": "FAD",
-   "n_total": 293,
+   "n_total": 302,
    "n_F": 119,
-   "n_C": 165,
+   "n_C": 174,
    "n_U": 9,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -3714,9 +3743,9 @@
    "block": "employment",
    "category": "EB4_RW",
    "table": "FAD",
-   "n_total": 291,
+   "n_total": 300,
    "n_F": 93,
-   "n_C": 155,
+   "n_C": 164,
    "n_U": 43,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -3772,9 +3801,9 @@
    "block": "employment",
    "category": "EB5",
    "table": "FAD",
-   "n_total": 104,
+   "n_total": 113,
    "n_F": 1,
-   "n_C": 102,
+   "n_C": 111,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -4149,9 +4178,9 @@
    "block": "employment",
    "category": "EB5_TEA",
    "table": "FAD",
-   "n_total": 153,
+   "n_total": 162,
    "n_F": 1,
-   "n_C": 151,
+   "n_C": 160,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -4555,9 +4584,9 @@
    "block": "employment",
    "category": "EB1",
    "table": "FAD",
-   "n_total": 291,
+   "n_total": 302,
    "n_F": 24,
-   "n_C": 266,
+   "n_C": 277,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -4613,9 +4642,9 @@
    "block": "employment",
    "category": "EB2",
    "table": "FAD",
-   "n_total": 291,
+   "n_total": 302,
    "n_F": 56,
-   "n_C": 234,
+   "n_C": 245,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -4671,29 +4700,29 @@
    "block": "employment",
    "category": "EB3",
    "table": "FAD",
-   "n_total": 291,
-   "n_F": 211,
-   "n_C": 69,
-   "n_U": 11,
+   "n_total": 302,
+   "n_F": 219,
+   "n_C": 70,
+   "n_U": 13,
    "n_UNK": 0,
-   "first_F": "2005-04",
+   "first_F": "2005-01",
    "last_F": "2027-01",
-   "span_months": 262,
-   "continuity": 0.8053,
-   "n_gaps": 51,
+   "span_months": 265,
+   "continuity": 0.8264,
+   "n_gaps": 46,
    "n_retro": 15,
    "worst_retro_days": 2649.0,
-   "median_step_days": 24.0,
-   "pct_frozen": 0.2476,
+   "median_step_days": 23.5,
+   "pct_frozen": 0.2477,
    "evaluable": true,
-   "adf_p": 0.8603,
+   "adf_p": 0.8706,
    "kpss_p": 0.01,
-   "dfgls_p": 0.0339,
+   "dfgls_p": 0.048,
    "verdict": "difference",
-   "lb_p": 0.121,
-   "arch_p": 0.9971,
-   "skew": -3.83,
-   "kurtosis": 38.1
+   "lb_p": 0.1074,
+   "arch_p": 0.9963,
+   "skew": -3.88,
+   "kurtosis": 39.2
   },
   {
    "country": "philippines",
@@ -4729,29 +4758,29 @@
    "block": "employment",
    "category": "EB3_OW",
    "table": "FAD",
-   "n_total": 291,
-   "n_F": 217,
-   "n_C": 57,
-   "n_U": 17,
+   "n_total": 302,
+   "n_F": 223,
+   "n_C": 60,
+   "n_U": 19,
    "n_UNK": 0,
-   "first_F": "2005-04",
+   "first_F": "2005-03",
    "last_F": "2027-01",
-   "span_months": 262,
-   "continuity": 0.8282,
-   "n_gaps": 45,
+   "span_months": 263,
+   "continuity": 0.8479,
+   "n_gaps": 40,
    "n_retro": 10,
    "worst_retro_days": 2649.0,
    "median_step_days": 14.0,
-   "pct_frozen": 0.375,
+   "pct_frozen": 0.3829,
    "evaluable": true,
-   "adf_p": 0.8537,
+   "adf_p": 0.8727,
    "kpss_p": 0.01,
-   "dfgls_p": 0.0184,
+   "dfgls_p": 0.0257,
    "verdict": "difference",
-   "lb_p": 0.0971,
-   "arch_p": 0.9918,
-   "skew": -5.31,
-   "kurtosis": 55.3
+   "lb_p": 0.0134,
+   "arch_p": 0.9905,
+   "skew": -5.86,
+   "kurtosis": 60.2
   },
   {
    "country": "philippines",
@@ -4787,9 +4816,9 @@
    "block": "employment",
    "category": "EB4",
    "table": "FAD",
-   "n_total": 291,
+   "n_total": 302,
    "n_F": 45,
-   "n_C": 237,
+   "n_C": 248,
    "n_U": 9,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -4845,9 +4874,9 @@
    "block": "employment",
    "category": "EB4_RW",
    "table": "FAD",
-   "n_total": 289,
+   "n_total": 300,
    "n_F": 36,
-   "n_C": 210,
+   "n_C": 221,
    "n_U": 43,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -4903,9 +4932,9 @@
    "block": "employment",
    "category": "EB5",
    "table": "FAD",
-   "n_total": 102,
+   "n_total": 113,
    "n_F": 1,
-   "n_C": 100,
+   "n_C": 111,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -5280,9 +5309,9 @@
    "block": "employment",
    "category": "EB5_TEA",
    "table": "FAD",
-   "n_total": 151,
+   "n_total": 162,
    "n_F": 1,
-   "n_C": 149,
+   "n_C": 160,
    "n_U": 1,
    "n_UNK": 0,
    "first_F": "2007-09",
@@ -5396,29 +5425,29 @@
    "block": "family",
    "category": "F1",
    "table": "FAD",
-   "n_total": 300,
-   "n_F": 300,
+   "n_total": 302,
+   "n_F": 302,
    "n_C": 0,
    "n_U": 0,
    "n_UNK": 0,
    "first_F": "2001-12",
    "last_F": "2027-01",
    "span_months": 302,
-   "continuity": 0.9934,
-   "n_gaps": 2,
+   "continuity": 1.0,
+   "n_gaps": 0,
    "n_retro": 5,
    "worst_retro_days": 1798.0,
    "median_step_days": 17.0,
-   "pct_frozen": 0.3478,
+   "pct_frozen": 0.3522,
    "evaluable": true,
-   "adf_p": 0.8596,
+   "adf_p": 0.8642,
    "kpss_p": 0.01,
-   "dfgls_p": 0.0959,
+   "dfgls_p": 0.1004,
    "verdict": "difference",
-   "lb_p": 0.1951,
+   "lb_p": 0.1896,
    "arch_p": 1.0,
-   "skew": -6.25,
-   "kurtosis": 60.7
+   "skew": -6.27,
+   "kurtosis": 61.0
   },
   {
    "country": "philippines",
@@ -5454,29 +5483,29 @@
    "block": "family",
    "category": "F2A",
    "table": "FAD",
-   "n_total": 300,
-   "n_F": 253,
+   "n_total": 302,
+   "n_F": 255,
    "n_C": 47,
    "n_U": 0,
    "n_UNK": 0,
    "first_F": "2001-12",
    "last_F": "2027-01",
    "span_months": 302,
-   "continuity": 0.8377,
-   "n_gaps": 49,
+   "continuity": 0.8444,
+   "n_gaps": 47,
    "n_retro": 6,
    "worst_retro_days": 1066.0,
    "median_step_days": 31.0,
-   "pct_frozen": 0.1627,
+   "pct_frozen": 0.1614,
    "evaluable": true,
-   "adf_p": 0.9949,
+   "adf_p": 0.9953,
    "kpss_p": 0.01,
-   "dfgls_p": 0.1085,
+   "dfgls_p": 0.1235,
    "verdict": "difference",
-   "lb_p": 0.0013,
-   "arch_p": 0.005,
+   "lb_p": 0.0014,
+   "arch_p": 0.0046,
    "skew": -0.62,
-   "kurtosis": 28.0
+   "kurtosis": 28.2
   },
   {
    "country": "philippines",
@@ -5512,29 +5541,29 @@
    "block": "family",
    "category": "F2B",
    "table": "FAD",
-   "n_total": 300,
-   "n_F": 300,
+   "n_total": 302,
+   "n_F": 302,
    "n_C": 0,
    "n_U": 0,
    "n_UNK": 0,
    "first_F": "2001-12",
    "last_F": "2027-01",
    "span_months": 302,
-   "continuity": 0.9934,
-   "n_gaps": 2,
+   "continuity": 1.0,
+   "n_gaps": 0,
    "n_retro": 4,
    "worst_retro_days": 1315.0,
    "median_step_days": 17.0,
-   "pct_frozen": 0.3043,
+   "pct_frozen": 0.309,
    "evaluable": true,
-   "adf_p": 0.9005,
+   "adf_p": 0.9067,
    "kpss_p": 0.01,
-   "dfgls_p": 0.1312,
+   "dfgls_p": 0.135,
    "verdict": "difference",
-   "lb_p": 0.0014,
-   "arch_p": 0.0038,
-   "skew": -4.05,
-   "kurtosis": 69.9
+   "lb_p": 0.0016,
+   "arch_p": 0.0035,
+   "skew": -4.06,
+   "kurtosis": 70.3
   },
   {
    "country": "philippines",
@@ -5570,29 +5599,29 @@
    "block": "family",
    "category": "F3",
    "table": "FAD",
-   "n_total": 300,
-   "n_F": 300,
+   "n_total": 302,
+   "n_F": 302,
    "n_C": 0,
    "n_U": 0,
    "n_UNK": 0,
    "first_F": "2001-12",
    "last_F": "2027-01",
    "span_months": 302,
-   "continuity": 0.9934,
-   "n_gaps": 2,
+   "continuity": 1.0,
+   "n_gaps": 0,
    "n_retro": 9,
    "worst_retro_days": 2069.0,
    "median_step_days": 7.0,
-   "pct_frozen": 0.3478,
+   "pct_frozen": 0.3522,
    "evaluable": true,
-   "adf_p": 0.9928,
+   "adf_p": 0.9905,
    "kpss_p": 0.01,
-   "dfgls_p": 0.5552,
+   "dfgls_p": 0.5662,
    "verdict": "difference",
    "lb_p": 0.0,
    "arch_p": 0.0,
-   "skew": 0.88,
-   "kurtosis": 51.8
+   "skew": 0.89,
+   "kurtosis": 52.1
   },
   {
    "country": "philippines",
@@ -5628,35 +5657,35 @@
    "block": "family",
    "category": "F4",
    "table": "FAD",
-   "n_total": 300,
-   "n_F": 300,
+   "n_total": 302,
+   "n_F": 302,
    "n_C": 0,
    "n_U": 0,
    "n_UNK": 0,
    "first_F": "2001-12",
    "last_F": "2027-01",
    "span_months": 302,
-   "continuity": 0.9934,
-   "n_gaps": 2,
+   "continuity": 1.0,
+   "n_gaps": 0,
    "n_retro": 2,
    "worst_retro_days": 1186.0,
    "median_step_days": 30.0,
-   "pct_frozen": 0.2508,
+   "pct_frozen": 0.2525,
    "evaluable": true,
-   "adf_p": 0.9954,
+   "adf_p": 0.9956,
    "kpss_p": 0.01,
-   "dfgls_p": 0.7062,
+   "dfgls_p": 0.7286,
    "verdict": "difference",
-   "lb_p": 0.0035,
-   "arch_p": 0.9971,
-   "skew": -6.85,
-   "kurtosis": 99.2
+   "lb_p": 0.0033,
+   "arch_p": 0.997,
+   "skew": -6.86,
+   "kurtosis": 99.6
   }
  ],
  "retro_events": [
   {
    "date": "2002-06",
-   "country": "india",
+   "country": "all_chargeability",
    "block": "family",
    "category": "F1",
    "table": "FAD",
@@ -5664,7 +5693,7 @@
   },
   {
    "date": "2002-06",
-   "country": "all_chargeability",
+   "country": "india",
    "block": "family",
    "category": "F1",
    "table": "FAD",
@@ -5698,17 +5727,17 @@
    "date": "2003-07",
    "country": "philippines",
    "block": "family",
-   "category": "F3",
+   "category": "F4",
    "table": "FAD",
-   "days": 745
+   "days": 348
   },
   {
    "date": "2003-07",
    "country": "philippines",
    "block": "family",
-   "category": "F4",
+   "category": "F3",
    "table": "FAD",
-   "days": 348
+   "days": 745
   },
   {
    "date": "2003-07",
@@ -5738,14 +5767,6 @@
    "date": "2004-08",
    "country": "mexico",
    "block": "family",
-   "category": "F1",
-   "table": "FAD",
-   "days": 1018
-  },
-  {
-   "date": "2004-08",
-   "country": "mexico",
-   "block": "family",
    "category": "F3",
    "table": "FAD",
    "days": 1041
@@ -5757,6 +5778,14 @@
    "category": "F3",
    "table": "FAD",
    "days": 546
+  },
+  {
+   "date": "2004-08",
+   "country": "mexico",
+   "block": "family",
+   "category": "F1",
+   "table": "FAD",
+   "days": 1018
   },
   {
    "date": "2004-08",
@@ -5784,15 +5813,7 @@
   },
   {
    "date": "2005-06",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB3_OW",
-   "table": "FAD",
-   "days": 912
-  },
-  {
-   "date": "2005-06",
-   "country": "philippines",
+   "country": "china",
    "block": "employment",
    "category": "EB3_OW",
    "table": "FAD",
@@ -5808,7 +5829,7 @@
   },
   {
    "date": "2005-06",
-   "country": "china",
+   "country": "philippines",
    "block": "employment",
    "category": "EB3_OW",
    "table": "FAD",
@@ -5823,20 +5844,12 @@
    "days": 912
   },
   {
-   "date": "2005-07",
+   "date": "2005-06",
    "country": "mexico",
-   "block": "family",
-   "category": "F4",
+   "block": "employment",
+   "category": "EB3_OW",
    "table": "FAD",
-   "days": 2404
-  },
-  {
-   "date": "2005-07",
-   "country": "mexico",
-   "block": "family",
-   "category": "F2B",
-   "table": "FAD",
-   "days": 439
+   "days": 912
   },
   {
    "date": "2005-07",
@@ -5850,41 +5863,57 @@
    "date": "2005-07",
    "country": "mexico",
    "block": "family",
+   "category": "F2B",
+   "table": "FAD",
+   "days": 439
+  },
+  {
+   "date": "2005-07",
+   "country": "mexico",
+   "block": "family",
    "category": "F1",
    "table": "FAD",
    "days": 4312
   },
   {
-   "date": "2006-02",
-   "country": "china",
-   "block": "employment",
-   "category": "EB3",
+   "date": "2005-07",
+   "country": "mexico",
+   "block": "family",
+   "category": "F4",
    "table": "FAD",
-   "days": 405
+   "days": 2404
   },
   {
-   "date": "2006-02",
+   "date": "2005-10",
    "country": "india",
    "block": "employment",
    "category": "EB3",
    "table": "FAD",
-   "days": 882
+   "days": 1612
   },
   {
-   "date": "2006-03",
+   "date": "2005-10",
    "country": "philippines",
    "block": "employment",
    "category": "EB3",
    "table": "FAD",
-   "days": 396
+   "days": 457
+  },
+  {
+   "date": "2005-10",
+   "country": "china",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 761
   },
   {
    "date": "2006-05",
-   "country": "mexico",
-   "block": "family",
-   "category": "F2B",
+   "country": "philippines",
+   "block": "employment",
+   "category": "EB3_OW",
    "table": "FAD",
-   "days": 167
+   "days": 365
   },
   {
    "date": "2006-05",
@@ -5901,22 +5930,6 @@
    "category": "F1",
    "table": "FAD",
    "days": 1315
-  },
-  {
-   "date": "2006-05",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB3_OW",
-   "table": "FAD",
-   "days": 365
-  },
-  {
-   "date": "2006-05",
-   "country": "india",
-   "block": "employment",
-   "category": "EB3_OW",
-   "table": "FAD",
-   "days": 365
   },
   {
    "date": "2006-05",
@@ -5928,6 +5941,30 @@
   },
   {
    "date": "2006-05",
+   "country": "mexico",
+   "block": "family",
+   "category": "F2B",
+   "table": "FAD",
+   "days": 167
+  },
+  {
+   "date": "2006-05",
+   "country": "all_chargeability",
+   "block": "employment",
+   "category": "EB3_OW",
+   "table": "FAD",
+   "days": 365
+  },
+  {
+   "date": "2006-05",
+   "country": "india",
+   "block": "employment",
+   "category": "EB3_OW",
+   "table": "FAD",
+   "days": 365
+  },
+  {
+   "date": "2006-05",
    "country": "philippines",
    "block": "family",
    "category": "F3",
@@ -5936,147 +5973,107 @@
   },
   {
    "date": "2006-05",
-   "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB3_OW",
-   "table": "FAD",
-   "days": 365
-  },
-  {
-   "date": "2006-05",
-   "country": "philippines",
-   "block": "employment",
-   "category": "EB3_OW",
-   "table": "FAD",
-   "days": 365
-  },
-  {
-   "date": "2006-06",
-   "country": "india",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 313
-  },
-  {
-   "date": "2006-06",
-   "country": "china",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 313
-  },
-  {
-   "date": "2006-06",
-   "country": "all_chargeability",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 313
-  },
-  {
-   "date": "2006-06",
-   "country": "philippines",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 313
-  },
-  {
-   "date": "2006-07",
-   "country": "india",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 599
-  },
-  {
-   "date": "2006-07",
-   "country": "india",
-   "block": "family",
-   "category": "F1",
-   "table": "FAD",
-   "days": 477
-  },
-  {
-   "date": "2006-07",
-   "country": "all_chargeability",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 599
-  },
-  {
-   "date": "2006-07",
-   "country": "philippines",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 599
-  },
-  {
-   "date": "2006-07",
-   "country": "china",
-   "block": "family",
-   "category": "F1",
-   "table": "FAD",
-   "days": 477
-  },
-  {
-   "date": "2006-07",
-   "country": "china",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 599
-  },
-  {
-   "date": "2006-07",
-   "country": "all_chargeability",
-   "block": "family",
-   "category": "F1",
-   "table": "FAD",
-   "days": 477
-  },
-  {
-   "date": "2006-08",
    "country": "mexico",
-   "block": "family",
-   "category": "F3",
+   "block": "employment",
+   "category": "EB3_OW",
    "table": "FAD",
-   "days": 4670
+   "days": 365
   },
   {
-   "date": "2006-08",
+   "date": "2006-06",
+   "country": "philippines",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 313
+  },
+  {
+   "date": "2006-06",
+   "country": "india",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 313
+  },
+  {
+   "date": "2006-06",
+   "country": "china",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 313
+  },
+  {
+   "date": "2006-06",
+   "country": "all_chargeability",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 313
+  },
+  {
+   "date": "2006-07",
    "country": "china",
    "block": "family",
    "category": "F1",
    "table": "FAD",
-   "days": 1095
+   "days": 477
   },
   {
-   "date": "2006-08",
+   "date": "2006-07",
    "country": "china",
    "block": "family",
-   "category": "F4",
+   "category": "F2A",
    "table": "FAD",
-   "days": 304
+   "days": 599
   },
   {
-   "date": "2006-08",
+   "date": "2006-07",
+   "country": "philippines",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 599
+  },
+  {
+   "date": "2006-07",
+   "country": "all_chargeability",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 599
+  },
+  {
+   "date": "2006-07",
    "country": "india",
    "block": "family",
    "category": "F1",
    "table": "FAD",
-   "days": 1095
+   "days": 477
+  },
+  {
+   "date": "2006-07",
+   "country": "all_chargeability",
+   "block": "family",
+   "category": "F1",
+   "table": "FAD",
+   "days": 477
+  },
+  {
+   "date": "2006-07",
+   "country": "india",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 599
   },
   {
    "date": "2006-08",
-   "country": "philippines",
+   "country": "china",
    "block": "family",
-   "category": "F2B",
+   "category": "F1",
    "table": "FAD",
-   "days": 1315
+   "days": 1095
   },
   {
    "date": "2006-08",
@@ -6088,11 +6085,11 @@
   },
   {
    "date": "2006-08",
-   "country": "india",
-   "block": "employment",
-   "category": "EB3",
+   "country": "china",
+   "block": "family",
+   "category": "F4",
    "table": "FAD",
-   "days": 14
+   "days": 304
   },
   {
    "date": "2006-08",
@@ -6101,6 +6098,38 @@
    "category": "F4",
    "table": "FAD",
    "days": 226
+  },
+  {
+   "date": "2006-08",
+   "country": "mexico",
+   "block": "family",
+   "category": "F3",
+   "table": "FAD",
+   "days": 4670
+  },
+  {
+   "date": "2006-08",
+   "country": "philippines",
+   "block": "family",
+   "category": "F2B",
+   "table": "FAD",
+   "days": 1315
+  },
+  {
+   "date": "2006-08",
+   "country": "india",
+   "block": "family",
+   "category": "F1",
+   "table": "FAD",
+   "days": 1095
+  },
+  {
+   "date": "2006-08",
+   "country": "india",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 14
   },
   {
    "date": "2006-08",
@@ -6120,19 +6149,19 @@
   },
   {
    "date": "2007-03",
-   "country": "mexico",
-   "block": "family",
-   "category": "F3",
-   "table": "FAD",
-   "days": 153
-  },
-  {
-   "date": "2007-03",
    "country": "philippines",
    "block": "family",
    "category": "F3",
    "table": "FAD",
    "days": 160
+  },
+  {
+   "date": "2007-03",
+   "country": "mexico",
+   "block": "family",
+   "category": "F3",
+   "table": "FAD",
+   "days": 153
   },
   {
    "date": "2007-04",
@@ -6184,14 +6213,6 @@
   },
   {
    "date": "2007-09",
-   "country": "mexico",
-   "block": "family",
-   "category": "F4",
-   "table": "FAD",
-   "days": 884
-  },
-  {
-   "date": "2007-09",
    "country": "all_chargeability",
    "block": "employment",
    "category": "EB3",
@@ -6199,12 +6220,12 @@
    "days": 1035
   },
   {
-   "date": "2007-10",
-   "country": "china",
-   "block": "employment",
-   "category": "EB3",
+   "date": "2007-09",
+   "country": "mexico",
+   "block": "family",
+   "category": "F4",
    "table": "FAD",
-   "days": 638
+   "days": 884
   },
   {
    "date": "2007-10",
@@ -6221,6 +6242,14 @@
    "category": "EB3",
    "table": "FAD",
    "days": 770
+  },
+  {
+   "date": "2007-10",
+   "country": "china",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 638
   },
   {
    "date": "2007-12",
@@ -6248,11 +6277,11 @@
   },
   {
    "date": "2008-10",
-   "country": "mexico",
-   "block": "family",
-   "category": "F2A",
+   "country": "india",
+   "block": "employment",
+   "category": "EB3",
    "table": "FAD",
-   "days": 365
+   "days": 123
   },
   {
    "date": "2008-10",
@@ -6264,11 +6293,19 @@
   },
   {
    "date": "2008-10",
-   "country": "india",
+   "country": "china",
    "block": "employment",
    "category": "EB3",
    "table": "FAD",
-   "days": 123
+   "days": 537
+  },
+  {
+   "date": "2008-10",
+   "country": "mexico",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 365
   },
   {
    "date": "2008-10",
@@ -6280,14 +6317,6 @@
   },
   {
    "date": "2008-10",
-   "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 424
-  },
-  {
-   "date": "2008-10",
    "country": "philippines",
    "block": "employment",
    "category": "EB3",
@@ -6296,11 +6325,27 @@
   },
   {
    "date": "2008-10",
-   "country": "china",
+   "country": "all_chargeability",
    "block": "employment",
    "category": "EB3",
    "table": "FAD",
-   "days": 537
+   "days": 424
+  },
+  {
+   "date": "2009-02",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB3_OW",
+   "table": "FAD",
+   "days": 516
+  },
+  {
+   "date": "2009-02",
+   "country": "india",
+   "block": "employment",
+   "category": "EB3_OW",
+   "table": "FAD",
+   "days": 516
   },
   {
    "date": "2009-02",
@@ -6309,62 +6354,6 @@
    "category": "EB3_OW",
    "table": "FAD",
    "days": 165
-  },
-  {
-   "date": "2009-02",
-   "country": "india",
-   "block": "employment",
-   "category": "EB3_OW",
-   "table": "FAD",
-   "days": 516
-  },
-  {
-   "date": "2009-02",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB3_OW",
-   "table": "FAD",
-   "days": 516
-  },
-  {
-   "date": "2009-04",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 167
-  },
-  {
-   "date": "2009-04",
-   "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 792
-  },
-  {
-   "date": "2009-04",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB3_OW",
-   "table": "FAD",
-   "days": 744
-  },
-  {
-   "date": "2009-04",
-   "country": "philippines",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 792
-  },
-  {
-   "date": "2009-04",
-   "country": "india",
-   "block": "employment",
-   "category": "EB3_OW",
-   "table": "FAD",
-   "days": 228
   },
   {
    "date": "2009-04",
@@ -6384,11 +6373,51 @@
   },
   {
    "date": "2009-04",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB3_OW",
+   "table": "FAD",
+   "days": 744
+  },
+  {
+   "date": "2009-04",
+   "country": "philippines",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 792
+  },
+  {
+   "date": "2009-04",
+   "country": "all_chargeability",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 792
+  },
+  {
+   "date": "2009-04",
    "country": "philippines",
    "block": "employment",
    "category": "EB3_OW",
    "table": "FAD",
    "days": 744
+  },
+  {
+   "date": "2009-04",
+   "country": "india",
+   "block": "employment",
+   "category": "EB3_OW",
+   "table": "FAD",
+   "days": 228
+  },
+  {
+   "date": "2009-04",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 167
   },
   {
    "date": "2009-06",
@@ -6397,14 +6426,6 @@
    "category": "EB2",
    "table": "FAD",
    "days": 1506
-  },
-  {
-   "date": "2009-07",
-   "country": "mexico",
-   "block": "family",
-   "category": "F3",
-   "table": "FAD",
-   "days": 479
   },
   {
    "date": "2009-07",
@@ -6423,20 +6444,12 @@
    "days": 1872
   },
   {
-   "date": "2009-10",
+   "date": "2009-07",
    "country": "mexico",
-   "block": "employment",
-   "category": "EB3",
+   "block": "family",
+   "category": "F3",
    "table": "FAD",
-   "days": 304
-  },
-  {
-   "date": "2009-10",
-   "country": "china",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 372
+   "days": 479
   },
   {
    "date": "2009-10",
@@ -6448,11 +6461,11 @@
   },
   {
    "date": "2009-10",
-   "country": "all_chargeability",
+   "country": "china",
    "block": "employment",
    "category": "EB3",
    "table": "FAD",
-   "days": 273
+   "days": 372
   },
   {
    "date": "2009-10",
@@ -6463,12 +6476,20 @@
    "days": 273
   },
   {
-   "date": "2010-07",
-   "country": "mexico",
-   "block": "family",
-   "category": "F4",
+   "date": "2009-10",
+   "country": "all_chargeability",
+   "block": "employment",
+   "category": "EB3",
    "table": "FAD",
-   "days": 282
+   "days": 273
+  },
+  {
+   "date": "2009-10",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 304
   },
   {
    "date": "2010-07",
@@ -6477,6 +6498,14 @@
    "category": "F3",
    "table": "FAD",
    "days": 235
+  },
+  {
+   "date": "2010-07",
+   "country": "mexico",
+   "block": "family",
+   "category": "F4",
+   "table": "FAD",
+   "days": 282
   },
   {
    "date": "2010-08",
@@ -6490,25 +6519,17 @@
    "date": "2010-10",
    "country": "mexico",
    "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 435
-  },
-  {
-   "date": "2010-10",
-   "country": "mexico",
-   "block": "employment",
    "category": "EB3_OW",
    "table": "FAD",
    "days": 40
   },
   {
-   "date": "2010-12",
-   "country": "philippines",
-   "block": "family",
-   "category": "F2B",
+   "date": "2010-10",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB3",
    "table": "FAD",
-   "days": 914
+   "days": 435
   },
   {
    "date": "2010-12",
@@ -6522,13 +6543,101 @@
    "date": "2010-12",
    "country": "philippines",
    "block": "family",
+   "category": "F2B",
+   "table": "FAD",
+   "days": 914
+  },
+  {
+   "date": "2010-12",
+   "country": "philippines",
+   "block": "family",
    "category": "F3",
    "table": "FAD",
    "days": 973
   },
   {
    "date": "2011-01",
+   "country": "india",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 943
+  },
+  {
+   "date": "2011-01",
+   "country": "china",
+   "block": "family",
+   "category": "F2B",
+   "table": "FAD",
+   "days": 778
+  },
+  {
+   "date": "2011-01",
+   "country": "all_chargeability",
+   "block": "family",
+   "category": "F2B",
+   "table": "FAD",
+   "days": 778
+  },
+  {
+   "date": "2011-01",
    "country": "philippines",
+   "block": "family",
+   "category": "F3",
+   "table": "FAD",
+   "days": 253
+  },
+  {
+   "date": "2011-01",
+   "country": "philippines",
+   "block": "family",
+   "category": "F1",
+   "table": "FAD",
+   "days": 1035
+  },
+  {
+   "date": "2011-01",
+   "country": "mexico",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 1795
+  },
+  {
+   "date": "2011-01",
+   "country": "india",
+   "block": "family",
+   "category": "F2B",
+   "table": "FAD",
+   "days": 778
+  },
+  {
+   "date": "2011-01",
+   "country": "india",
+   "block": "family",
+   "category": "F3",
+   "table": "FAD",
+   "days": 516
+  },
+  {
+   "date": "2011-01",
+   "country": "philippines",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 943
+  },
+  {
+   "date": "2011-01",
+   "country": "all_chargeability",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 943
+  },
+  {
+   "date": "2011-01",
+   "country": "china",
    "block": "family",
    "category": "F2A",
    "table": "FAD",
@@ -6544,11 +6653,11 @@
   },
   {
    "date": "2011-01",
-   "country": "china",
+   "country": "india",
    "block": "family",
-   "category": "F2A",
+   "category": "F1",
    "table": "FAD",
-   "days": 943
+   "days": 410
   },
   {
    "date": "2011-01",
@@ -6560,6 +6669,14 @@
   },
   {
    "date": "2011-01",
+   "country": "all_chargeability",
+   "block": "family",
+   "category": "F1",
+   "table": "FAD",
+   "days": 410
+  },
+  {
+   "date": "2011-01",
    "country": "china",
    "block": "family",
    "category": "F1",
@@ -6568,99 +6685,11 @@
   },
   {
    "date": "2011-01",
-   "country": "china",
-   "block": "family",
-   "category": "F2B",
-   "table": "FAD",
-   "days": 778
-  },
-  {
-   "date": "2011-01",
-   "country": "india",
-   "block": "family",
-   "category": "F2B",
-   "table": "FAD",
-   "days": 778
-  },
-  {
-   "date": "2011-01",
-   "country": "mexico",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 1795
-  },
-  {
-   "date": "2011-01",
-   "country": "all_chargeability",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 943
-  },
-  {
-   "date": "2011-01",
-   "country": "india",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 943
-  },
-  {
-   "date": "2011-01",
-   "country": "india",
-   "block": "family",
-   "category": "F1",
-   "table": "FAD",
-   "days": 410
-  },
-  {
-   "date": "2011-01",
-   "country": "all_chargeability",
-   "block": "family",
-   "category": "F2B",
-   "table": "FAD",
-   "days": 778
-  },
-  {
-   "date": "2011-01",
    "country": "all_chargeability",
    "block": "family",
    "category": "F3",
    "table": "FAD",
    "days": 516
-  },
-  {
-   "date": "2011-01",
-   "country": "india",
-   "block": "family",
-   "category": "F3",
-   "table": "FAD",
-   "days": 516
-  },
-  {
-   "date": "2011-01",
-   "country": "philippines",
-   "block": "family",
-   "category": "F1",
-   "table": "FAD",
-   "days": 1035
-  },
-  {
-   "date": "2011-01",
-   "country": "philippines",
-   "block": "family",
-   "category": "F3",
-   "table": "FAD",
-   "days": 253
-  },
-  {
-   "date": "2011-01",
-   "country": "all_chargeability",
-   "block": "family",
-   "category": "F1",
-   "table": "FAD",
-   "days": 410
   },
   {
    "date": "2011-02",
@@ -6672,7 +6701,7 @@
   },
   {
    "date": "2011-02",
-   "country": "india",
+   "country": "china",
    "block": "family",
    "category": "F4",
    "table": "FAD",
@@ -6680,7 +6709,7 @@
   },
   {
    "date": "2011-02",
-   "country": "china",
+   "country": "india",
    "block": "family",
    "category": "F4",
    "table": "FAD",
@@ -6689,14 +6718,6 @@
   {
    "date": "2011-03",
    "country": "china",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 365
-  },
-  {
-   "date": "2011-03",
-   "country": "all_chargeability",
    "block": "family",
    "category": "F2A",
    "table": "FAD",
@@ -6712,6 +6733,14 @@
   },
   {
    "date": "2011-03",
+   "country": "india",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 365
+  },
+  {
+   "date": "2011-03",
    "country": "philippines",
    "block": "family",
    "category": "F2A",
@@ -6720,19 +6749,11 @@
   },
   {
    "date": "2011-03",
-   "country": "india",
+   "country": "all_chargeability",
    "block": "family",
    "category": "F2A",
    "table": "FAD",
    "days": 365
-  },
-  {
-   "date": "2011-04",
-   "country": "india",
-   "block": "family",
-   "category": "F1",
-   "table": "FAD",
-   "days": 245
   },
   {
    "date": "2011-04",
@@ -6751,8 +6772,16 @@
    "days": 245
   },
   {
+   "date": "2011-04",
+   "country": "india",
+   "block": "family",
+   "category": "F1",
+   "table": "FAD",
+   "days": 245
+  },
+  {
    "date": "2012-05",
-   "country": "china",
+   "country": "india",
    "block": "employment",
    "category": "EB2",
    "table": "FAD",
@@ -6760,7 +6789,7 @@
   },
   {
    "date": "2012-05",
-   "country": "india",
+   "country": "china",
    "block": "employment",
    "category": "EB2",
    "table": "FAD",
@@ -6784,19 +6813,19 @@
   },
   {
    "date": "2012-10",
-   "country": "india",
-   "block": "employment",
-   "category": "EB2",
-   "table": "FAD",
-   "days": 1078
-  },
-  {
-   "date": "2012-10",
    "country": "china",
    "block": "employment",
    "category": "EB2",
    "table": "FAD",
    "days": 31
+  },
+  {
+   "date": "2012-10",
+   "country": "india",
+   "block": "employment",
+   "category": "EB2",
+   "table": "FAD",
+   "days": 1078
   },
   {
    "date": "2013-03",
@@ -6818,17 +6847,17 @@
    "date": "2013-12",
    "country": "india",
    "block": "employment",
-   "category": "EB2",
+   "category": "EB3",
    "table": "FAD",
-   "days": 1308
+   "days": 21
   },
   {
    "date": "2013-12",
    "country": "india",
    "block": "employment",
-   "category": "EB3",
+   "category": "EB2",
    "table": "FAD",
-   "days": 21
+   "days": 1308
   },
   {
    "date": "2014-02",
@@ -6848,19 +6877,19 @@
   },
   {
    "date": "2014-06",
-   "country": "mexico",
+   "country": "all_chargeability",
    "block": "employment",
-   "category": "EB3",
+   "category": "EB3_OW",
    "table": "FAD",
    "days": 549
   },
   {
    "date": "2014-06",
    "country": "all_chargeability",
-   "block": "family",
-   "category": "F2A",
+   "block": "employment",
+   "category": "EB3",
    "table": "FAD",
-   "days": 495
+   "days": 549
   },
   {
    "date": "2014-06",
@@ -6873,42 +6902,10 @@
   {
    "date": "2014-06",
    "country": "mexico",
-   "block": "employment",
-   "category": "EB3_OW",
-   "table": "FAD",
-   "days": 549
-  },
-  {
-   "date": "2014-06",
-   "country": "mexico",
    "block": "family",
    "category": "F2A",
    "table": "FAD",
    "days": 397
-  },
-  {
-   "date": "2014-06",
-   "country": "china",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 495
-  },
-  {
-   "date": "2014-06",
-   "country": "philippines",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 495
-  },
-  {
-   "date": "2014-06",
-   "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 549
   },
   {
    "date": "2014-06",
@@ -6921,6 +6918,22 @@
   {
    "date": "2014-06",
    "country": "china",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 495
+  },
+  {
+   "date": "2014-06",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 549
+  },
+  {
+   "date": "2014-06",
+   "country": "china",
    "block": "employment",
    "category": "EB3",
    "table": "FAD",
@@ -6928,11 +6941,27 @@
   },
   {
    "date": "2014-06",
-   "country": "all_chargeability",
+   "country": "mexico",
    "block": "employment",
    "category": "EB3_OW",
    "table": "FAD",
    "days": 549
+  },
+  {
+   "date": "2014-06",
+   "country": "all_chargeability",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 495
+  },
+  {
+   "date": "2014-06",
+   "country": "philippines",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 495
   },
   {
    "date": "2014-11",
@@ -6985,26 +7014,18 @@
   {
    "date": "2015-06",
    "country": "philippines",
-   "block": "family",
-   "category": "F1",
-   "table": "FAD",
-   "days": 1798
-  },
-  {
-   "date": "2015-06",
-   "country": "philippines",
    "block": "employment",
    "category": "EB3_OW",
    "table": "FAD",
    "days": 911
   },
   {
-   "date": "2015-08",
-   "country": "china",
-   "block": "employment",
-   "category": "EB3",
+   "date": "2015-06",
+   "country": "philippines",
+   "block": "family",
+   "category": "F1",
    "table": "FAD",
-   "days": 2648
+   "days": 1798
   },
   {
    "date": "2015-08",
@@ -7018,7 +7039,7 @@
    "date": "2015-08",
    "country": "philippines",
    "block": "employment",
-   "category": "EB3_OW",
+   "category": "EB3",
    "table": "FAD",
    "days": 214
   },
@@ -7026,17 +7047,17 @@
    "date": "2015-08",
    "country": "philippines",
    "block": "employment",
-   "category": "EB3",
+   "category": "EB3_OW",
    "table": "FAD",
    "days": 214
   },
   {
-   "date": "2015-09",
-   "country": "india",
+   "date": "2015-08",
+   "country": "china",
    "block": "employment",
-   "category": "EB2",
+   "category": "EB3",
    "table": "FAD",
-   "days": 1004
+   "days": 2648
   },
   {
    "date": "2015-09",
@@ -7047,12 +7068,12 @@
    "days": 2905
   },
   {
-   "date": "2015-10",
+   "date": "2015-09",
    "country": "india",
    "block": "employment",
-   "category": "EB3_OW",
+   "category": "EB2",
    "table": "FAD",
-   "days": 289
+   "days": 1004
   },
   {
    "date": "2015-10",
@@ -7071,12 +7092,12 @@
    "days": 245
   },
   {
-   "date": "2016-06",
+   "date": "2015-10",
    "country": "india",
-   "block": "family",
-   "category": "F4",
+   "block": "employment",
+   "category": "EB3_OW",
    "table": "FAD",
-   "days": 932
+   "days": 289
   },
   {
    "date": "2016-06",
@@ -7085,6 +7106,22 @@
    "category": "EB3",
    "table": "FAD",
    "days": 1322
+  },
+  {
+   "date": "2016-06",
+   "country": "china",
+   "block": "family",
+   "category": "F4",
+   "table": "FAD",
+   "days": 202
+  },
+  {
+   "date": "2016-06",
+   "country": "india",
+   "block": "family",
+   "category": "F4",
+   "table": "FAD",
+   "days": 932
   },
   {
    "date": "2016-06",
@@ -7103,14 +7140,6 @@
    "days": 1513
   },
   {
-   "date": "2016-06",
-   "country": "china",
-   "block": "family",
-   "category": "F4",
-   "table": "FAD",
-   "days": 202
-  },
-  {
    "date": "2016-07",
    "country": "china",
    "block": "employment",
@@ -7120,43 +7149,11 @@
   },
   {
    "date": "2016-10",
-   "country": "china",
-   "block": "employment",
-   "category": "EB2",
-   "table": "DFF",
-   "days": 92
-  },
-  {
-   "date": "2016-10",
-   "country": "mexico",
-   "block": "family",
-   "category": "F4",
-   "table": "DFF",
-   "days": 182
-  },
-  {
-   "date": "2016-10",
    "country": "philippines",
    "block": "family",
    "category": "F3",
    "table": "DFF",
    "days": 212
-  },
-  {
-   "date": "2016-10",
-   "country": "china",
-   "block": "employment",
-   "category": "EB5_RC",
-   "table": "DFF",
-   "days": 320
-  },
-  {
-   "date": "2016-10",
-   "country": "china",
-   "block": "employment",
-   "category": "EB3",
-   "table": "DFF",
-   "days": 365
   },
   {
    "date": "2016-10",
@@ -7175,12 +7172,36 @@
    "days": 70
   },
   {
-   "date": "2017-05",
+   "date": "2016-10",
    "country": "china",
    "block": "employment",
-   "category": "EB3_OW",
+   "category": "EB2",
    "table": "DFF",
-   "days": 426
+   "days": 92
+  },
+  {
+   "date": "2016-10",
+   "country": "china",
+   "block": "employment",
+   "category": "EB3",
+   "table": "DFF",
+   "days": 365
+  },
+  {
+   "date": "2016-10",
+   "country": "china",
+   "block": "employment",
+   "category": "EB5_RC",
+   "table": "DFF",
+   "days": 320
+  },
+  {
+   "date": "2016-10",
+   "country": "mexico",
+   "block": "family",
+   "category": "F4",
+   "table": "DFF",
+   "days": 182
   },
   {
    "date": "2017-05",
@@ -7189,6 +7210,14 @@
    "category": "EB2",
    "table": "DFF",
    "days": 80
+  },
+  {
+   "date": "2017-05",
+   "country": "china",
+   "block": "employment",
+   "category": "EB3_OW",
+   "table": "DFF",
+   "days": 426
   },
   {
    "date": "2017-07",
@@ -7218,9 +7247,9 @@
    "date": "2017-09",
    "country": "all_chargeability",
    "block": "family",
-   "category": "F1",
+   "category": "F4",
    "table": "FAD",
-   "days": 235
+   "days": 858
   },
   {
    "date": "2017-09",
@@ -7232,7 +7261,7 @@
   },
   {
    "date": "2017-09",
-   "country": "china",
+   "country": "all_chargeability",
    "block": "family",
    "category": "F1",
    "table": "FAD",
@@ -7248,19 +7277,11 @@
   },
   {
    "date": "2017-09",
-   "country": "all_chargeability",
-   "block": "family",
-   "category": "F4",
-   "table": "FAD",
-   "days": 858
-  },
-  {
-   "date": "2017-12",
-   "country": "philippines",
+   "country": "china",
    "block": "family",
    "category": "F1",
    "table": "FAD",
-   "days": 730
+   "days": 235
   },
   {
    "date": "2017-12",
@@ -7271,10 +7292,18 @@
    "days": 184
   },
   {
+   "date": "2017-12",
+   "country": "philippines",
+   "block": "family",
+   "category": "F1",
+   "table": "FAD",
+   "days": 730
+  },
+  {
    "date": "2018-02",
    "country": "china",
    "block": "employment",
-   "category": "EB5_NONRC",
+   "category": "EB5_RC",
    "table": "DFF",
    "days": 30
   },
@@ -7282,7 +7311,7 @@
    "date": "2018-02",
    "country": "china",
    "block": "employment",
-   "category": "EB5_RC",
+   "category": "EB5_NONRC",
    "table": "DFF",
    "days": 30
   },
@@ -7314,33 +7343,25 @@
    "date": "2018-09",
    "country": "china",
    "block": "family",
-   "category": "F3",
+   "category": "F1",
    "table": "FAD",
-   "days": 45
+   "days": 30
   },
   {
    "date": "2018-09",
    "country": "philippines",
    "block": "employment",
-   "category": "EB3_OW",
+   "category": "EB2",
    "table": "FAD",
-   "days": 212
-  },
-  {
-   "date": "2018-09",
-   "country": "india",
-   "block": "family",
-   "category": "F3",
-   "table": "FAD",
-   "days": 45
+   "days": 1095
   },
   {
    "date": "2018-09",
    "country": "china",
    "block": "family",
-   "category": "F1",
+   "category": "F3",
    "table": "FAD",
-   "days": 30
+   "days": 45
   },
   {
    "date": "2018-09",
@@ -7357,22 +7378,6 @@
    "category": "EB3_OW",
    "table": "FAD",
    "days": 2192
-  },
-  {
-   "date": "2018-09",
-   "country": "all_chargeability",
-   "block": "family",
-   "category": "F3",
-   "table": "FAD",
-   "days": 45
-  },
-  {
-   "date": "2018-09",
-   "country": "philippines",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 212
   },
   {
    "date": "2018-09",
@@ -7385,18 +7390,18 @@
   {
    "date": "2018-09",
    "country": "india",
-   "block": "employment",
-   "category": "EB2",
+   "block": "family",
+   "category": "F1",
    "table": "FAD",
-   "days": 804
+   "days": 30
   },
   {
    "date": "2018-09",
    "country": "india",
    "block": "family",
-   "category": "F1",
+   "category": "F3",
    "table": "FAD",
-   "days": 30
+   "days": 45
   },
   {
    "date": "2018-09",
@@ -7408,11 +7413,11 @@
   },
   {
    "date": "2018-09",
-   "country": "india",
+   "country": "philippines",
    "block": "employment",
-   "category": "EB3",
+   "category": "EB3_OW",
    "table": "FAD",
-   "days": 2192
+   "days": 212
   },
   {
    "date": "2018-09",
@@ -7421,6 +7426,46 @@
    "category": "F1",
    "table": "FAD",
    "days": 30
+  },
+  {
+   "date": "2018-09",
+   "country": "india",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 2192
+  },
+  {
+   "date": "2018-09",
+   "country": "india",
+   "block": "employment",
+   "category": "EB2",
+   "table": "FAD",
+   "days": 804
+  },
+  {
+   "date": "2018-09",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 219
+  },
+  {
+   "date": "2018-09",
+   "country": "all_chargeability",
+   "block": "family",
+   "category": "F3",
+   "table": "FAD",
+   "days": 45
+  },
+  {
+   "date": "2018-09",
+   "country": "philippines",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 212
   },
   {
    "date": "2018-09",
@@ -7434,29 +7479,13 @@
    "date": "2018-09",
    "country": "all_chargeability",
    "block": "employment",
-   "category": "EB2",
+   "category": "EB3",
    "table": "FAD",
-   "days": 1095
+   "days": 219
   },
   {
    "date": "2018-09",
    "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 219
-  },
-  {
-   "date": "2018-09",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 219
-  },
-  {
-   "date": "2018-09",
-   "country": "philippines",
    "block": "employment",
    "category": "EB2",
    "table": "FAD",
@@ -7481,26 +7510,18 @@
   {
    "date": "2019-07",
    "country": "mexico",
-   "block": "employment",
-   "category": "EB4_RW",
-   "table": "FAD",
-   "days": 822
-  },
-  {
-   "date": "2019-07",
-   "country": "mexico",
-   "block": "family",
-   "category": "F1",
-   "table": "FAD",
-   "days": 372
-  },
-  {
-   "date": "2019-07",
-   "country": "mexico",
    "block": "family",
    "category": "F3",
    "table": "FAD",
    "days": 236
+  },
+  {
+   "date": "2019-07",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB4",
+   "table": "FAD",
+   "days": 822
   },
   {
    "date": "2019-07",
@@ -7513,10 +7534,26 @@
   {
    "date": "2019-07",
    "country": "mexico",
+   "block": "family",
+   "category": "F1",
+   "table": "FAD",
+   "days": 372
+  },
+  {
+   "date": "2019-07",
+   "country": "mexico",
    "block": "employment",
-   "category": "EB4",
+   "category": "EB4_RW",
    "table": "FAD",
    "days": 822
+  },
+  {
+   "date": "2019-08",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB3_OW",
+   "table": "FAD",
+   "days": 123
   },
   {
    "date": "2019-08",
@@ -7530,17 +7567,33 @@
    "date": "2019-08",
    "country": "philippines",
    "block": "employment",
+   "category": "EB3_OW",
+   "table": "FAD",
+   "days": 853
+  },
+  {
+   "date": "2019-08",
+   "country": "philippines",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 853
+  },
+  {
+   "date": "2019-08",
+   "country": "philippines",
+   "block": "employment",
    "category": "EB1",
    "table": "FAD",
    "days": 660
   },
   {
    "date": "2019-08",
-   "country": "india",
+   "country": "mexico",
    "block": "employment",
-   "category": "EB3_OW",
+   "category": "EB1",
    "table": "FAD",
-   "days": 1277
+   "days": 660
   },
   {
    "date": "2019-08",
@@ -7552,6 +7605,14 @@
   },
   {
    "date": "2019-08",
+   "country": "china",
+   "block": "employment",
+   "category": "EB1",
+   "table": "FAD",
+   "days": 311
+  },
+  {
+   "date": "2019-08",
    "country": "india",
    "block": "employment",
    "category": "EB3",
@@ -7562,57 +7623,17 @@
    "date": "2019-08",
    "country": "all_chargeability",
    "block": "employment",
-   "category": "EB3_OW",
-   "table": "FAD",
-   "days": 123
-  },
-  {
-   "date": "2019-08",
-   "country": "philippines",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 853
-  },
-  {
-   "date": "2019-08",
-   "country": "china",
-   "block": "employment",
-   "category": "EB1",
-   "table": "FAD",
-   "days": 311
-  },
-  {
-   "date": "2019-08",
-   "country": "mexico",
-   "block": "employment",
    "category": "EB1",
    "table": "FAD",
    "days": 660
   },
   {
    "date": "2019-08",
-   "country": "philippines",
+   "country": "india",
    "block": "employment",
    "category": "EB3_OW",
    "table": "FAD",
-   "days": 853
-  },
-  {
-   "date": "2019-08",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB3_OW",
-   "table": "FAD",
-   "days": 123
-  },
-  {
-   "date": "2019-08",
-   "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 123
+   "days": 1277
   },
   {
    "date": "2019-08",
@@ -7626,25 +7647,17 @@
    "date": "2019-08",
    "country": "all_chargeability",
    "block": "employment",
-   "category": "EB1",
+   "category": "EB3_OW",
    "table": "FAD",
-   "days": 660
+   "days": 123
   },
   {
-   "date": "2019-09",
-   "country": "china",
-   "block": "employment",
-   "category": "EB1",
-   "table": "FAD",
-   "days": 912
-  },
-  {
-   "date": "2019-09",
-   "country": "india",
+   "date": "2019-08",
+   "country": "all_chargeability",
    "block": "employment",
    "category": "EB3",
    "table": "FAD",
-   "days": 184
+   "days": 123
   },
   {
    "date": "2019-09",
@@ -7658,31 +7671,31 @@
    "date": "2019-09",
    "country": "india",
    "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 184
+  },
+  {
+   "date": "2019-09",
+   "country": "india",
+   "block": "employment",
    "category": "EB3_OW",
    "table": "FAD",
    "days": 184
   },
   {
-   "date": "2019-10",
+   "date": "2019-09",
    "country": "china",
    "block": "employment",
    "category": "EB1",
-   "table": "DFF",
-   "days": 30
-  },
-  {
-   "date": "2019-10",
-   "country": "china",
-   "block": "employment",
-   "category": "EB2",
-   "table": "DFF",
-   "days": 304
+   "table": "FAD",
+   "days": 912
   },
   {
    "date": "2019-10",
    "country": "india",
    "block": "employment",
-   "category": "EB3_OW",
+   "category": "EB3",
    "table": "DFF",
    "days": 59
   },
@@ -7704,9 +7717,25 @@
   },
   {
    "date": "2019-10",
+   "country": "china",
+   "block": "employment",
+   "category": "EB2",
+   "table": "DFF",
+   "days": 304
+  },
+  {
+   "date": "2019-10",
+   "country": "china",
+   "block": "employment",
+   "category": "EB1",
+   "table": "DFF",
+   "days": 30
+  },
+  {
+   "date": "2019-10",
    "country": "india",
    "block": "employment",
-   "category": "EB3",
+   "category": "EB3_OW",
    "table": "DFF",
    "days": 59
   },
@@ -7746,7 +7775,7 @@
    "date": "2020-12",
    "country": "india",
    "block": "employment",
-   "category": "EB3_OW",
+   "category": "EB3",
    "table": "DFF",
    "days": 365
   },
@@ -7754,7 +7783,7 @@
    "date": "2020-12",
    "country": "india",
    "block": "employment",
-   "category": "EB3",
+   "category": "EB3_OW",
    "table": "DFF",
    "days": 365
   },
@@ -7763,14 +7792,6 @@
    "country": "india",
    "block": "employment",
    "category": "EB3",
-   "table": "DFF",
-   "days": 52
-  },
-  {
-   "date": "2021-10",
-   "country": "india",
-   "block": "employment",
-   "category": "EB3_OW",
    "table": "DFF",
    "days": 52
   },
@@ -7783,27 +7804,19 @@
    "days": 167
   },
   {
-   "date": "2021-11",
+   "date": "2021-10",
    "country": "india",
    "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 717
-  },
-  {
-   "date": "2021-11",
-   "country": "india",
-   "block": "employment",
-   "category": "EB3",
+   "category": "EB3_OW",
    "table": "DFF",
-   "days": 717
+   "days": 52
   },
   {
    "date": "2021-11",
    "country": "india",
    "block": "employment",
    "category": "EB3_OW",
-   "table": "FAD",
+   "table": "DFF",
    "days": 717
   },
   {
@@ -7813,6 +7826,14 @@
    "category": "EB3",
    "table": "FAD",
    "days": 292
+  },
+  {
+   "date": "2021-11",
+   "country": "india",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 717
   },
   {
    "date": "2021-11",
@@ -7827,16 +7848,16 @@
    "country": "india",
    "block": "employment",
    "category": "EB3_OW",
-   "table": "DFF",
+   "table": "FAD",
    "days": 717
   },
   {
-   "date": "2022-10",
-   "country": "china",
+   "date": "2021-11",
+   "country": "india",
    "block": "employment",
-   "category": "EB5_UNRESERVED",
-   "table": "FAD",
-   "days": 275
+   "category": "EB3",
+   "table": "DFF",
+   "days": 717
   },
   {
    "date": "2022-10",
@@ -7845,6 +7866,14 @@
    "category": "EB2",
    "table": "FAD",
    "days": 974
+  },
+  {
+   "date": "2022-10",
+   "country": "china",
+   "block": "employment",
+   "category": "EB5_UNRESERVED",
+   "table": "FAD",
+   "days": 275
   },
   {
    "date": "2022-10",
@@ -7872,7 +7901,7 @@
   },
   {
    "date": "2023-02",
-   "country": "all_chargeability",
+   "country": "mexico",
    "block": "employment",
    "category": "EB3_OW",
    "table": "FAD",
@@ -7888,15 +7917,7 @@
   },
   {
    "date": "2023-02",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB3_OW",
-   "table": "FAD",
-   "days": 152
-  },
-  {
-   "date": "2023-02",
-   "country": "mexico",
+   "country": "all_chargeability",
    "block": "employment",
    "category": "EB3_OW",
    "table": "DFF",
@@ -7905,6 +7926,14 @@
   {
    "date": "2023-02",
    "country": "all_chargeability",
+   "block": "employment",
+   "category": "EB3_OW",
+   "table": "FAD",
+   "days": 152
+  },
+  {
+   "date": "2023-02",
+   "country": "mexico",
    "block": "employment",
    "category": "EB3_OW",
    "table": "DFF",
@@ -7920,30 +7949,6 @@
   },
   {
    "date": "2023-03",
-   "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB4",
-   "table": "FAD",
-   "days": 141
-  },
-  {
-   "date": "2023-03",
-   "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB4_RW",
-   "table": "FAD",
-   "days": 141
-  },
-  {
-   "date": "2023-03",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB4",
-   "table": "DFF",
-   "days": 44
-  },
-  {
-   "date": "2023-03",
    "country": "philippines",
    "block": "employment",
    "category": "EB4_RW",
@@ -7952,19 +7957,51 @@
   },
   {
    "date": "2023-03",
-   "country": "mexico",
+   "country": "philippines",
    "block": "employment",
    "category": "EB4_RW",
-   "table": "DFF",
-   "days": 44
+   "table": "FAD",
+   "days": 141
+  },
+  {
+   "date": "2023-03",
+   "country": "all_chargeability",
+   "block": "employment",
+   "category": "EB4_RW",
+   "table": "FAD",
+   "days": 141
   },
   {
    "date": "2023-03",
    "country": "india",
    "block": "employment",
-   "category": "EB4",
+   "category": "EB4_RW",
    "table": "DFF",
    "days": 477
+  },
+  {
+   "date": "2023-03",
+   "country": "all_chargeability",
+   "block": "employment",
+   "category": "EB4",
+   "table": "FAD",
+   "days": 141
+  },
+  {
+   "date": "2023-03",
+   "country": "all_chargeability",
+   "block": "employment",
+   "category": "EB4_RW",
+   "table": "DFF",
+   "days": 143
+  },
+  {
+   "date": "2023-03",
+   "country": "philippines",
+   "block": "employment",
+   "category": "EB4",
+   "table": "DFF",
+   "days": 143
   },
   {
    "date": "2023-03",
@@ -7976,78 +8013,6 @@
   },
   {
    "date": "2023-03",
-   "country": "philippines",
-   "block": "employment",
-   "category": "EB4",
-   "table": "FAD",
-   "days": 141
-  },
-  {
-   "date": "2023-03",
-   "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB4",
-   "table": "DFF",
-   "days": 143
-  },
-  {
-   "date": "2023-03",
-   "country": "philippines",
-   "block": "employment",
-   "category": "EB4_RW",
-   "table": "FAD",
-   "days": 141
-  },
-  {
-   "date": "2023-03",
-   "country": "china",
-   "block": "employment",
-   "category": "EB4",
-   "table": "FAD",
-   "days": 141
-  },
-  {
-   "date": "2023-03",
-   "country": "china",
-   "block": "employment",
-   "category": "EB4_RW",
-   "table": "DFF",
-   "days": 143
-  },
-  {
-   "date": "2023-03",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB4",
-   "table": "FAD",
-   "days": 45
-  },
-  {
-   "date": "2023-03",
-   "country": "china",
-   "block": "employment",
-   "category": "EB4_RW",
-   "table": "FAD",
-   "days": 141
-  },
-  {
-   "date": "2023-03",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB4_RW",
-   "table": "FAD",
-   "days": 45
-  },
-  {
-   "date": "2023-03",
-   "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB4_RW",
-   "table": "DFF",
-   "days": 143
-  },
-  {
-   "date": "2023-03",
    "country": "india",
    "block": "employment",
    "category": "EB4",
@@ -8056,22 +8021,70 @@
   },
   {
    "date": "2023-03",
-   "country": "philippines",
-   "block": "employment",
-   "category": "EB4",
-   "table": "DFF",
-   "days": 143
-  },
-  {
-   "date": "2023-03",
    "country": "india",
    "block": "employment",
-   "category": "EB4_RW",
+   "category": "EB4",
    "table": "DFF",
    "days": 477
   },
   {
    "date": "2023-03",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB4",
+   "table": "FAD",
+   "days": 45
+  },
+  {
+   "date": "2023-03",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB4",
+   "table": "DFF",
+   "days": 44
+  },
+  {
+   "date": "2023-03",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB4_RW",
+   "table": "FAD",
+   "days": 45
+  },
+  {
+   "date": "2023-03",
+   "country": "china",
+   "block": "employment",
+   "category": "EB4_RW",
+   "table": "FAD",
+   "days": 141
+  },
+  {
+   "date": "2023-03",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB4_RW",
+   "table": "DFF",
+   "days": 44
+  },
+  {
+   "date": "2023-03",
+   "country": "all_chargeability",
+   "block": "employment",
+   "category": "EB4",
+   "table": "DFF",
+   "days": 143
+  },
+  {
+   "date": "2023-03",
+   "country": "china",
+   "block": "employment",
+   "category": "EB4",
+   "table": "FAD",
+   "days": 141
+  },
+  {
+   "date": "2023-03",
    "country": "india",
    "block": "employment",
    "category": "EB4_RW",
@@ -8079,36 +8092,36 @@
    "days": 478
   },
   {
-   "date": "2023-04",
-   "country": "mexico",
+   "date": "2023-03",
+   "country": "china",
    "block": "employment",
-   "category": "EB2",
-   "table": "FAD",
-   "days": 123
+   "category": "EB4_RW",
+   "table": "DFF",
+   "days": 143
   },
   {
-   "date": "2023-04",
+   "date": "2023-03",
    "country": "philippines",
    "block": "employment",
    "category": "EB4",
-   "table": "DFF",
-   "days": 1247
-  },
-  {
-   "date": "2023-04",
-   "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB4_RW",
    "table": "FAD",
-   "days": 1249
+   "days": 141
   },
   {
    "date": "2023-04",
    "country": "india",
    "block": "employment",
    "category": "EB4_RW",
-   "table": "DFF",
-   "days": 913
+   "table": "FAD",
+   "days": 912
+  },
+  {
+   "date": "2023-04",
+   "country": "philippines",
+   "block": "employment",
+   "category": "EB2",
+   "table": "FAD",
+   "days": 123
   },
   {
    "date": "2023-04",
@@ -8120,27 +8133,91 @@
   },
   {
    "date": "2023-04",
-   "country": "india",
+   "country": "mexico",
    "block": "employment",
    "category": "EB4_RW",
    "table": "FAD",
-   "days": 912
+   "days": 700
+  },
+  {
+   "date": "2023-04",
+   "country": "india",
+   "block": "employment",
+   "category": "EB4_RW",
+   "table": "DFF",
+   "days": 913
   },
   {
    "date": "2023-04",
    "country": "philippines",
    "block": "employment",
-   "category": "EB2",
+   "category": "EB4_RW",
    "table": "FAD",
-   "days": 123
+   "days": 1249
+  },
+  {
+   "date": "2023-04",
+   "country": "philippines",
+   "block": "employment",
+   "category": "EB4",
+   "table": "DFF",
+   "days": 1247
+  },
+  {
+   "date": "2023-04",
+   "country": "china",
+   "block": "employment",
+   "category": "EB4_RW",
+   "table": "FAD",
+   "days": 1249
+  },
+  {
+   "date": "2023-04",
+   "country": "china",
+   "block": "employment",
+   "category": "EB4_RW",
+   "table": "DFF",
+   "days": 1247
+  },
+  {
+   "date": "2023-04",
+   "country": "philippines",
+   "block": "employment",
+   "category": "EB4",
+   "table": "FAD",
+   "days": 1249
+  },
+  {
+   "date": "2023-04",
+   "country": "china",
+   "block": "employment",
+   "category": "EB4",
+   "table": "FAD",
+   "days": 1249
+  },
+  {
+   "date": "2023-04",
+   "country": "india",
+   "block": "employment",
+   "category": "EB4",
+   "table": "FAD",
+   "days": 912
   },
   {
    "date": "2023-04",
    "country": "mexico",
-   "block": "family",
-   "category": "F2A",
+   "block": "employment",
+   "category": "EB4",
+   "table": "DFF",
+   "days": 701
+  },
+  {
+   "date": "2023-04",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB4",
    "table": "FAD",
-   "days": 172
+   "days": 700
   },
   {
    "date": "2023-04",
@@ -8152,55 +8229,15 @@
   },
   {
    "date": "2023-04",
-   "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB4",
-   "table": "DFF",
-   "days": 1247
-  },
-  {
-   "date": "2023-04",
-   "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB4",
-   "table": "FAD",
-   "days": 1249
-  },
-  {
-   "date": "2023-04",
-   "country": "india",
-   "block": "employment",
-   "category": "EB4",
-   "table": "FAD",
-   "days": 912
-  },
-  {
-   "date": "2023-04",
-   "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB4_RW",
-   "table": "DFF",
-   "days": 1247
-  },
-  {
-   "date": "2023-04",
-   "country": "philippines",
-   "block": "employment",
-   "category": "EB4",
-   "table": "FAD",
-   "days": 1249
-  },
-  {
-   "date": "2023-04",
    "country": "mexico",
    "block": "employment",
-   "category": "EB4_RW",
+   "category": "EB2",
    "table": "FAD",
-   "days": 700
+   "days": 123
   },
   {
    "date": "2023-04",
-   "country": "china",
+   "country": "all_chargeability",
    "block": "employment",
    "category": "EB4",
    "table": "DFF",
@@ -8209,22 +8246,14 @@
   {
    "date": "2023-04",
    "country": "mexico",
-   "block": "employment",
-   "category": "EB4",
+   "block": "family",
+   "category": "F2A",
    "table": "FAD",
-   "days": 700
+   "days": 172
   },
   {
    "date": "2023-04",
-   "country": "china",
-   "block": "employment",
-   "category": "EB4_RW",
-   "table": "FAD",
-   "days": 1249
-  },
-  {
-   "date": "2023-04",
-   "country": "china",
+   "country": "all_chargeability",
    "block": "employment",
    "category": "EB4_RW",
    "table": "DFF",
@@ -8232,11 +8261,27 @@
   },
   {
    "date": "2023-04",
-   "country": "philippines",
+   "country": "all_chargeability",
    "block": "employment",
    "category": "EB4_RW",
    "table": "FAD",
    "days": 1249
+  },
+  {
+   "date": "2023-04",
+   "country": "philippines",
+   "block": "employment",
+   "category": "EB4_RW",
+   "table": "DFF",
+   "days": 1247
+  },
+  {
+   "date": "2023-04",
+   "country": "china",
+   "block": "employment",
+   "category": "EB4",
+   "table": "DFF",
+   "days": 1247
   },
   {
    "date": "2023-04",
@@ -8256,23 +8301,7 @@
   },
   {
    "date": "2023-04",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB4",
-   "table": "DFF",
-   "days": 701
-  },
-  {
-   "date": "2023-04",
-   "country": "philippines",
-   "block": "employment",
-   "category": "EB4_RW",
-   "table": "DFF",
-   "days": 1247
-  },
-  {
-   "date": "2023-04",
-   "country": "china",
+   "country": "all_chargeability",
    "block": "employment",
    "category": "EB4",
    "table": "FAD",
@@ -8280,7 +8309,7 @@
   },
   {
    "date": "2023-05",
-   "country": "all_chargeability",
+   "country": "philippines",
    "block": "employment",
    "category": "EB2",
    "table": "FAD",
@@ -8296,7 +8325,7 @@
   },
   {
    "date": "2023-05",
-   "country": "philippines",
+   "country": "all_chargeability",
    "block": "employment",
    "category": "EB2",
    "table": "FAD",
@@ -8352,22 +8381,6 @@
   },
   {
    "date": "2023-08",
-   "country": "philippines",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 1066
-  },
-  {
-   "date": "2023-08",
-   "country": "philippines",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 641
-  },
-  {
-   "date": "2023-08",
    "country": "india",
    "block": "family",
    "category": "F2A",
@@ -8376,27 +8389,11 @@
   },
   {
    "date": "2023-08",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 641
-  },
-  {
-   "date": "2023-08",
-   "country": "all_chargeability",
+   "country": "china",
    "block": "family",
    "category": "F2A",
    "table": "FAD",
    "days": 1066
-  },
-  {
-   "date": "2023-08",
-   "country": "mexico",
-   "block": "family",
-   "category": "F2A",
-   "table": "FAD",
-   "days": 791
   },
   {
    "date": "2023-08",
@@ -8408,6 +8405,38 @@
   },
   {
    "date": "2023-08",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 641
+  },
+  {
+   "date": "2023-08",
+   "country": "philippines",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 641
+  },
+  {
+   "date": "2023-08",
+   "country": "philippines",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 1066
+  },
+  {
+   "date": "2023-08",
+   "country": "all_chargeability",
+   "block": "family",
+   "category": "F2A",
+   "table": "FAD",
+   "days": 1066
+  },
+  {
+   "date": "2023-08",
    "country": "all_chargeability",
    "block": "employment",
    "category": "EB3",
@@ -8416,10 +8445,18 @@
   },
   {
    "date": "2023-08",
-   "country": "china",
+   "country": "mexico",
    "block": "family",
    "category": "F2A",
    "table": "FAD",
+   "days": 791
+  },
+  {
+   "date": "2023-10",
+   "country": "india",
+   "block": "employment",
+   "category": "EB1",
+   "table": "DFF",
    "days": 1066
   },
   {
@@ -8432,7 +8469,7 @@
   },
   {
    "date": "2023-10",
-   "country": "all_chargeability",
+   "country": "mexico",
    "block": "employment",
    "category": "EB3",
    "table": "DFF",
@@ -8448,15 +8485,7 @@
   },
   {
    "date": "2023-10",
-   "country": "india",
-   "block": "employment",
-   "category": "EB1",
-   "table": "DFF",
-   "days": 1066
-  },
-  {
-   "date": "2023-10",
-   "country": "mexico",
+   "country": "all_chargeability",
    "block": "employment",
    "category": "EB3",
    "table": "DFF",
@@ -8464,14 +8493,6 @@
   },
   {
    "date": "2024-07",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 356
-  },
-  {
-   "date": "2024-07",
    "country": "philippines",
    "block": "employment",
    "category": "EB3",
@@ -8487,12 +8508,36 @@
    "days": 356
   },
   {
+   "date": "2024-07",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 356
+  },
+  {
+   "date": "2024-09",
+   "country": "all_chargeability",
+   "block": "employment",
+   "category": "EB3_OW",
+   "table": "FAD",
+   "days": 31
+  },
+  {
    "date": "2024-09",
    "country": "mexico",
    "block": "employment",
    "category": "EB3_OW",
    "table": "FAD",
    "days": 31
+  },
+  {
+   "date": "2024-09",
+   "country": "all_chargeability",
+   "block": "employment",
+   "category": "EB3",
+   "table": "FAD",
+   "days": 365
   },
   {
    "date": "2024-09",
@@ -8504,23 +8549,7 @@
   },
   {
    "date": "2024-09",
-   "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB3_OW",
-   "table": "FAD",
-   "days": 31
-  },
-  {
-   "date": "2024-09",
    "country": "mexico",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 365
-  },
-  {
-   "date": "2024-09",
-   "country": "all_chargeability",
    "block": "employment",
    "category": "EB3",
    "table": "FAD",
@@ -8530,9 +8559,9 @@
    "date": "2024-10",
    "country": "china",
    "block": "employment",
-   "category": "EB3",
+   "category": "EB5_UNRESERVED",
    "table": "DFF",
-   "days": 228
+   "days": 92
   },
   {
    "date": "2024-10",
@@ -8546,29 +8575,13 @@
    "date": "2024-10",
    "country": "china",
    "block": "employment",
-   "category": "EB5_UNRESERVED",
+   "category": "EB3",
    "table": "DFF",
-   "days": 92
+   "days": 228
   },
   {
    "date": "2025-03",
    "country": "philippines",
-   "block": "employment",
-   "category": "EB4",
-   "table": "FAD",
-   "days": 519
-  },
-  {
-   "date": "2025-03",
-   "country": "india",
-   "block": "employment",
-   "category": "EB4",
-   "table": "FAD",
-   "days": 519
-  },
-  {
-   "date": "2025-03",
-   "country": "china",
    "block": "employment",
    "category": "EB4",
    "table": "FAD",
@@ -8584,31 +8597,7 @@
   },
   {
    "date": "2025-03",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB4",
-   "table": "FAD",
-   "days": 519
-  },
-  {
-   "date": "2025-03",
-   "country": "all_chargeability",
-   "block": "employment",
-   "category": "EB4",
-   "table": "FAD",
-   "days": 519
-  },
-  {
-   "date": "2025-03",
    "country": "philippines",
-   "block": "employment",
-   "category": "EB4_RW",
-   "table": "FAD",
-   "days": 519
-  },
-  {
-   "date": "2025-03",
-   "country": "mexico",
    "block": "employment",
    "category": "EB4_RW",
    "table": "FAD",
@@ -8624,6 +8613,14 @@
   },
   {
    "date": "2025-03",
+   "country": "all_chargeability",
+   "block": "employment",
+   "category": "EB4",
+   "table": "FAD",
+   "days": 519
+  },
+  {
+   "date": "2025-03",
    "country": "china",
    "block": "employment",
    "category": "EB4_RW",
@@ -8631,12 +8628,36 @@
    "days": 519
   },
   {
-   "date": "2025-04",
+   "date": "2025-03",
    "country": "china",
    "block": "employment",
-   "category": "EB5_UNRESERVED",
+   "category": "EB4",
    "table": "FAD",
-   "days": 905
+   "days": 519
+  },
+  {
+   "date": "2025-03",
+   "country": "india",
+   "block": "employment",
+   "category": "EB4",
+   "table": "FAD",
+   "days": 519
+  },
+  {
+   "date": "2025-03",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB4",
+   "table": "FAD",
+   "days": 519
+  },
+  {
+   "date": "2025-03",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB4_RW",
+   "table": "FAD",
+   "days": 519
   },
   {
    "date": "2025-04",
@@ -8645,6 +8666,14 @@
    "category": "EB5_UNRESERVED",
    "table": "FAD",
    "days": 792
+  },
+  {
+   "date": "2025-04",
+   "country": "china",
+   "block": "employment",
+   "category": "EB5_UNRESERVED",
+   "table": "FAD",
+   "days": 905
   },
   {
    "date": "2025-05",
@@ -8715,32 +8744,16 @@
    "country": "all_chargeability",
    "block": "employment",
    "category": "EB3_OW",
-   "table": "DFF",
-   "days": 61
-  },
-  {
-   "date": "2026-10",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB3_OW",
-   "table": "DFF",
-   "days": 61
-  },
-  {
-   "date": "2026-10",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB3",
-   "table": "FAD",
-   "days": 109
-  },
-  {
-   "date": "2026-10",
-   "country": "mexico",
-   "block": "employment",
-   "category": "EB3_OW",
    "table": "FAD",
    "days": 90
+  },
+  {
+   "date": "2026-10",
+   "country": "all_chargeability",
+   "block": "employment",
+   "category": "EB3_OW",
+   "table": "DFF",
+   "days": 61
   },
   {
    "date": "2026-10",
@@ -8752,15 +8765,31 @@
   },
   {
    "date": "2026-10",
-   "country": "all_chargeability",
+   "country": "mexico",
    "block": "employment",
-   "category": "EB3_OW",
+   "category": "EB3",
    "table": "FAD",
-   "days": 90
+   "days": 109
   },
   {
    "date": "2026-10",
    "country": "philippines",
+   "block": "employment",
+   "category": "EB3_OW",
+   "table": "DFF",
+   "days": 61
+  },
+  {
+   "date": "2026-10",
+   "country": "mexico",
+   "block": "employment",
+   "category": "EB3_OW",
+   "table": "FAD",
+   "days": 90
+  },
+  {
+   "date": "2026-10",
+   "country": "mexico",
    "block": "employment",
    "category": "EB3_OW",
    "table": "DFF",

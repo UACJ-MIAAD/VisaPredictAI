@@ -242,12 +242,12 @@
  ],
  "cleaning_ledger": {
   "vintage": "2027-01",
-  "n_rows": 28511,
-  "n_series": 194,
+  "n_rows": 28891,
+  "n_series": 195,
   "rows_by_status": {
-   "F": 16529,
-   "C": 11356,
-   "U": 625,
+   "F": 16640,
+   "C": 11603,
+   "U": 647,
    "UNK": 1
   },
   "dup_collapsed": 0,
