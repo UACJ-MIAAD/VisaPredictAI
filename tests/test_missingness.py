@@ -46,8 +46,11 @@ def test_kalman_does_not_depend_on_the_optimizer_start(
     default = UnobservedComponents.start_params.fget
     results = []
     for factor in (1.0, 1 + 1e-10, 1 + 1e-3, 10.0):
-        nudged = property(lambda self, f=factor: np.asarray(default(self), dtype="float64") * f)
-        monkeypatch.setattr(UnobservedComponents, "start_params", nudged)
+
+        def nudged(self: object, factor: float = factor) -> np.ndarray:
+            return np.asarray(default(self), dtype="float64") * factor
+
+        monkeypatch.setattr(UnobservedComponents, "start_params", property(nudged))
         results.append(miss.kalman_impute(raw).to_numpy())
     for other in results[1:]:
         assert np.abs(other - results[0]).max() < 1.0  # días, en series de miles
