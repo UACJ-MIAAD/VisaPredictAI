@@ -43,16 +43,16 @@ stages:
     outs:
     - path: data/raw
       hash: md5
-      md5: 16cfa0a61514419f72bc284468350d83.dir
-      size: 2187258
+      md5: c3516df82d0eb2af26744ff15a82e4eb.dir
+      size: 2187273
       nfiles: 11
   panel:
     cmd: python -m pipeline.build_panel
     deps:
     - path: data/raw
       hash: md5
-      md5: 16cfa0a61514419f72bc284468350d83.dir
-      size: 2187258
+      md5: c3516df82d0eb2af26744ff15a82e4eb.dir
+      size: 2187273
       nfiles: 11
     - path: pipeline/build_panel.py
       hash: md5
@@ -69,8 +69,8 @@ stages:
     outs:
     - path: data/processed/visa_panel_long.csv
       hash: md5
-      md5: aa55ae74e3c7474e1a4e4ace30bc3495
-      size: 1664121
+      md5: 644190abf43456f2c694c1d47f3f3806
+      size: 1664136
     - path: reports/governance/cleaning_ledger.json
       hash: md5
       md5: fdb2c616576113ff302ed2fc75a25974
@@ -80,8 +80,8 @@ stages:
     deps:
     - path: data/processed/visa_panel_long.csv
       hash: md5
-      md5: aa55ae74e3c7474e1a4e4ace30bc3495
-      size: 1664121
+      md5: 644190abf43456f2c694c1d47f3f3806
+      size: 1664136
     - path: pipeline/build_bulletins_json.py
       hash: md5
       md5: 66c46684c209a71f3497af6f87680e08
@@ -96,12 +96,12 @@ stages:
     deps:
     - path: data/processed/visa_panel_long.csv
       hash: md5
-      md5: aa55ae74e3c7474e1a4e4ace30bc3495
-      size: 1664121
+      md5: 644190abf43456f2c694c1d47f3f3806
+      size: 1664136
     - path: data/raw
       hash: md5
-      md5: 16cfa0a61514419f72bc284468350d83.dir
-      size: 2187258
+      md5: c3516df82d0eb2af26744ff15a82e4eb.dir
+      size: 2187273
       nfiles: 11
     - path: pipeline/build_database.py
       hash: md5
@@ -143,8 +143,8 @@ stages:
     outs:
     - path: data/processed/visa_panel_long.parquet
       hash: md5
-      md5: 1f47ddb657a775c3f742e0f6b3424ae3
-      size: 96184
+      md5: 070f08eda0715409ab07bd5afaef1bbf
+      size: 95952
   key_facts:
     cmd: python experiments/build_key_facts.py
     deps:

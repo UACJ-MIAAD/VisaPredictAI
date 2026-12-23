@@ -4223,7 +4223,7 @@ EB4,2007-02-01,2007-02-01,final_action,C,C,0.0,4th
 EB4_RW,2007-02-01,2007-02-01,final_action,C,C,0.0,Certain Religious Workers
 EB4_TRANS,2006-09-18,2007-02-01,final_action,18SEP06,F,0.3723477070499658,Iraqi & Afghani Translators
 EB5,2007-02-01,2007-02-01,final_action,C,C,0.0,5th
-EB5_RC,2007-02-01,2007-02-01,final_action,C,C,0.0,Targeted Employ-ment Areas/Regional Centers
+EB5_TEA,2007-02-01,2007-02-01,final_action,C,C,0.0,Targeted Employ-ment Areas/Regional Centers
 EB1,2007-01-01,2007-01-01,final_action,C,C,0.0,1st
 EB2,2005-04-22,2007-01-01,final_action,22APR05,F,1.6947296372347707,2nd
 EB3,2002-08-01,2007-01-01,final_action,01AUG02,F,4.418891170431212,3rd
@@ -4241,7 +4241,7 @@ EB4,2006-12-01,2006-12-01,final_action,C,C,0.0,4th
 EB4_RW,2006-12-01,2006-12-01,final_action,C,C,0.0,Certain Religious Workers
 EB4_TRANS,2006-09-18,2006-12-01,final_action,18SEP06,F,0.2026009582477755,Iraqi & Afghani Translators
 EB5,2006-12-01,2006-12-01,final_action,C,C,0.0,5th
-EB5_RC,2006-12-01,2006-12-01,final_action,C,C,0.0,Targeted Employ-ment Areas/Regional Centers
+EB5_TEA,2006-12-01,2006-12-01,final_action,C,C,0.0,Targeted Employ-ment Areas/Regional Centers
 EB1,2006-11-01,2006-11-01,final_action,C,C,0.0,1st
 EB2,2005-04-15,2006-11-01,final_action,15APR05,F,1.5468856947296372,2nd
 EB3,2002-07-01,2006-11-01,final_action,01JUL02,F,4.336755646817249,3rd
@@ -4377,7 +4377,7 @@ EB4,2005-08-01,2005-08-01,final_action,C,C,0.0,4th
 EB4_RW,2005-08-01,2005-08-01,final_action,C,C,0.0,"Certain Religious
  Workers"
 EB5,2005-08-01,2005-08-01,final_action,C,C,0.0,5th
-EB5_RC,2005-08-01,2005-08-01,final_action,C,C,0.0,"Targeted Employ-
+EB5_TEA,2005-08-01,2005-08-01,final_action,C,C,0.0,"Targeted Employ-
  ment Areas/
  Regional Centers"
 EB1,2005-07-01,2005-07-01,final_action,C,C,0.0,1st

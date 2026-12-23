@@ -42,7 +42,7 @@ _Auditoría exhaustiva generada por `mega_audit.py` sobre `data/processed/visa_p
 | all_chargeability | EB5_NONRC | FAD | 80 | 0 | 2015-09→2022-04 |
 | all_chargeability | EB5_PILOT | FAD | 21 | 0 | 2009-04→2012-10 |
 | all_chargeability | EB5_RC | DFF | 78 | 0 | 2015-11→2022-04 |
-| all_chargeability | EB5_RC | FAD | 83 | 0 | 2005-08→2022-04 |
+| all_chargeability | EB5_RC | FAD | 80 | 0 | 2015-09→2022-04 |
 | all_chargeability | EB5_RURAL | DFF | 57 | 0 | 2022-05→2027-01 |
 | all_chargeability | EB5_RURAL | FAD | 57 | 0 | 2022-05→2027-01 |
 | all_chargeability | EB5_TEA | DFF | 1 | 0 | 2015-10→2015-10 |
