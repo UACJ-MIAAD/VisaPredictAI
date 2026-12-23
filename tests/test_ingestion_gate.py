@@ -17,6 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from tools.check_ingestion import (
     MIN_ROWS_NEW_MONTH,
+    country_parity_problems,
     model_artifacts_stale,
     month_coverage_problems,
 )
@@ -97,6 +98,32 @@ def test_model_artifacts_missing_keys_are_stale():
     # Un artefacto sin su campo de vintage cuenta como desfasado, no como fresco.
     lagging = model_artifacts_stale("2026-08", {}, {}, {})
     assert len(lagging) == 3
+
+
+def test_corrected_history_of_the_same_month_is_stale():
+    # A repaired parser adds old rows without a new month: only the panel bytes give it away.
+    fresh = (
+        {"date_last": "2027-01"},
+        {"vintage": "2027-01"},
+        {"panel_vintage": "2027-01", "panel_hash_md5_12": "ab" * 6},
+    )
+    assert model_artifacts_stale("2027-01", *fresh, "ab" * 16) == []
+    assert model_artifacts_stale("2027-01", *fresh, "cd" * 16) == [f"release panel_hash={'ab' * 6} (panel {'cd' * 6})"]
+
+
+def test_a_country_that_lost_its_column_is_caught():
+    rows = [
+        (c, "family", cat, "FAD", m)
+        for c in ("mexico", "india")
+        for cat in ("F1", "F3")
+        for m in ("2004-07-01", "2010-05-01")
+    ]
+    even = pd.DataFrame(rows, columns=["country", "block", "category", "table", "bulletin_date"])
+    assert country_parity_problems(even) == []
+    lost = even[~((even.country == "india") & (even.bulletin_date == "2010-05-01"))]
+    assert "2010-05-01/family/FAD" in country_parity_problems(lost)[0]
+    before_china = even[~((even.country == "india") & (even.bulletin_date == "2004-07-01"))]
+    assert country_parity_problems(before_china) == []  # the five areas are only printed together since April 2005
 
 
 def _run():

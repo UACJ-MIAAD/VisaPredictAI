@@ -10,8 +10,8 @@ stages:
       nfiles: 304
     - path: pipeline/scrape_all.py
       hash: md5
-      md5: 7484099981b9f6b8a376afac1ac83da1
-      size: 4898
+      md5: 5c936801a3a983a04c46cbbd1853ee5f
+      size: 5286
     - path: pipeline/scrape_dv_visa_bulletins.py
       hash: md5
       md5: 73e77b3aebec8ca82912dc46071875f1
@@ -34,8 +34,8 @@ stages:
       size: 3555
     - path: vp_data/extract.py
       hash: md5
-      md5: e74b407f086a437249865040ed303b17
-      size: 6411
+      md5: bf85463482a9390198094b5cfd12b154
+      size: 8036
     - path: vp_data/visa_common.py
       hash: md5
       md5: bd627bfa46172b99bfe9ef900d7ba6e5

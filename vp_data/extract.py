@@ -20,7 +20,7 @@ from collections.abc import Callable, Sequence
 import pandas as pd
 
 from vp_data.errors import ParseError
-from vp_data.visa_common import annotate_dates, norm_label
+from vp_data.visa_common import annotate_dates
 
 logger = logging.getLogger(__name__)
 
@@ -58,19 +58,57 @@ def search_term(country: str) -> str:
     return "except those listed" if country == "row" else country
 
 
+# Two-letter headers used by the 2005-06 employment tables (CH / IN / ME / PH), and headers the source
+# itself misspelled: «PHILLIPINES» (2004-07, 2006-02), «Except hose Listed» (2014-11).
+EXACT_ALIASES: dict[str, tuple[str, ...]] = {
+    "china": ("ch",),
+    "india": ("in",),
+    "mexico": ("me",),
+    "philippines": ("ph", "phillipines"),
+    "except those listed": ("allchargeabilityareasexcepthoselisted",),
+}
+
+# Chargeability columns the bulletins have carried besides the five areas of the panel.
+OTHER_AREAS: tuple[str, ...] = ("dominicanrepublic", "elsalvador", "guatemala", "honduras", "vietnam")
+
+
+def compact(label: object) -> str:
+    """Letters only, lower case: «PHILIPP-INES», «All\nChargeability\nAreas Except\nThose Listed»."""
+    return "".join(ch for ch in str(label).lower() if ch.isalpha())
+
+
+def names_country(label: object, search: str) -> bool:
+    """Whether a column header names the searched area. Compared on letters only, because line breaks
+    and hyphenation inside the header have changed for twenty years (18 bulletins of 2005-2016 lost a
+    country column to a substring match that kept them)."""
+    key = compact(label)
+    return compact(search) in key or key in EXACT_ALIASES.get(search, ())
+
+
 def select_country_columns(df: pd.DataFrame, search: str) -> tuple[object, object] | None:
     """(columna de categoría, columna del país) o `None` si la tabla no sirve.
 
     La categoría es siempre la columna 0 (su cabecera ha sido «employment-based»,
-    «family- sponsored», «family» o vacía según el año). El país se busca por subcadena sobre la
-    etiqueta NORMALIZADA, que absorbe `\\xa0`, saltos de línea, espacios dobles y mayúsculas de
-    más de veinte años de formatos."""
-    norm = {col: norm_label(col) for col in df.columns}
+    «family- sponsored», «family» o vacía según el año)."""
     cat_col = df.columns[0]
-    country_col = next((c for c in df.columns if search in norm[c]), None)
+    country_col = next((c for c in df.columns if names_country(c, search)), None)
     if country_col is None or country_col == cat_col:
         return None
     return cat_col, country_col
+
+
+def unknown_country_headers(df: pd.DataFrame, countries: Sequence[str]) -> list[str]:
+    """Headers of a preference table that name neither a panel area nor a known other area. A column
+    nobody recognizes is data about to vanish: the caller must stop, not skip it."""
+    meta = {"visa_bulletin_date", "table_type"}
+    out = []
+    for col in df.columns[1:]:
+        key = compact(col)
+        if col in meta or not key or any(area in key for area in OTHER_AREAS):
+            continue
+        if not any(names_country(col, search_term(c)) for c in countries):
+            out.append(str(col))
+    return out
 
 
 def empty_country_frame(level_col: str) -> pd.DataFrame:

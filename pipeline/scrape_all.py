@@ -23,7 +23,8 @@ from pipeline import scrape_family_visa_bulletins as fam
 from pipeline import scrape_visa_bulletins as emp
 from pipeline.freeze_snapshots import SNAP_DIR
 from vp_data.errors import PARSE_FAILURES, ParseError
-from vp_data.visa_common import extract_datetime_from_link, parse_tables, report_failures
+from vp_data.extract import unknown_country_headers
+from vp_data.visa_common import SCRAPER_COUNTRIES, extract_datetime_from_link, parse_tables, report_failures
 
 logger = logging.getLogger(__name__)
 
@@ -73,6 +74,9 @@ def main() -> None:
         except PARSE_FAILURES as exc:
             failed.append(ParseError("tablas del panel", path.name, str(exc), month=month_label(ym)))
         else:  # all-or-nothing REAL: si familia truena, empleo no queda medio-poblado (H1)
+            unknown = [h for df in (*e_parsed, *f_parsed) for h in unknown_country_headers(df, SCRAPER_COUNTRIES)]
+            if unknown:  # a header nobody recognizes is a country column about to vanish in silence
+                raise SystemExit(f"{path.name}: encabezado(s) de país no reconocido(s): {unknown}")
             emp_tables.extend(e_parsed)
             fam_tables.extend(f_parsed)
         # Diversity Visa: AISLADO -- un fallo aquí NO marca el mes como perdido ni cuenta

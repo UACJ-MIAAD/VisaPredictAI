@@ -79,8 +79,8 @@ def test_preparation_branches_cannot_run_production_delivery() -> None:
     assert "github.ref == 'refs/heads/main'" in delivery["if"]
 
 
-@pytest.mark.parametrize("state", ["fresh", "stale"])
-def test_incomplete_release_falls_through_to_the_complete_rebuild(tmp_path: Path, state: str) -> None:
+@pytest.mark.parametrize(("state", "reparse"), [("fresh", "false"), ("stale", "false"), ("fresh", "true")])
+def test_incomplete_release_falls_through_to_the_complete_rebuild(tmp_path: Path, state: str, reparse: str) -> None:
     script = _step("run")["run"]
     begin = script.index("stale=$(python tools/check_ingestion.py --mode pending)")
     end = script.index("# 1. Rebuild CSVs/panel/DuckDB OFFLINE")
@@ -102,6 +102,7 @@ def test_incomplete_release_falls_through_to_the_complete_rebuild(tmp_path: Path
             **os.environ,
             "PATH": f"{binary}:/usr/bin:/bin",
             "MODEL_STATE": state,
+            "REPARSE": reparse,
             "GITHUB_OUTPUT": str(tmp_path / "output"),
         },
         capture_output=True,
@@ -109,7 +110,8 @@ def test_incomplete_release_falls_through_to_the_complete_rebuild(tmp_path: Path
         timeout=5,
     )
     assert result.returncode == 0, result.stderr
-    assert ("FULL_REBUILD" in result.stdout) == (state == "stale")
-    assert ("STATE" in result.stdout) == (state == "fresh")
+    rebuild = state == "stale" or reparse == "true"
+    assert ("FULL_REBUILD" in result.stdout) == rebuild
+    assert ("STATE" in result.stdout) == (not rebuild)
     # El commit solo-de-estado pide re-sellar; el rebuild completo sella por su cuenta.
-    assert ("RESEAL" in result.stdout) == (state == "fresh")
+    assert ("RESEAL" in result.stdout) == (not rebuild)

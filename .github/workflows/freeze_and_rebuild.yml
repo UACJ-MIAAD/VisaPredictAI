@@ -33,6 +33,10 @@ on:
         description: 'Omitir el acceso a la fuente (la ingesta manual ya está en S3)'
         type: boolean
         default: false
+      reparse:
+        description: 'Releer todo el histórico congelado tras corregir el parser (sin boletín nuevo)'
+        type: boolean
+        default: false
   schedule:
     # GitHub cron is UTC and ignores DST, so we fire at BOTH UTC times that map
     # to noon America/New_York and let the gate job below let exactly one
@@ -192,6 +196,7 @@ jobs:
       id: run
       env:
         SKIP_FREEZE: ${{ inputs.skip_freeze }}
+        REPARSE: ${{ inputs.reparse }}
       run: |
         set -eo pipefail
 
@@ -267,7 +272,7 @@ jobs:
         # month never made it into the committed panel (self-healing: a run that
         # died mid-rebuild used to leave `new=0` forever and the job green).
         stale=$(python tools/check_ingestion.py --mode pending)
-        if [ "$new" = "0" ] && [ "$stale" = "fresh" ]; then
+        if [ "$new" = "0" ] && [ "$stale" = "fresh" ] && [ "${REPARSE:-false}" != "true" ]; then
           # La recuperación incluye el manifiesto: datos/EDA frescos no prueban
           # que el corte se haya sellado. Reusar la ruta completa mantiene todos
           # los gates y el transporte DVC, también en un checkout limpio.
@@ -334,7 +339,9 @@ jobs:
         # A3: con la fuente bloqueada, un new=0 que ingiere es el snapshot MANUAL
         # subido a S3 — el mensaje lo dice tal cual.
         mes=$(python -c "import pandas as pd; print(pd.to_datetime(pd.read_csv('data/processed/visa_panel_long.csv', usecols=['bulletin_date'])['bulletin_date']).max().strftime('%Y-%m'))")
-        if [ "$new" = "0" ] && [ "$source_status" = "blocked" ]; then
+        if [ "${REPARSE:-false}" = "true" ]; then
+          msg="Reparse the frozen bulletins through $mes after a parser fix"
+        elif [ "$new" = "0" ] && [ "$source_status" = "blocked" ]; then
           msg="Add bulletin $mes from manual snapshot (source blocked)"
         elif [ "$new" = "0" ]; then
           msg="Self-heal: reingest panel through $mes from frozen HTML"
