@@ -69,7 +69,7 @@ VisaPredictAI/
 ├── reports/eval/                       # evaluación retrospectiva (comparaciones, significancia, tuning, PI, CRPS, holdouts)
 ├── reports/prospective/                # ledger prospectivo (web_forecasts, forecast_log, scorecard, vs_actual)
 ├── reports/governance/                 # fuente de verdad y veredictos (key_facts, cleaning_ledger, MODEL_CARD, champion, drift, auditorías)
-├── reports/eda/                        # EDA vivo: eda_facts.json (censo 194 series) + gallery/ G1–G11 en 4 variantes (ES/EN × claro/oscuro) + eda_report.pdf (ES y EN)
+├── reports/eda/                        # EDA vivo: eda_facts.json (censo 195 series) + gallery/ G1–G11 en 4 variantes (ES/EN × claro/oscuro) + eda_report.pdf (ES y EN)
 ├── reports/fe/                         # FE vivo: fe_facts.json (decisiones magistrales + selección FRESH/mRMR) + gallery/ f01–f07 en 4 variantes + fe_report.pdf (ES y EN)
 ├── tests/                              # pytest: parsers · extracción offline · contrato del panel + BD
 ├── data/snapshots/                     # HTML crudo congelado (gitignored; máster en S3)

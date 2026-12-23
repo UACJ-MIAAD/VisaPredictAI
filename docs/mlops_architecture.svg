@@ -39,9 +39,9 @@
     <rect x="790" y="116" width="490" height="26" rx="10" fill="#003CA6"/>
     <rect x="790" y="132" width="490" height="10" fill="#003CA6"/>
     <text x="802" y="134" font-size="13" font-weight="600" fill="#ffffff">Panel multiserie</text>
-    <text x="802" y="162" font-size="12" fill="#231F20">28,511 filas · 302 meses (2001-12 a 2027-01)</text>
-    <text x="802" y="179" font-size="12" fill="#231F20">16,529 observaciones con estado F (entrenables)</text>
-    <text x="802" y="196" font-size="12" fill="#231F20">194 series catalogadas · 136 con historia F</text>
+    <text x="802" y="162" font-size="12" fill="#231F20">28,891 filas · 302 meses (2001-12 a 2027-01)</text>
+    <text x="802" y="179" font-size="12" fill="#231F20">16,640 observaciones con estado F (entrenables)</text>
+    <text x="802" y="196" font-size="12" fill="#231F20">195 series catalogadas · 136 con historia F</text>
     <text x="802" y="213" font-size="12" fill="#231F20">74 evaluables tras el filtro de longitud</text>
   </g>
   <text x="40" y="292" font-size="12" font-weight="600" fill="#555559">2 · MODELADO Y EVALUACIÓN</text>
@@ -73,7 +73,7 @@
     <rect x="780" y="320" width="500" height="10" fill="#2E7D32"/>
     <text x="792" y="322" font-size="13" font-weight="600" fill="#ffffff">Evaluación prospectiva</text>
     <text x="792" y="350" font-size="12" fill="#231F20">2,944 pronósticos congelados ya puntuados</text>
-    <text x="792" y="367" font-size="12" fill="#231F20">MASE 0.347 · MAE 146 días · cobertura 95% = 0.92</text>
+    <text x="792" y="367" font-size="12" fill="#231F20">MASE 0.348 · MAE 146 días · cobertura 95% = 0.92</text>
     <text x="792" y="384" font-size="12" fill="#231F20">horizontes h=1 a 12, bandas 80% y 95%</text>
     <text x="792" y="401" font-size="12" fill="#231F20">el pronóstico se compara con el corte realmente publicado</text>
     <text x="792" y="418" font-size="12" fill="#231F20">salida: forecast_scorecard*.{csv,json}</text>

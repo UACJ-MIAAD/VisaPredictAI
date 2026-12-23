@@ -140,7 +140,7 @@ def test_min_trainable_fraction():
 
 def test_min_series():
     # K1: the 20k row floor tolerated losing an entire country (~5k rows). The
-    # structural series count is stable (194 today); a real drop means a country
+    # structural series count is stable (195 today); a real drop means a country
     # or category family vanished from the sources.
     p = _panel()
     n = p.groupby(["country", "block", "category", "table"]).ngroups

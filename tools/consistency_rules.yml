@@ -214,9 +214,9 @@ forbidden:
   - pattern: '(BiTCN|deep|profund)\w*[^.]{0,45}\b23\s*\\?,?\s*%|\b23\s*\\?,?\s*%[^.]{0,45}(BiTCN|DFF|deep)'
     in: [deliverable, paper, readmes]
     reason: 'el "23%" provenía de CatBoost (baseline débil); el margen real es ~11%'
-  - pattern: 'modela\w*\s+(las\s+)?194\s+series|194\s+series\s+modela'
+  - pattern: 'modela\w*\s+(las\s+)?19[45]\s+series|19[45]\s+series\s+modela'
     in: [deliverable, paper, readmes, web, proposal, docs]
-    reason: '194 son ESTRUCTURALES; solo ~74 evaluables (>=84 obs F)'
+    reason: '194 (195 desde ene-2027) son ESTRUCTURALES; solo ~74 evaluables (>=84 obs F)'
   # G7 · 15-oct-2026: se retiró el tripwire `FAD … 0.10[67]` (audit 2-jul-2026). Codificaba valores
   # de julio (0.106/0.107 = hold-out DFF de ETS/Theta) que la campaña causal reemplazó; hoy 0.107 es
   # la MASE de selección de los árboles en FAD y el patrón bloqueaba una cifra correcta.
@@ -307,7 +307,7 @@ required:
   - fact: n_series_structural
     forms: ['{n_series_structural}\s+series', '{n_series_structural}[^.0-9]{0,15}estructural', '\\factNSeriesStructural']
     in: [deliverable, paper]
-    reason: 'el tamaño del panel (194 series) debe figurar'
+    reason: 'el tamaño del panel (195 series) debe figurar'
   # --- re-campaña AQ: el piso del naïve-1 es LA cifra insignia; su claim MCS debe figurar ---
   # gaps con [^.] (no [^.\n]): la prosa LaTeX envuelve líneas y el claim cruza saltos de línea
   - fact: naive1_fad_mean
@@ -321,7 +321,7 @@ required:
   - fact: n_series_evaluable
     forms: ['{n_series_evaluable}\s+(series\s+)?(plenamente\s+)?evaluabl', 'evaluabl\w*[^.]{0,25}{n_series_evaluable}']
     in: [paper, deliverable, web]
-    reason: 'paper/deliverable/web deben distinguir 74 evaluables de 194 estructurales'
+    reason: 'paper/deliverable/web deben distinguir 74 evaluables de 195 estructurales'
   - fact: prosp_n_scored
     forms: ['2\{?,?\}?944', '{prosp_n_scored}']
     in: [paper]

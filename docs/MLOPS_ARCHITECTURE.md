@@ -44,17 +44,17 @@ regenera, la prueba `test_committed_artifacts_match_the_generator` lo dice.
 
 | Dato | Valor | Fuente canónica |
 |---|---|---|
-| Panel | 28,511 filas · 302 meses · 16,529 con estado F | `reports/governance/key_facts.json` |
-| Series | 194 catalogadas · 136 con historia F · 74 evaluables | `reports/governance/key_facts.json` |
+| Panel | 28,891 filas · 302 meses · 16,640 con estado F | `reports/governance/key_facts.json` |
+| Series | 195 catalogadas · 136 con historia F · 74 evaluables | `reports/governance/key_facts.json` |
 | Catálogo de modelos | 24 modelos | `reports/governance/key_facts.json` |
-| Evaluación prospectiva | 2,944 puntuadas · MASE 0.347 · MAE 146 días · cobertura 0.92 | `reports/governance/key_facts.json` |
+| Evaluación prospectiva | 2,944 puntuadas · MASE 0.348 · MAE 146 días · cobertura 0.92 | `reports/governance/key_facts.json` |
 | Corte del árbol | añada 2027-01 · 115 artefactos | `reports/release/release_manifest.json` |
 | Estado de la fuente | bloqueada por el WAF, HTTP 403 · mes esperado 2027-01 | `reports/governance/ingestion_state.json` |
 | Gate de promoción | 1334 pares live · política v1.0.1 · DFF: extend-shadow · FAD: extend-shadow | `reports/governance/promotion_decision.json` |
 | Campeones | DFF: sarima · FAD: theta+ets+sarima | `reports/governance/champion_manifest.json` |
 | Deriva | detectada · datos ok | `reports/governance/drift_report.json` |
 | DAG | scrape → panel → bulletins → database → key_facts → eda_facts → fe_facts | `dvc.yaml` |
-| Procedencia del panel | hash `12a119ecf7bd` | `reports/governance/key_facts.json` |
+| Procedencia del panel | hash `aa55ae74e3c7` | `reports/governance/key_facts.json` |
 
 La identidad del corte se consulta en `reports/release/release_manifest.json`.
 Su presencia en este árbol no acredita que se haya desplegado en producción.
