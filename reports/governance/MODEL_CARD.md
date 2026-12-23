@@ -11,7 +11,7 @@
 - **Sistema:** predictor del U.S. Visa Bulletin — panel multiserie `y_{p,c,b,t}` (país × categoría × tabla × mes).
 - **Tarea:** regresión temporal de fechas de prioridad sobre observaciones con estado **F** (FAD y DFF por separado).
 - **Receta desplegada (campeón):** FAD → `median(theta+ets+sarima)` · DFF → `sarima` (manifiesto versionado `champion_manifest.json`).
-- **Versión / linaje:** git `6ae2162` · hash del panel `12a119ecf7bd`.
+- **Versión / linaje:** git `bae5558` · hash del panel `aa55ae74e3c7`.
 - **Autor:** Javier A. Rebull Saucedo · MIAAD, UACJ. Demostrador: visapredictai.com.
 
 ## 2. Uso previsto
@@ -23,15 +23,15 @@
 - Categorías: familiares (F1–F4) y empleo (EB). Tablas: Final Action Dates (FAD) y Dates for Filing (DFF), evaluadas por separado.
 
 ## 4. Datos de entrenamiento
-- **Panel:** 28,511 observaciones · 58 % entrenables (estado F = 16,529) · rango 2001-12 → 2027-01.
-- **Series:** 194 estructurales · 74 plenamente evaluables (≥84 obs F = ventana 60 + hold-out 24).
+- **Panel:** 28,891 observaciones · 58 % entrenables (estado F = 16,640) · rango 2001-12 → 2027-01.
+- **Series:** 195 estructurales · 74 plenamente evaluables (≥84 obs F = ventana 60 + hold-out 24).
 - Fuente: U.S. Department of State, Visa Bulletin (HTML congelado, parseo offline reproducible).
 
 ## 5. Evaluación
 **Marco comparativo:** 24 modelos evaluados bajo el mismo protocolo walk-forward; de ahí salen el campeón desplegado y su retador.
 **Hold-out leakage-free (MASE media):** FAD campeón `median(theta+ets+sarima)` = **0.1519** · DFF campeón `sarima` = **0.1215**.
 **Model Confidence Set (90 %):** FAD = {naive1} · DFF = {ets, naive1} (Friedman–Nemenyi).
-**Prospectiva (backfill congelado antes del relleno causal de huecos, orientativo hasta regenerarlo; añadas servidas en vivo desde jul-2026):** n=2944 · MAE=146 días · MASE=0.347 · cobertura 95 %=0.92 · 80 % (out-of-sample)=0.81.
+**Prospectiva (backfill congelado antes del relleno causal de huecos, orientativo hasta regenerarlo; añadas servidas en vivo desde jul-2026):** n=2944 · MAE=146 días · MASE=0.348 · cobertura 95 %=0.92 · 80 % (out-of-sample)=0.81.
 
 ## 5.1 Cohortes de estabilidad y enrutado (épica E, exploratorio)
 - **Partición (regla v1.0.0, pre-registrada):** 74 series evaluables · 39 estables · 35 no estables. Calculada solo con información anterior al hold-out.
@@ -42,11 +42,11 @@
 
 ## 6. Linaje y reproducibilidad
 - **Receta:** `champion_manifest.json` (cambia solo vía `run_champion_challenger.py --promote`, auditado).
-- **Código:** git `6ae2162`. **Datos:** panel hash `12a119ecf7bd`. **Pipeline:** `dvc repro` (DAG determinista, `dvc.lock`).
-- **Corte (D4):** identidad del corte en el campo estructural de abajo · pipeline_run_id `51204667313` · añada `2027-01`.
+- **Código:** git `bae5558`. **Datos:** panel hash `aa55ae74e3c7`. **Pipeline:** `dvc repro` (DAG determinista, `dvc.lock`).
+- **Corte (D4):** identidad del corte en el campo estructural de abajo · pipeline_run_id `51258293102` · añada `2027-01`.
 
 ```
-release_id: 2027-01-787c6c734443
+release_id: 2027-01-d2da1bc0f31c
 ```
 - **Promoción (dos gates):** el hold-out (Wilcoxon+Holm, h=1) solo declara aptitud retrospectiva; la autorización la da el gate prospectivo PRE-REGISTRADO (docs/PROMOTION_POLICY.md) sobre pares live campeón-vs-sombra, aplicada por un humano (`--promote`, que se rehúsa sin decisión "promote") con rollback versionado.
 

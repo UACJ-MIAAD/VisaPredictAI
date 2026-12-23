@@ -62,5 +62,5 @@ un render desde `key_facts` (web) es trabajo futuro para cerrar el lazo por comp
 
 Edita `tools/consistency_rules.yml`. Para un claim viejo que no debe volver: una `forbidden`
 con su `pattern` y `reason`. Para una cifra que debe coincidir: un `numeric` con un `label`
-específico (evita labels ambiguos: "194 series" vale, pero "25 series" también existe y es
+específico (evita labels ambiguos: "195 series" vale, pero "25 series" también existe y es
 legítimo — usa contexto). `{fact}` se sustituye por el valor de `key_facts.json`.

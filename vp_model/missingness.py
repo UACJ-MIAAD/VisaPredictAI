@@ -94,7 +94,16 @@ def kalman_impute(series: pd.Series) -> pd.Series:
         return reg.interpolate(limit_direction="both")
     # Sin supresión: medido sobre las 115 series con >=24 obs, el ajuste no emite un solo aviso.
     model = UnobservedComponents(reg, level="local linear trend")
-    res = model.fit(disp=False)
+    # La verosimilitud tiene más de un óptimo: con un solo arranque, 9 de las 65 series con huecos
+    # quedaban en uno peor, y en otra el resultado cambiaba entre máquinas (variar el arranque en
+    # 1e-10 bastaba). Se ajusta desde varios arranques fijos y gana el más verosímil.
+    step_var = max(float(reg.dropna().diff().var()), 1.0)
+    starts = [
+        np.asarray(model.start_params, dtype="float64"),
+        np.array([step_var, step_var, step_var]),  # irregular, nivel, pendiente
+        np.array([step_var * 1e-6, step_var, step_var * 1e-6]),  # casi una caminata aleatoria
+    ]
+    res = max((model.fit(start_params=p, disp=False) for p in starts), key=lambda r: r.llf)
     smoothed = res.smoothed_state[0]  # nivel suavizado
     out = reg.copy()
     out[reg.isna()] = pd.Series(smoothed, index=reg.index)[reg.isna()]

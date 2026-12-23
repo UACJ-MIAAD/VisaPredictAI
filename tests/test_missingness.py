@@ -33,6 +33,29 @@ def test_kalman_fills_all_and_preserves_observed() -> None:
     assert np.allclose(imp[m].to_numpy(), grid[m].to_numpy(), rtol=1e-6)  # no altera observados
 
 
+@pytest.mark.parametrize(
+    ("country", "category"),
+    [("all_chargeability", "F2A"), ("mexico", "F1")],  # la que varió en CI · la que caía en el óptimo peor
+)
+def test_kalman_does_not_depend_on_the_optimizer_start(
+    monkeypatch: pytest.MonkeyPatch, country: str, category: str
+) -> None:
+    from statsmodels.tsa.statespace.structural import UnobservedComponents
+
+    raw = dataset.load_series(country, category, "FAD")
+    default = UnobservedComponents.start_params.fget
+    results = []
+    for factor in (1.0, 1 + 1e-10, 1 + 1e-3, 10.0):
+
+        def nudged(self: object, factor: float = factor) -> np.ndarray:
+            return np.asarray(default(self), dtype="float64") * factor
+
+        monkeypatch.setattr(UnobservedComponents, "start_params", property(nudged))
+        results.append(miss.kalman_impute(raw).to_numpy())
+    for other in results[1:]:
+        assert np.abs(other - results[0]).max() < 1.0  # días, en series de miles
+
+
 def test_masking_features_causal_and_consistent() -> None:
     raw = dataset.load_series("china", "F1", "FAD")
     mf = miss.masking_features(raw)

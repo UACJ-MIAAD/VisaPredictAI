@@ -270,7 +270,8 @@ def plot_feature_space(table: str = "FAD", block: str = "family") -> Path:
     lo_x = min(float(x.min()), 0.9)
     ax.set_xlim(lo_x - 0.02, 1.004)
     ax.set_ylim(-0.06 * span_y, span_y * 1.12)
-    ins = ax.inset_axes((0.06, 0.42, 0.44, 0.52))
+    # Bajo «México F3» y «México F1»: arriba a la izquierda el recuadro tapaba ese punto y ese rótulo.
+    ins = ax.inset_axes((0.09, 0.20, 0.42, 0.42))
     cx0 = float(x[x > 0.98].min()) - 0.0008 if (x > 0.98).any() else 0.98
     ins.set_xlim(cx0, 0.9992)
     ins.set_ylim(-0.006, max(float(y[x > 0.98].max()) if (x > 0.98).any() else 0.05, 0.03) * 1.15)

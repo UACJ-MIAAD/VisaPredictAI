@@ -12,7 +12,7 @@ sys.path.insert(0, str(ROOT))
 
 
 def render_er(svg: str, facts: dict) -> str:
-    counts = {key: facts[key] for key in ("n_obs", "n_obs_F")}
+    counts = {key: facts[key] for key in ("n_obs", "n_obs_F", "n_series_structural")}
     if any(type(value) is not int or value <= 0 for value in counts.values()):
         raise ValueError("ER: los conteos deben ser enteros positivos")
     if counts["n_obs_F"] > counts["n_obs"]:
@@ -20,6 +20,7 @@ def render_er(svg: str, facts: dict) -> str:
     for pattern, replacement in (
         (r"raw_value · [\d,]+ filas", f"raw_value · {counts['n_obs']:,} filas"),
         (r"[\d,]+ filas · listo para modelar", f"{counts['n_obs_F']:,} filas · listo para modelar"),
+        (r"[\d,]+ series · filtro evaluable", f"{counts['n_series_structural']:,} series · filtro evaluable"),
     ):
         svg, matches = re.subn(pattern, replacement, svg)
         if matches != 1:

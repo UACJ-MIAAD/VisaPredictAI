@@ -132,7 +132,7 @@ stages:
   # panel CSV directo, no el .duckdb). Necesita `.[model]` (statsmodels): el cron 4g
   # lo regenera y hace `dvc commit`; el gate E2 de CI lo vigila (deps presentes en git).
   eda_facts:
-    desc: Censo estadístico EDA (194 series + tests de estacionariedad sobre evaluables)
+    desc: Censo estadístico EDA (195 series + tests de estacionariedad sobre evaluables)
     cmd: python experiments/build_eda_facts.py
     deps:
       - experiments/build_eda_facts.py
