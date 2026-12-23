@@ -43,16 +43,16 @@ stages:
     outs:
     - path: data/raw
       hash: md5
-      md5: a5108a86f0cef281c24692b73b90700a.dir
-      size: 2162539
+      md5: 16cfa0a61514419f72bc284468350d83.dir
+      size: 2187258
       nfiles: 11
   panel:
     cmd: python -m pipeline.build_panel
     deps:
     - path: data/raw
       hash: md5
-      md5: a5108a86f0cef281c24692b73b90700a.dir
-      size: 2162539
+      md5: 16cfa0a61514419f72bc284468350d83.dir
+      size: 2187258
       nfiles: 11
     - path: pipeline/build_panel.py
       hash: md5
@@ -69,19 +69,19 @@ stages:
     outs:
     - path: data/processed/visa_panel_long.csv
       hash: md5
-      md5: 12a119ecf7bda3aa5fe50528bdb9ec66
-      size: 1644251
+      md5: aa55ae74e3c7474e1a4e4ace30bc3495
+      size: 1664121
     - path: reports/governance/cleaning_ledger.json
       hash: md5
-      md5: e52e0674187e19413f5bc46c9b138c3e
+      md5: fdb2c616576113ff302ed2fc75a25974
       size: 387
   bulletins:
     cmd: python -m pipeline.build_bulletins_json
     deps:
     - path: data/processed/visa_panel_long.csv
       hash: md5
-      md5: 12a119ecf7bda3aa5fe50528bdb9ec66
-      size: 1644251
+      md5: aa55ae74e3c7474e1a4e4ace30bc3495
+      size: 1664121
     - path: pipeline/build_bulletins_json.py
       hash: md5
       md5: 66c46684c209a71f3497af6f87680e08
@@ -96,12 +96,12 @@ stages:
     deps:
     - path: data/processed/visa_panel_long.csv
       hash: md5
-      md5: 12a119ecf7bda3aa5fe50528bdb9ec66
-      size: 1644251
+      md5: aa55ae74e3c7474e1a4e4ace30bc3495
+      size: 1664121
     - path: data/raw
       hash: md5
-      md5: a5108a86f0cef281c24692b73b90700a.dir
-      size: 2162539
+      md5: 16cfa0a61514419f72bc284468350d83.dir
+      size: 2187258
       nfiles: 11
     - path: pipeline/build_database.py
       hash: md5
@@ -143,8 +143,8 @@ stages:
     outs:
     - path: data/processed/visa_panel_long.parquet
       hash: md5
-      md5: 81c7135a35d4b0bd5ce7b6d7852159b4
-      size: 103894
+      md5: 1f47ddb657a775c3f742e0f6b3424ae3
+      size: 96184
   key_facts:
     cmd: python experiments/build_key_facts.py
     deps:

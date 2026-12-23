@@ -19,16 +19,16 @@ _Auditoría exhaustiva generada por `mega_audit.py` sobre `data/processed/visa_p
 
 ## 3. Inventario de series (país × categoría × tabla)
 
-- Total series: **194**
-- Filas: **28,511** · filas status=F: **16,529**
+- Total series: **195**
+- Filas: **28,891** · filas status=F: **16,640**
 - Por bloque×tabla:
 
 | bloque | tabla | series | filas | F |
 |---|---|--:|--:|--:|
-| employment | DFF | 64 | 5,998 | 2,333 |
-| employment | FAD | 80 | 11,848 | 3,917 |
+| employment | DFF | 65 | 6,005 | 2,335 |
+| employment | FAD | 80 | 12,176 | 3,981 |
 | family | DFF | 25 | 3,400 | 3,265 |
-| family | FAD | 25 | 7,265 | 7,014 |
+| family | FAD | 25 | 7,310 | 7,059 |
 
 - Series más cortas (n_F menor), candidatas a exclusión:
 
@@ -45,25 +45,25 @@ _Auditoría exhaustiva generada por `mega_audit.py` sobre `data/processed/visa_p
 | all_chargeability | EB5_RC | FAD | 83 | 0 | 2005-08→2022-04 |
 | all_chargeability | EB5_RURAL | DFF | 57 | 0 | 2022-05→2027-01 |
 | all_chargeability | EB5_RURAL | FAD | 57 | 0 | 2022-05→2027-01 |
-| all_chargeability | EB5_UNRESERVED | DFF | 57 | 0 | 2022-05→2027-01 |
+| all_chargeability | EB5_TEA | DFF | 1 | 0 | 2015-10→2015-10 |
 
 ## 4. Distribución de estado e∈{C,F,U,UNK}
 
 | status | filas | % |
 |---|--:|--:|
-| F | 16,529 | 58.0% |
-| C | 11,356 | 39.8% |
-| U | 625 | 2.2% |
+| F | 16,640 | 57.6% |
+| C | 11,603 | 40.2% |
+| U | 647 | 2.2% |
 | UNK | 1 | 0.0% |
 
 - Por bloque×tabla (solo F / total):
 
 | bloque | tabla | F | total | %F |
 |---|---|--:|--:|--:|
-| employment | DFF | 2,333 | 5,998 | 39% |
-| employment | FAD | 3,917 | 11,848 | 33% |
+| employment | DFF | 2,335 | 6,005 | 39% |
+| employment | FAD | 3,981 | 12,176 | 33% |
 | family | DFF | 3,265 | 3,400 | 96% |
-| family | FAD | 7,014 | 7,265 | 97% |
+| family | FAD | 7,059 | 7,310 | 97% |
 
 ## 6. Unicidad de clave
 
@@ -80,7 +80,7 @@ _Auditoría exhaustiva generada por `mega_audit.py` sobre `data/processed/visa_p
 
 ## 8. Coherencia DFF vs FAD (DFF debe ser ≥ avanzada que FAD)
 
-- Pares (mismo país/cat/mes) con FAD y DFF: **5,291**
+- Pares (mismo país/cat/mes) con FAD y DFF: **5,303**
 - Violaciones DFF < FAD: **6** (0.11%)
 - _Interpretación: inversiones reales de pocos días publicadas por el Depto. de Estado (los `raw_value` parsean bien), NO errores de parseo._
 
@@ -117,8 +117,8 @@ _Auditoría exhaustiva generada por `mega_audit.py` sobre `data/processed/visa_p
 
 ## 10. Reconciliación fuente ↔ panel
 
-- Filas por status en las 10 fuentes (suma): **{'C': 11356, 'F': 16529, 'U': 625, 'UNK': 1}**
-- Filas por status en el panel: **{'F': 16529, 'C': 11356, 'U': 625, 'UNK': 1}**
+- Filas por status en las 10 fuentes (suma): **{'C': 11603, 'F': 16640, 'U': 647, 'UNK': 1}**
+- Filas por status en el panel: **{'F': 16640, 'C': 11603, 'U': 647, 'UNK': 1}**
 
 ## 11. Matriz de cobertura categoría × país (nº de tablas con datos)
 
@@ -139,7 +139,7 @@ _Auditoría exhaustiva generada por `mega_audit.py` sobre `data/processed/visa_p
 | EB5_PILOT | 1 | 1 | 1 | 1 | 1 |
 | EB5_RC | 2 | 2 | 2 | 2 | 2 |
 | EB5_RURAL | 2 | 2 | 2 | 2 | 2 |
-| EB5_TEA | 1 | 2 | 2 | 2 | 2 |
+| EB5_TEA | 2 | 2 | 2 | 2 | 2 |
 | EB5_UNRESERVED | 2 | 2 | 2 | 2 | 2 |
 | F1 | 2 | 2 | 2 | 2 | 2 |
 | F2A | 2 | 2 | 2 | 2 | 2 |
@@ -149,9 +149,9 @@ _Auditoría exhaustiva generada por `mega_audit.py` sobre `data/processed/visa_p
 
 ## 12. Vista previa de entrenabilidad (F totales y corrida F continua máxima)
 
-- Series con ≥ 24 obs F: **115** / 194 · con corrida F CONTINUA ≥ 24: **106**
-- Series con ≥ 60 obs F: **81** / 194 · con corrida F CONTINUA ≥ 60: **71**
-- Series con ≥ 120 obs F: **63** / 194 · con corrida F CONTINUA ≥ 120: **53**
+- Series con ≥ 24 obs F: **115** / 195 · con corrida F CONTINUA ≥ 24: **106**
+- Series con ≥ 60 obs F: **81** / 195 · con corrida F CONTINUA ≥ 60: **72**
+- Series con ≥ 120 obs F: **63** / 195 · con corrida F CONTINUA ≥ 120: **55**
 
 - Las series con n_F bajo (EB-5 set-asides, categorías sin columna histórica) son cobertura **estructural**; el filtro evaluable/piloto del anteproyecto las descarta para modelado.
 

@@ -4321,6 +4321,54 @@ EB4,2006-03-01,2006-03-01,final_action,C,C,0.0,4th
 EB4_RW,2006-03-01,2006-03-01,final_action,C,C,0.0,Certain Religious Workers
 EB5,2006-03-01,2006-03-01,final_action,C,C,0.0,5th
 EB5_TEA,2006-03-01,2006-03-01,final_action,C,C,0.0,Targeted Employment Areas/Regional Centers
+EB1,2006-02-01,2006-02-01,final_action,C,C,0.0,1st
+EB2,2006-02-01,2006-02-01,final_action,C,C,0.0,2nd
+EB3,2001-04-22,2006-02-01,final_action,22APR01,F,4.780287474332649,3rd
+EB3_OW,2001-10-01,2006-02-01,final_action,01OCT01,F,4.336755646817249,Other Workers
+EB4,2006-02-01,2006-02-01,final_action,C,C,0.0,4th
+EB4_RW,2006-02-01,2006-02-01,final_action,C,C,0.0,Certain Religious Workers
+EB5,2006-02-01,2006-02-01,final_action,C,C,0.0,5th
+EB5_TEA,2006-02-01,2006-02-01,final_action,C,C,0.0,Targeted Employment Areas/Regional Centers
+EB1,2006-01-01,2006-01-01,final_action,C,C,0.0,1st
+EB2,2006-01-01,2006-01-01,final_action,C,C,0.0,2nd
+EB3,2001-04-01,2006-01-01,final_action,01APR01,F,4.7529089664613275,3rd
+EB3_OW,2001-04-01,2006-01-01,final_action,01APR01,F,4.7529089664613275,Other Workers
+EB4,2006-01-01,2006-01-01,final_action,C,C,0.0,4th
+EB4_RW,2006-01-01,2006-01-01,final_action,C,C,0.0,Certain Religious Workers
+EB5,2006-01-01,2006-01-01,final_action,C,C,0.0,5th
+EB5_TEA,2006-01-01,2006-01-01,final_action,C,C,0.0,Targeted Employment Areas/Regional Centers
+EB1,2005-12-01,2005-12-01,final_action,C,C,0.0,1st
+EB2,2005-12-01,2005-12-01,final_action,C,C,0.0,2nd
+EB3,2001-03-15,2005-12-01,final_action,15MAR01,F,4.714579055441479,3rd
+EB3_OW,2000-10-01,2005-12-01,final_action,01OCT00,F,5.166324435318275,Other Workers
+EB4,2005-12-01,2005-12-01,final_action,C,C,0.0,4th
+EB4_RW,2005-12-01,2005-12-01,final_action,C,C,0.0,Certain Religious Workers
+EB5,2005-12-01,2005-12-01,final_action,C,C,0.0,5th
+EB5_TEA,2005-12-01,2005-12-01,final_action,C,C,0.0,Targeted Employment Areas/Regional Centers
+EB1,2005-11-01,2005-11-01,final_action,C,C,0.0,1st
+EB2,2005-11-01,2005-11-01,final_action,C,C,0.0,2nd
+EB3,2001-03-01,2005-11-01,final_action,01MAR01,F,4.670773442847365,3rd
+EB3_OW,2000-10-01,2005-11-01,final_action,01OCT00,F,5.084188911704312,Other Workers
+EB4,2005-11-01,2005-11-01,final_action,C,C,0.0,4th
+EB4_RW,2005-11-01,2005-11-01,final_action,C,C,0.0,Certain Religious Workers
+EB5,2005-11-01,2005-11-01,final_action,C,C,0.0,5th
+EB5_TEA,2005-11-01,2005-11-01,final_action,C,C,0.0,Targeted Employment Areas/Regional Centers
+EB1,2005-10-01,2005-10-01,final_action,C,C,0.0,1st
+EB2,2005-10-01,2005-10-01,final_action,C,C,0.0,2nd
+EB3,2001-03-01,2005-10-01,final_action,01MAR01,F,4.58590006844627,3rd
+EB3_OW,2000-10-01,2005-10-01,final_action,01OCT00,F,4.999315537303217,Other Workers
+EB4,2005-10-01,2005-10-01,final_action,C,C,0.0,4th
+EB4_RW,2005-10-01,2005-10-01,final_action,C,C,0.0,Certain Religious Workers
+EB5,2005-10-01,2005-10-01,final_action,C,C,0.0,5th
+EB5_TEA,2005-10-01,2005-10-01,final_action,C,C,0.0,Targeted Employment Areas/Regional Centers
+EB1,2005-09-01,2005-09-01,final_action,C,C,0.0,1st
+EB2,2005-09-01,2005-09-01,final_action,C,C,0.0,2nd
+EB3,,2005-09-01,final_action,U,U,,3rd
+EB3_OW,,2005-09-01,final_action,U,U,,Other Workers
+EB4,2005-09-01,2005-09-01,final_action,C,C,0.0,4th
+EB4_RW,2005-09-01,2005-09-01,final_action,C,C,0.0,Certain Religious Workers
+EB5,2005-09-01,2005-09-01,final_action,C,C,0.0,5th
+EB5_TEA,2005-09-01,2005-09-01,final_action,C,C,0.0,Targeted Employment Areas/Regional Centers
 EB1,2005-08-01,2005-08-01,final_action,C,C,0.0,1st
 EB2,2005-08-01,2005-08-01,final_action,C,C,0.0,2nd
 EB3,,2005-08-01,final_action,U,U,,3rd
@@ -4332,6 +4380,14 @@ EB5,2005-08-01,2005-08-01,final_action,C,C,0.0,5th
 EB5_RC,2005-08-01,2005-08-01,final_action,C,C,0.0,"Targeted Employ-
  ment Areas/
  Regional Centers"
+EB1,2005-07-01,2005-07-01,final_action,C,C,0.0,1st
+EB2,2005-07-01,2005-07-01,final_action,C,C,0.0,2nd
+EB3,,2005-07-01,final_action,U,U,,3rd
+EB3_OW,,2005-07-01,final_action,U,U,,Other Workers
+EB4,2005-07-01,2005-07-01,final_action,C,C,0.0,4th
+EB4_RW,2005-07-01,2005-07-01,final_action,C,C,0.0,Certain Religious Workers
+EB5,2005-07-01,2005-07-01,final_action,C,C,0.0,5th
+EB5_TEA,2005-07-01,2005-07-01,final_action,C,C,0.0,Targeted Employment Areas/Regional Centers
 EB1,2005-06-01,2005-06-01,final_action,C,C,0.0,1st
 EB2,2005-06-01,2005-06-01,final_action,C,C,0.0,2nd
 EB3,2002-06-01,2005-06-01,final_action,01JUN02,F,3.0006844626967832,3rd
@@ -4359,6 +4415,30 @@ EB4,2005-04-01,2005-04-01,final_action,C,C,0.0,4th
 EB4_RW,2005-04-01,2005-04-01,final_action,C,C,0.0,Certain Religious Workers
 EB5,2005-04-01,2005-04-01,final_action,C,C,0.0,5th
 EB5_TEA,2005-04-01,2005-04-01,final_action,C,C,0.0,Targeted Employment Areas/Regional Centers
+EB1,2005-03-01,2005-03-01,final_action,C,C,0.0,1st
+EB2,2005-03-01,2005-03-01,final_action,C,C,0.0,2nd
+EB3,2002-03-01,2005-03-01,final_action,01MAR02,F,3.0006844626967832,3rd
+EB3_OW,2001-07-01,2005-03-01,final_action,01JUL01,F,3.6659822039698837,Other Workers
+EB4,2005-03-01,2005-03-01,final_action,C,C,0.0,4th
+EB4_RW,2005-03-01,2005-03-01,final_action,C,C,0.0,Certain Religious Workers
+EB5,2005-03-01,2005-03-01,final_action,C,C,0.0,5th
+EB5_TEA,2005-03-01,2005-03-01,final_action,C,C,0.0,Targeted Employment Areas/Regional Centers
+EB1,2005-02-01,2005-02-01,final_action,C,C,0.0,1st
+EB2,2005-02-01,2005-02-01,final_action,C,C,0.0,2nd
+EB3,2002-01-01,2005-02-01,final_action,01JAN02,F,3.0855578370978782,3rd
+EB3_OW,2005-02-01,2005-02-01,final_action,C,C,0.0,Other Workers
+EB4,2005-02-01,2005-02-01,final_action,C,C,0.0,4th
+EB4_RW,2005-02-01,2005-02-01,final_action,C,C,0.0,Certain Religious Workers
+EB5,2005-02-01,2005-02-01,final_action,C,C,0.0,5th
+EB5_TEA,2005-02-01,2005-02-01,final_action,C,C,0.0,Targeted Employment Areas/Regional Centers
+EB1,2005-01-01,2005-01-01,final_action,C,C,0.0,1st
+EB2,2005-01-01,2005-01-01,final_action,C,C,0.0,2nd
+EB3,2002-01-01,2005-01-01,final_action,01JAN02,F,3.0006844626967832,3rd
+EB3_OW,2005-01-01,2005-01-01,final_action,C,C,0.0,Other Workers
+EB4,2005-01-01,2005-01-01,final_action,C,C,0.0,4th
+EB4_RW,2005-01-01,2005-01-01,final_action,C,C,0.0,Certain Religious Workers
+EB5,2005-01-01,2005-01-01,final_action,C,C,0.0,5th
+EB5_TEA,2005-01-01,2005-01-01,final_action,C,C,0.0,Targeted Employment Areas/Regional Centers
 EB1,2004-12-01,2004-12-01,final_action,C,C,0.0,1st
 EB2,2004-12-01,2004-12-01,final_action,C,C,0.0,2nd
 EB3,2004-12-01,2004-12-01,final_action,C,C,0.0,3rd
@@ -4402,6 +4482,15 @@ EB4_RW,2004-08-01,2004-08-01,final_action,C,C,0.0,"Certain Religious
 Workers"
 EB5,2004-08-01,2004-08-01,final_action,C,C,0.0,5th
 EB5_TEA,2004-08-01,2004-08-01,final_action,C,C,0.0,Targeted Employment Areas/Regional Centers
+EB1,2004-07-01,2004-07-01,final_action,C,C,0.0,1st
+EB2,2004-07-01,2004-07-01,final_action,C,C,0.0,2nd
+EB3,2004-07-01,2004-07-01,final_action,C,C,0.0,3rd
+EB3_OW,2004-07-01,2004-07-01,final_action,C,C,0.0,Other Workers
+EB4,2004-07-01,2004-07-01,final_action,C,C,0.0,4th
+EB4_RW,2004-07-01,2004-07-01,final_action,C,C,0.0,"Certain Religious
+ Workers"
+EB5,2004-07-01,2004-07-01,final_action,C,C,0.0,5th
+EB5_TEA,2004-07-01,2004-07-01,final_action,C,C,0.0,Targeted Employment Areas/Regional Centers
 EB1,2004-06-01,2004-06-01,final_action,C,C,0.0,1st
 EB2,2004-06-01,2004-06-01,final_action,C,C,0.0,2nd
 EB3,2004-06-01,2004-06-01,final_action,C,C,0.0,3rd
