@@ -4,13 +4,13 @@
     "status": "ok",
     "latest_vintage": "2026-12",
     "latest_n": 86,
-    "latest_mase": 0.1479,
-    "baseline_mase": 0.1685,
+    "latest_mase": 0.1475,
+    "baseline_mase": 0.1688,
     "baseline_n": 581,
     "horizons_matched": [
       1
     ],
-    "perf_ratio": 0.878,
+    "perf_ratio": 0.874,
     "latest_cov95": 0.907,
     "coverage_evaluated": true,
     "performance_drift": false,
@@ -44,7 +44,7 @@
         "series": "india/EB2/FAD",
         "delta_days": 120,
         "hist_median_delta": 3,
-        "mad": 6.0
+        "mad": 7.0
       },
       {
         "series": "india/EB3/FAD",

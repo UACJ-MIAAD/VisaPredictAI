@@ -1,21 +1,21 @@
 {
   "_source": "experiments/build_key_facts.py — NO editar a mano",
-  "n_series_structural": 194,
+  "n_series_structural": 195,
   "n_series_with_F": 136,
   "n_series_evaluable": 74,
-  "n_obs": 28511,
-  "n_obs_F": 16529,
+  "n_obs": 28891,
+  "n_obs_F": 16640,
   "pct_trainable_F": 58,
   "date_first": "2001-12",
   "date_last": "2027-01",
   "n_months": 302,
   "n_retro_events": 389,
   "pct_retro": 2.4,
-  "pct_frozen": 46,
+  "pct_frozen": 45,
   "dv_n_rows": 1659,
   "prosp_n_scored": 2944,
   "prosp_mae_days": 146,
-  "prosp_mase": 0.347,
+  "prosp_mase": 0.348,
   "prosp_cov95": 0.92,
   "prosp_cov80_heldout": 0.81,
   "prosp_n_vintages_effective": 10,
@@ -35,7 +35,7 @@
   "autoarima_dff_mean": 0.146,
   "autoarima_dff_median": 0.138,
   "bitcn_dff_mean": 0.122,
-  "autobitcn_fad_mean": 0.162,
+  "autobitcn_fad_mean": 0.163,
   "deep_dff_margin_pct": 16,
   "fad_champion_mean": 0.152,
   "crps_fad": 41.5,
@@ -56,12 +56,12 @@
   "aci_coverage_dff": 0.92,
   "naive1_fad_holdout_wins": 16,
   "panel_vintage": "2027-01",
-  "panel_hash_short": "12a119ecf7bd",
+  "panel_hash_short": "aa55ae74e3c7",
   "live_pairs_scored": 1334,
   "v2": {
     "data": {
       "n_series_structural": {
-        "value": 194,
+        "value": 195,
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
@@ -82,14 +82,14 @@
         "vintage": "2027-01"
       },
       "n_obs": {
-        "value": 28511,
+        "value": 28891,
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
         "vintage": "2027-01"
       },
       "n_obs_F": {
-        "value": 16529,
+        "value": 16640,
         "unit": "conteo",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
@@ -117,7 +117,7 @@
         "vintage": "2027-01"
       },
       "panel_hash_short": {
-        "value": "12a119ecf7bd",
+        "value": "aa55ae74e3c7",
         "unit": "valor",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
@@ -252,7 +252,7 @@
         "vintage": "2027-01"
       },
       "autobitcn_fad_mean": {
-        "value": 0.162,
+        "value": 0.163,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
@@ -345,7 +345,7 @@
         "vintage": "2027-01"
       },
       "pct_frozen": {
-        "value": 46,
+        "value": 45,
         "unit": "proporción",
         "population": "panel completo (todas las series y meses)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
@@ -382,7 +382,7 @@
         "vintage": "2027-01"
       },
       "prosp_mase": {
-        "value": 0.347,
+        "value": 0.348,
         "unit": "MASE",
         "population": "solo estado F (máscara B1)",
         "source": "derivado por build_key_facts.py de las bases commiteadas",

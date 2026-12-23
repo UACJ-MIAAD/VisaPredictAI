@@ -7,30 +7,30 @@
   "base_date": "1975-01-01",
   "n_series": 97,
   "cone_policy": "punto proyectado (isotonica min/max); bandas desplazadas con el punto",
-  "cone_violations_pre": 114,
+  "cone_violations_pre": 111,
   "cone_violations_post": 0,
   "cone_violations_detail": {
     "country_le_allcharg": {
-      "pre": 80,
+      "pre": 85,
       "post": 0
     },
     "fad_le_dff": {
-      "pre": 34,
+      "pre": 26,
       "post": 0
     }
   },
   "series": {
     "all_chargeability/F1/FAD": {
       "n_obs": 302,
-      "n_f_obs": 295,
+      "n_f_obs": 302,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.2285,
-      "smape": 0.5042,
+      "mase": 0.2407,
+      "smape": 0.5173,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -41,19 +41,19 @@
       "band_method": [
         "q_h"
       ],
-      "half95_1step_days": 386
+      "half95_1step_days": 379
     },
     "all_chargeability/F2A/FAD": {
       "n_obs": 302,
-      "n_f_obs": 248,
+      "n_f_obs": 255,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.1458,
-      "smape": 0.4505,
+      "mase": 0.1506,
+      "smape": 0.4521,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -68,15 +68,15 @@
     },
     "all_chargeability/F2B/FAD": {
       "n_obs": 302,
-      "n_f_obs": 295,
+      "n_f_obs": 302,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.1885,
-      "smape": 0.4728,
+      "mase": 0.1907,
+      "smape": 0.466,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -91,15 +91,15 @@
     },
     "all_chargeability/F3/FAD": {
       "n_obs": 302,
-      "n_f_obs": 295,
+      "n_f_obs": 302,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.3809,
-      "smape": 0.6586,
+      "mase": 0.3912,
+      "smape": 0.6584,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -110,19 +110,19 @@
       "band_method": [
         "q_h"
       ],
-      "half95_1step_days": 877
+      "half95_1step_days": 876
     },
     "all_chargeability/F4/FAD": {
       "n_obs": 302,
-      "n_f_obs": 295,
+      "n_f_obs": 302,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.2767,
-      "smape": 0.7109,
+      "mase": 0.2812,
+      "smape": 0.7042,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -133,7 +133,7 @@
       "band_method": [
         "q_h"
       ],
-      "half95_1step_days": 827
+      "half95_1step_days": 826
     },
     "china/F1/FAD": {
       "n_obs": 265,
@@ -483,14 +483,14 @@
     },
     "philippines/F1/FAD": {
       "n_obs": 302,
-      "n_f_obs": 300,
+      "n_f_obs": 302,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.0755,
+      "mase": 0.076,
       "smape": 0.2615,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
@@ -506,15 +506,15 @@
     },
     "philippines/F2A/FAD": {
       "n_obs": 302,
-      "n_f_obs": 253,
+      "n_f_obs": 255,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.15,
-      "smape": 0.4527,
+      "mase": 0.1506,
+      "smape": 0.4519,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -529,14 +529,14 @@
     },
     "philippines/F2B/FAD": {
       "n_obs": 302,
-      "n_f_obs": 300,
+      "n_f_obs": 302,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.1019,
+      "mase": 0.1025,
       "smape": 0.2405,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
@@ -552,14 +552,14 @@
     },
     "philippines/F3/FAD": {
       "n_obs": 302,
-      "n_f_obs": 300,
+      "n_f_obs": 302,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.1555,
+      "mase": 0.1564,
       "smape": 0.5345,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
@@ -575,15 +575,15 @@
     },
     "philippines/F4/FAD": {
       "n_obs": 302,
-      "n_f_obs": 300,
+      "n_f_obs": 302,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.1871,
-      "smape": 0.6668,
+      "mase": 0.1884,
+      "smape": 0.6667,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -667,14 +667,14 @@
     },
     "all_chargeability/EB3_OW/FAD": {
       "n_obs": 263,
-      "n_f_obs": 196,
+      "n_f_obs": 197,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.054,
+      "mase": 0.0542,
       "smape": 0.1945,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
@@ -735,16 +735,16 @@
       "half95_1step_days": 519
     },
     "china/EB1/FAD": {
-      "n_obs": 252,
-      "n_f_obs": 97,
+      "n_obs": 256,
+      "n_f_obs": 101,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.014,
-      "smape": 0.0844,
+      "mase": 0.0113,
+      "smape": 0.0799,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -755,19 +755,19 @@
       "band_method": [
         "q_h"
       ],
-      "half95_1step_days": 60
+      "half95_1step_days": 58
     },
     "china/EB2/FAD": {
-      "n_obs": 252,
-      "n_f_obs": 246,
+      "n_obs": 256,
+      "n_f_obs": 250,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.0743,
-      "smape": 0.2229,
+      "mase": 0.0702,
+      "smape": 0.2193,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -778,19 +778,19 @@
       "band_method": [
         "q_h"
       ],
-      "half95_1step_days": 153
+      "half95_1step_days": 154
     },
     "china/EB3/FAD": {
-      "n_obs": 262,
-      "n_f_obs": 244,
+      "n_obs": 265,
+      "n_f_obs": 251,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.0852,
-      "smape": 0.2621,
+      "mase": 0.0844,
+      "smape": 0.2593,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -804,15 +804,15 @@
       "half95_1step_days": 516
     },
     "china/EB3_OW/FAD": {
-      "n_obs": 262,
-      "n_f_obs": 240,
+      "n_obs": 263,
+      "n_f_obs": 245,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.0684,
+      "mase": 0.0693,
       "smape": 0.2639,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
@@ -896,15 +896,15 @@
       "half95_1step_days": 2312
     },
     "india/EB1/FAD": {
-      "n_obs": 252,
-      "n_f_obs": 98,
+      "n_obs": 256,
+      "n_f_obs": 102,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.0226,
+      "mase": 0.0214,
       "smape": 0.1957,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
@@ -919,15 +919,15 @@
       "half95_1step_days": 323
     },
     "india/EB2/FAD": {
-      "n_obs": 252,
-      "n_f_obs": 239,
+      "n_obs": 256,
+      "n_f_obs": 243,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.0925,
+      "mase": 0.0913,
       "smape": 0.3864,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 21,
@@ -942,16 +942,16 @@
       "half95_1step_days": 317
     },
     "india/EB3/FAD": {
-      "n_obs": 262,
-      "n_f_obs": 244,
+      "n_obs": 265,
+      "n_f_obs": 251,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.091,
-      "smape": 0.2231,
+      "mase": 0.0836,
+      "smape": 0.2123,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -962,19 +962,19 @@
       "band_method": [
         "q_h"
       ],
-      "half95_1step_days": 114
+      "half95_1step_days": 118
     },
     "india/EB3_OW/FAD": {
-      "n_obs": 262,
-      "n_f_obs": 240,
+      "n_obs": 263,
+      "n_f_obs": 245,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.0771,
-      "smape": 0.209,
+      "mase": 0.0772,
+      "smape": 0.2079,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -985,7 +985,7 @@
       "band_method": [
         "q_h"
       ],
-      "half95_1step_days": 113
+      "half95_1step_days": 112
     },
     "india/EB4/FAD": {
       "n_obs": 233,
@@ -1080,15 +1080,15 @@
       "half95_1step_days": 275
     },
     "mexico/EB3/FAD": {
-      "n_obs": 252,
-      "n_f_obs": 177,
+      "n_obs": 256,
+      "n_f_obs": 181,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.0577,
+      "mase": 0.0591,
       "smape": 0.2217,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
@@ -1100,19 +1100,19 @@
       "band_method": [
         "q_h"
       ],
-      "half95_1step_days": 225
+      "half95_1step_days": 226
     },
     "mexico/EB3_OW/FAD": {
-      "n_obs": 262,
-      "n_f_obs": 187,
+      "n_obs": 263,
+      "n_f_obs": 192,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.0526,
-      "smape": 0.1949,
+      "mase": 0.0501,
+      "smape": 0.1823,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -1123,7 +1123,7 @@
       "band_method": [
         "q_h"
       ],
-      "half95_1step_days": 132
+      "half95_1step_days": 139
     },
     "mexico/EB4/FAD": {
       "n_obs": 233,
@@ -1218,16 +1218,16 @@
       "half95_1step_days": 275
     },
     "philippines/EB3/FAD": {
-      "n_obs": 262,
-      "n_f_obs": 211,
+      "n_obs": 265,
+      "n_f_obs": 219,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.0187,
-      "smape": 0.092,
+      "mase": 0.0189,
+      "smape": 0.0906,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -1241,15 +1241,15 @@
       "half95_1step_days": 92
     },
     "philippines/EB3_OW/FAD": {
-      "n_obs": 262,
-      "n_f_obs": 217,
+      "n_obs": 263,
+      "n_f_obs": 223,
       "last_month": "2027-01",
       "models": [
         "theta",
         "ets",
         "sarima"
       ],
-      "mase": 0.0209,
+      "mase": 0.0214,
       "smape": 0.0955,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
@@ -1835,14 +1835,14 @@
       "half95_1step_days": 358
     },
     "all_chargeability/EB3/DFF": {
-      "n_obs": 135,
-      "n_f_obs": 52,
+      "n_obs": 136,
+      "n_f_obs": 53,
       "last_month": "2027-01",
       "models": [
         "sarima"
       ],
-      "mase": 0.0365,
-      "smape": 0.2115,
+      "mase": 0.0319,
+      "smape": 0.1899,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 18,
       "cov95_holdout_ci95": [
@@ -1853,17 +1853,17 @@
       "band_method": [
         "q_h"
       ],
-      "half95_1step_days": 179
+      "half95_1step_days": 199
     },
     "all_chargeability/EB3_OW/DFF": {
-      "n_obs": 135,
-      "n_f_obs": 65,
+      "n_obs": 136,
+      "n_f_obs": 66,
       "last_month": "2027-01",
       "models": [
         "sarima"
       ],
-      "mase": 0.0481,
-      "smape": 0.1759,
+      "mase": 0.0485,
+      "smape": 0.187,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -1874,7 +1874,7 @@
       "band_method": [
         "q_h"
       ],
-      "half95_1step_days": 206
+      "half95_1step_days": 186
     },
     "china/EB1/DFF": {
       "n_obs": 100,
@@ -2294,7 +2294,7 @@
         "sha256": "5b1daa299fabad30f4a4ef3dbceb4e7d5d0d2a184fc1968376e9af68c584c312"
       },
       "DFF": {
-        "count": 89,
+        "count": 90,
         "keys": [
           "all_chargeability/EB1/DFF",
           "all_chargeability/EB2/DFF",
@@ -2307,6 +2307,7 @@
           "all_chargeability/EB5_NONRC/DFF",
           "all_chargeability/EB5_RC/DFF",
           "all_chargeability/EB5_RURAL/DFF",
+          "all_chargeability/EB5_TEA/DFF",
           "all_chargeability/EB5_UNRESERVED/DFF",
           "all_chargeability/F1/DFF",
           "all_chargeability/F2A/DFF",
@@ -2386,7 +2387,7 @@
           "philippines/F3/DFF",
           "philippines/F4/DFF"
         ],
-        "sha256": "031b27445f3b91d3c668ebc4d8f63f6f210ecef508bbe49c80fccc5e59dbb569"
+        "sha256": "fecd84fdc37108cfc0036159c32ca208777767463abb15490e0d6c29c336af39"
       }
     },
     "eligible": {
@@ -2509,9 +2510,9 @@
         }
       },
       "DFF": {
-        "count": 48,
+        "count": 49,
         "reasons": {
-          "no_f_observations": 29,
+          "no_f_observations": 30,
           "too_short": 19
         }
       }

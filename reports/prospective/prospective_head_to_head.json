@@ -7,7 +7,7 @@
       "live": {
         "n": 526,
         "champion": {
-          "mase": 0.6701,
+          "mase": 0.6699,
           "mae_days": 189.1,
           "model_version": [
             "n/d",
@@ -15,7 +15,7 @@
           ]
         },
         "shadow": {
-          "mase": 0.7477,
+          "mase": 0.7474,
           "mae_days": 208.0,
           "model_version": [
             "median(sarima+ets+theta)",
@@ -25,53 +25,53 @@
         "by_horizon": {
           "1": {
             "n": 165,
-            "champion_mase": 0.3341,
-            "shadow_mase": 0.2862
+            "champion_mase": 0.334,
+            "shadow_mase": 0.2861
           },
           "2": {
             "n": 131,
-            "champion_mase": 0.542,
-            "shadow_mase": 0.6222
+            "champion_mase": 0.5418,
+            "shadow_mase": 0.622
           },
           "3": {
             "n": 97,
-            "champion_mase": 0.6522,
-            "shadow_mase": 0.7778
+            "champion_mase": 0.6519,
+            "shadow_mase": 0.7775
           },
           "4": {
             "n": 63,
-            "champion_mase": 1.1082,
-            "shadow_mase": 1.2747
+            "champion_mase": 1.108,
+            "shadow_mase": 1.2746
           },
           "5": {
             "n": 31,
-            "champion_mase": 1.4979,
-            "shadow_mase": 1.6803
+            "champion_mase": 1.4975,
+            "shadow_mase": 1.6801
           },
           "6": {
             "n": 31,
-            "champion_mase": 1.4942,
-            "shadow_mase": 1.7459
+            "champion_mase": 1.494,
+            "shadow_mase": 1.7458
           },
           "7": {
             "n": 2,
-            "champion_mase": 0.0779,
-            "shadow_mase": 0.2899
+            "champion_mase": 0.0764,
+            "shadow_mase": 0.2842
           },
           "8": {
             "n": 2,
-            "champion_mase": 0.0466,
-            "shadow_mase": 0.2899
+            "champion_mase": 0.0457,
+            "shadow_mase": 0.2842
           },
           "9": {
             "n": 2,
-            "champion_mase": 0.0138,
-            "shadow_mase": 0.2899
+            "champion_mase": 0.0136,
+            "shadow_mase": 0.2842
           },
           "10": {
             "n": 2,
-            "champion_mase": 0.1201,
-            "shadow_mase": 0.4239
+            "champion_mase": 0.1178,
+            "shadow_mase": 0.4155
           }
         }
       }
@@ -80,7 +80,7 @@
       "live": {
         "n": 808,
         "champion": {
-          "mase": 0.4478,
+          "mase": 0.4507,
           "mae_days": 170.0,
           "model_version": [
             "median(theta+ets+sarima)",
@@ -88,7 +88,7 @@
           ]
         },
         "shadow": {
-          "mase": 0.4876,
+          "mase": 0.4907,
           "mae_days": 186.4,
           "model_version": [
             "naive1"
@@ -97,38 +97,38 @@
         "by_horizon": {
           "1": {
             "n": 252,
-            "champion_mase": 0.1673,
-            "shadow_mase": 0.1462
+            "champion_mase": 0.1682,
+            "shadow_mase": 0.1469
           },
           "2": {
             "n": 200,
-            "champion_mase": 0.3794,
-            "shadow_mase": 0.3849
+            "champion_mase": 0.3819,
+            "shadow_mase": 0.3874
           },
           "3": {
             "n": 148,
-            "champion_mase": 0.4802,
-            "shadow_mase": 0.5574
+            "champion_mase": 0.4832,
+            "shadow_mase": 0.5609
           },
           "4": {
             "n": 97,
-            "champion_mase": 0.6788,
-            "shadow_mase": 0.8079
+            "champion_mase": 0.6834,
+            "shadow_mase": 0.8131
           },
           "5": {
             "n": 49,
-            "champion_mase": 1.0454,
-            "shadow_mase": 1.1667
+            "champion_mase": 1.0537,
+            "shadow_mase": 1.1754
           },
           "6": {
             "n": 49,
-            "champion_mase": 1.0629,
-            "shadow_mase": 1.2184
+            "champion_mase": 1.0705,
+            "shadow_mase": 1.2262
           },
           "7": {
             "n": 4,
-            "champion_mase": 0.3061,
-            "shadow_mase": 0.1273
+            "champion_mase": 0.3053,
+            "shadow_mase": 0.1263
           },
           "8": {
             "n": 3,
