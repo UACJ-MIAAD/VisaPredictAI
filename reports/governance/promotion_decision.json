@@ -53,7 +53,7 @@
           "median(sarima+ets+theta)",
           "naive1"
         ],
-        "release_id": "2027-01-787c6c734443",
+        "release_id": "2027-01-38d0d77ecb2f",
         "vintages": [
           "2026-03",
           "2026-07",
@@ -62,13 +62,13 @@
           "2026-11",
           "2026-12"
         ],
-        "decided_at": "2026-12-23T06:03:26+00:00",
+        "decided_at": "2026-12-23T20:34:47+00:00",
         "evidence": {
           "scorecard_champion": "05bffddfc461",
           "scorecard_shadow": "6d60b73f7636",
           "shadow_ledger": "da6b75291451"
         },
-        "hash": "7037f8c146e5"
+        "hash": "f1f52edbe9a7"
       }
     },
     "FAD": {
@@ -89,7 +89,7 @@
         "challenger_recipes": [
           "naive1"
         ],
-        "release_id": "2027-01-787c6c734443",
+        "release_id": "2027-01-38d0d77ecb2f",
         "vintages": [
           "2026-03",
           "2026-06",
@@ -99,13 +99,13 @@
           "2026-11",
           "2026-12"
         ],
-        "decided_at": "2026-12-23T06:03:26+00:00",
+        "decided_at": "2026-12-23T20:34:47+00:00",
         "evidence": {
           "scorecard_champion": "95e9101d1a2f",
           "scorecard_shadow": "b4790b3806c8",
           "shadow_ledger": "56ffa9bc1669"
         },
-        "hash": "08e742748bcf"
+        "hash": "dd6c2cc5f14a"
       }
     }
   },

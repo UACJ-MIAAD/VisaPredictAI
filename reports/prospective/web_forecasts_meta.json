@@ -7,7 +7,7 @@
   "base_date": "1975-01-01",
   "n_series": 97,
   "cone_policy": "punto proyectado (isotonica min/max); bandas desplazadas con el punto",
-  "cone_violations_pre": 111,
+  "cone_violations_pre": 110,
   "cone_violations_post": 0,
   "cone_violations_detail": {
     "country_le_allcharg": {
@@ -15,7 +15,7 @@
       "post": 0
     },
     "fad_le_dff": {
-      "pre": 26,
+      "pre": 25,
       "post": 0
     }
   },
@@ -285,8 +285,8 @@
         "ets",
         "sarima"
       ],
-      "mase": 0.1449,
-      "smape": 0.4518,
+      "mase": 0.145,
+      "smape": 0.4522,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -423,8 +423,8 @@
         "ets",
         "sarima"
       ],
-      "mase": 0.3861,
-      "smape": 0.7406,
+      "mase": 0.3962,
+      "smape": 0.7595,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -1144,7 +1144,7 @@
         0.871,
         1.0
       ],
-      "alpha_eff": 0.0675,
+      "alpha_eff": 0.07,
       "band_method": [
         "q_h"
       ],
@@ -1326,7 +1326,7 @@
         0.902,
         1.0
       ],
-      "alpha_eff": 0.0135,
+      "alpha_eff": 0.006,
       "band_method": [
         "q_h"
       ],
@@ -1339,8 +1339,8 @@
       "models": [
         "sarima"
       ],
-      "mase": 0.0801,
-      "smape": 0.1947,
+      "mase": 0.0805,
+      "smape": 0.1958,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -1431,7 +1431,7 @@
         0.902,
         1.0
       ],
-      "alpha_eff": 0.0135,
+      "alpha_eff": 0.006,
       "band_method": [
         "q_h"
       ],
@@ -1444,8 +1444,8 @@
       "models": [
         "sarima"
       ],
-      "mase": 0.0801,
-      "smape": 0.1947,
+      "mase": 0.0805,
+      "smape": 0.1958,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -1536,7 +1536,7 @@
         0.902,
         1.0
       ],
-      "alpha_eff": 0.0135,
+      "alpha_eff": 0.006,
       "band_method": [
         "q_h"
       ],
@@ -1549,8 +1549,8 @@
       "models": [
         "sarima"
       ],
-      "mase": 0.0801,
-      "smape": 0.1947,
+      "mase": 0.0805,
+      "smape": 0.1958,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -1654,8 +1654,8 @@
       "models": [
         "sarima"
       ],
-      "mase": 0.0801,
-      "smape": 0.1947,
+      "mase": 0.0805,
+      "smape": 0.1958,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -1697,7 +1697,7 @@
         "sarima"
       ],
       "mase": 0.1625,
-      "smape": 0.4328,
+      "smape": 0.4329,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [
@@ -1759,8 +1759,8 @@
       "models": [
         "sarima"
       ],
-      "mase": 0.0801,
-      "smape": 0.1947,
+      "mase": 0.0805,
+      "smape": 0.1958,
       "cov95_holdout": 1.0,
       "cov95_holdout_n": 24,
       "cov95_holdout_ci95": [

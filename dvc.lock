@@ -150,8 +150,8 @@ stages:
     deps:
     - path: data/processed/visa_panel_long.csv
       hash: md5
-      md5: aa55ae74e3c7474e1a4e4ace30bc3495
-      size: 1664121
+      md5: 644190abf43456f2c694c1d47f3f3806
+      size: 1664136
     - path: experiments/build_key_facts.py
       hash: md5
       md5: b1da4f8a1c96aa54c08399dc26a8007b
@@ -222,7 +222,7 @@ stages:
       size: 8677
     - path: reports/governance/promotion_decision.json
       hash: md5
-      md5: 8d6ce9f8b223884a7f4625228285cef0
+      md5: c53edcf4d65938b683bc884a088898e3
       size: 2869
     - path: reports/prospective/forecast_scorecard_meta.json
       hash: md5
@@ -235,11 +235,11 @@ stages:
     outs:
     - path: reports/governance/key_facts.json
       hash: md5
-      md5: ca433b8d6421580609926fcda5c7fefe
+      md5: 5b6e12452fe68d4017672ddb27f6d119
       size: 15644
     - path: reports/latex/key_facts.tex
       hash: md5
-      md5: 0da771304bd88d64a7b9f7255d591d16
+      md5: d23c7a2dd8d0238e907fb3376bde6f19
       size: 2574
   eda_facts:
     cmd: python experiments/build_eda_facts.py

@@ -56,7 +56,7 @@
   "aci_coverage_dff": 0.92,
   "naive1_fad_holdout_wins": 16,
   "panel_vintage": "2027-01",
-  "panel_hash_short": "aa55ae74e3c7",
+  "panel_hash_short": "644190abf434",
   "live_pairs_scored": 1334,
   "v2": {
     "data": {
@@ -117,7 +117,7 @@
         "vintage": "2027-01"
       },
       "panel_hash_short": {
-        "value": "aa55ae74e3c7",
+        "value": "644190abf434",
         "unit": "valor",
         "population": "panel",
         "source": "derivado por build_key_facts.py de las bases commiteadas",
