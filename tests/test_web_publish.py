@@ -49,6 +49,47 @@ def test_ledger_is_append_only_and_immutable(tmp_path, monkeypatch):
     assert len(pd.read_csv(tmp_path / "prospective" / "forecast_log.csv")) == 2
 
 
+def test_rerun_serves_what_the_ledger_froze(tmp_path, monkeypatch):
+    """Enero de 2027: el sitio sirvió 289 puntos distintos de los que el marcador calificará."""
+    monkeypatch.setattr(gwf, "REPORTS", tmp_path)
+    gwf._append_log([ROW])
+    rerun = [{**ROW, "days": 999, "hi95": 5000}, {**ROW, "category": "F2A", "days": 50}]
+    log = pd.read_csv(gwf._append_log(rerun))
+    served, replaced = gwf._serve_frozen(rerun, log)
+    assert served == [ROW, rerun[1]]
+    assert replaced == {"mexico/F1/FAD"}
+
+
+def test_stale_series_keep_the_recomputed_rows(tmp_path, monkeypatch):
+    monkeypatch.setattr(gwf, "REPORTS", tmp_path)
+    stale = {**ROW, "origin": "2022-04", "date": "2022-05-01"}
+    gwf._append_log([stale])
+    rows = [ROW, {**stale, "days": 777}]
+    served, replaced = gwf._serve_frozen(rows, pd.read_csv(gwf._append_log(rows)))
+    assert served == rows and replaced == set()
+
+
+def test_frozen_series_keep_the_provenance_of_their_own_run(tmp_path):
+    path = tmp_path / "meta.json"
+    path.write_text(
+        '{"series": {"a": {"last_month": "2027-01", "mase": 1}, "b": {"last_month": "2026-12", "mase": 1}}}'
+    )
+    new = {k: {"last_month": "2027-01", "mase": 2} for k in ("a", "b", "c")}
+    out = gwf._frozen_series_meta(new, {"a", "b"}, path)
+    assert [out[k]["mase"] for k in ("a", "b", "c")] == [1, 2, 2]
+
+
+@pytest.mark.parametrize("bad", [0.0, float("nan"), float("inf")])
+def test_a_broken_fit_is_a_numerical_failure_not_a_forecast(bad):
+    """China EB2 DFF: una predicción de 0 (= 1975) dio una banda de 594 años en producción."""
+    import numpy as np
+
+    history = np.array([14000.0, 15000.0, 17167.0])
+    gwf._assert_plausible("sarima", np.array([17100.0]), np.array([17167.0]), history)
+    with pytest.raises(np.linalg.LinAlgError):
+        gwf._assert_plausible("sarima", np.array([bad]), np.array([17167.0]), history)
+
+
 def test_ensemble_point_is_elementwise_median():
     import numpy as np
 

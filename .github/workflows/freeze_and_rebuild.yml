@@ -440,6 +440,11 @@ jobs:
       if: steps.run.outputs.rebuilt == 'true'
       env:
         GH_TOKEN: ${{ github.token }}   # AO8: gh issue create for the re-campaign trigger
+        # Los runners cambian de CPU entre corridas y OpenBLAS elige otro kernel en cada una: con el
+        # mismo panel, 231 de 1,164 pronosticos salian distintos. Kernel e hilos fijos.
+        OPENBLAS_CORETYPE: Haswell
+        OPENBLAS_NUM_THREADS: "1"
+        OMP_NUM_THREADS: "1"
       run: |
         set -eo pipefail
 

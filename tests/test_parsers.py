@@ -151,6 +151,9 @@ def test_eb_subcategories():
 def test_eb5_eras():
     assert classify_eb_category("5th") == "EB5"
     assert classify_eb_category("Targeted Employment Areas/Regional Centers") == "EB5_TEA"
+    # guion de fin de línea dentro de la palabra (2005-08, 2006-12, 2007-02): caía en EB5_RC
+    assert classify_eb_category("Targeted Employ- ment Areas/ Regional Centers") == "EB5_TEA"
+    assert classify_eb_category("Targeted Employ-ment Areas/Regional Centers") == "EB5_TEA"
     assert classify_eb_category("5th Pilot Programs") == "EB5_PILOT"
     assert classify_eb_category("5th\xa0Regional\xa0Center\n(I5 and R5)") == "EB5_RC"
     assert classify_eb_category("5th Non-Regional\xa0Center\n(C5 and T5)") == "EB5_NONRC"

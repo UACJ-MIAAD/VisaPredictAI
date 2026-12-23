@@ -78,6 +78,11 @@ BOOTSTRAP_MIN_CATALOG = {"FAD": 105, "DFF": 89}
 BOOTSTRAP_MIN_ELIGIBLE = {"FAD": 56, "DFF": 41}
 ELIGIBILITY_SCHEMA = 1
 SARIMA_STABILIZATION = "sarima_relaxed_stationarity_invertibility"
+# Un pronóstico a más de dos veces el recorrido histórico de la serie es un ajuste roto, no un
+# pronóstico. Medido sobre las 97 series: el máximo legítimo es 0.91 (China EB5_TEA FAD); el
+# fallo del corte 2026-12/2027-01 (China EB2 DFF, predicción 0 en el runner) superaba 4.
+MAX_DEVIATION_IN_SPANS = 2.0
+MIN_SPAN_DAYS = 365.0
 
 
 @dataclass(frozen=True)
@@ -231,7 +236,31 @@ def _holdout_preds(
         preds[name] = m.historical_forecasts(  # type: ignore[attr-defined]
             ts, start=split, forecast_horizon=1, stride=1, retrain=True, last_points_only=True, verbose=False
         )
+        one_step = preds[name].to_series()
+        observed = ts.to_series()
+        _assert_plausible(
+            f"{name} (hold-out)",
+            one_step.to_numpy(),
+            observed.shift(1).reindex(one_step.index).to_numpy(),
+            observed.to_numpy(),
+        )
     return ts, raw, preds
+
+
+class NumericalBreakdown(np.linalg.LinAlgError):
+    """El optimizador terminó sin excepción, pero el pronóstico no es creíble.
+
+    Hereda de ``LinAlgError`` para seguir la misma vía gobernada: un reintento con SARIMA
+    relajado y, si persiste, ausencia que detiene la publicación (completitud).
+    """
+
+
+def _assert_plausible(name: str, pred: np.ndarray, reference: np.ndarray, history: np.ndarray) -> None:
+    """Rechaza un pronóstico no finito o alejado de su referencia más de lo que cabe en la historia."""
+    limit = MAX_DEVIATION_IN_SPANS * max(float(history.max() - history.min()), MIN_SPAN_DAYS)
+    deviation = np.abs(np.asarray(pred, dtype=float) - reference)
+    if not np.isfinite(deviation).all() or float(deviation.max()) > limit:
+        raise NumericalBreakdown(f"{name}: desviación {float(np.max(deviation)):.0f} d > límite {limit:.0f} d")
 
 
 def _ensemble_point(values: list[np.ndarray]) -> np.ndarray:
@@ -364,7 +393,10 @@ def _compute_series_forecast(
     for name in model_set:
         m = _build_model(name, table, relaxed_sarima=relaxed_sarima)
         m.fit(ts)  # theta/ets/sarima no requieren covariables
-        fut.append(m.predict(HORIZON).to_series().to_numpy())
+        future = m.predict(HORIZON).to_series().to_numpy()
+        observed = ts.to_series().to_numpy()
+        _assert_plausible(f"{name} (futuro)", future, observed[-1], observed)
+        fut.append(future)
     point = _ensemble_point(fut)
     future_idx = pd.date_range(ts.end_time() + ts.freq, periods=HORIZON, freq=ts.freq)
 
@@ -682,6 +714,44 @@ def _append_log(rows: list[dict], model_version: str | dict[str, str] | None = "
     return log_path
 
 
+def _serve_frozen(rows: list[dict], log: pd.DataFrame) -> tuple[list[dict], set[str]]:
+    """Sustituye cada fila de la añada en vivo por la que YA estaba congelada en el ledger.
+
+    El ledger conserva la primera versión (``keep="first"``). Al repetir un corte, el recálculo
+    puede diferir (otro CPU, panel corregido) y el sitio acababa mostrando pronósticos que el
+    marcador nunca iba a calificar. Se sirve lo congelado. Las series sin dato en el último mes
+    conservan el recálculo: no se muestran como vigentes y su registro es de otra época.
+    Devuelve las filas a servir y las series cuyo registro difería del recálculo.
+    """
+    live = max(str(r["origin"]) for r in rows)
+    frozen = {tuple(str(r[k]) for k in LOG_KEYS): r for r in log[log["origin"].astype(str) == live].to_dict("records")}
+    served: list[dict] = []
+    replaced: set[str] = set()
+    for row in rows:
+        old = frozen.get(tuple(str(row[k]) for k in LOG_KEYS)) if str(row["origin"]) == live else None
+        if old is None:
+            served.append(row)
+            continue
+        new = {**row, **{c: int(old[c]) for c in ("days", *cone.BAND_COLS)}}
+        if new != row:
+            replaced.add(f"{row['country']}/{row['category']}/{row['table']}")
+        served.append(new)
+    return served, replaced
+
+
+def _frozen_series_meta(all_meta: dict, replaced: set[str], meta_path: Path) -> dict:
+    """La procedencia de una serie servida desde el registro es la de aquella corrida, si se conserva."""
+    if not replaced or not meta_path.exists():
+        return all_meta
+    previous = json.loads(meta_path.read_text()).get("series", {})
+    return {
+        key: previous[key]
+        if key in replaced and previous.get(key, {}).get("last_month") == meta.get("last_month")
+        else meta
+        for key, meta in all_meta.items()
+    }
+
+
 def run(as_of: str | None = None) -> tuple[Path, Path]:
     # Los avisos conocidos del ajuste, y sólo ésos: ver vp_model/noise.py. Antes esta línea
     # silenciaba cualquier aviso durante la publicación del corte, que es donde menos conviene.
@@ -771,12 +841,17 @@ def run(as_of: str | None = None) -> tuple[Path, Path]:
         log_path = _append_log(all_rows, model_version={t: r.name for t, r in manifest.items()}, as_of=as_of)
         # A-05: validar el ledger PERSISTIDO inmediatamente tras el append — una violacion
         # del contrato v2 (sello nulo, hash que no re-deriva, live imposible) impide publicar.
-        violations = ledger.validate(pd.read_csv(log_path))
+        persisted = pd.read_csv(log_path)
+        violations = ledger.validate(persisted)
         if violations:
             raise SystemExit("ABORT (ledger campeon viola el contrato v2 tras el append): " + "; ".join(violations))
         # La añada en vivo (as_of=None) es además la que sirve la web; el meta describe el
         # CSV vivo, así que un backfill histórico NO debe reescribirlo (C3).
         if as_of is None:
+            all_rows, replaced = _serve_frozen(all_rows, persisted)
+            all_meta = _frozen_series_meta(all_meta, replaced, meta_path)
+            if replaced:
+                log.warning("%d series se sirven desde el registro congelado: el recálculo difería", len(replaced))
             pd.DataFrame(all_rows)[WEB_COLS].to_csv(csv_path, index=False)
             # método derivado del manifiesto campeón (prod), no prosa congelada (C3)
             pretty = {"theta": "Theta", "ets": "ETS", "sarima": "SARIMA", "arima": "ARIMA", "kalman": "Kalman"}
