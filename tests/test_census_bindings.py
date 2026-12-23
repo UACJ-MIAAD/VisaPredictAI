@@ -24,6 +24,12 @@ def test_real_census_formats_without_retyping_numbers():
     )
 
 
+def test_series_binding_used_by_the_site_is_known():
+    """El web #138 estrenó {{census:n_series}} y este guardián lo rechazaba."""
+    values = real_values()
+    assert render_census("{{census:n_series}}", values) == str(values["n_series"])
+
+
 @pytest.mark.parametrize("source", ["{{census:typo}}", "{{census:n_obs:invalid}}", "{{census:date_last:comma}}"])
 def test_unknown_and_malformed_bindings_fail(source):
     with pytest.raises(ValueError):

@@ -26,8 +26,8 @@ stages:
       size: 3877
     - path: vp_data/categories.py
       hash: md5
-      md5: 2d3224af1481718f77cf1cfcff1d9623
-      size: 7233
+      md5: 633c5159f9af8b431b5677b1d8a8177a
+      size: 7444
     - path: vp_data/errors.py
       hash: md5
       md5: fbad403e68b3be98b56bd8f0f8af6f6d
@@ -60,8 +60,8 @@ stages:
       size: 12128
     - path: vp_data/categories.py
       hash: md5
-      md5: 2d3224af1481718f77cf1cfcff1d9623
-      size: 7233
+      md5: 633c5159f9af8b431b5677b1d8a8177a
+      size: 7444
     - path: vp_data/cleaning.py
       hash: md5
       md5: ee547a573b7a2c1b827874079c2a75bd
@@ -130,8 +130,8 @@ stages:
       size: 13450
     - path: vp_data/categories.py
       hash: md5
-      md5: 2d3224af1481718f77cf1cfcff1d9623
-      size: 7233
+      md5: 633c5159f9af8b431b5677b1d8a8177a
+      size: 7444
     - path: vp_data/config.py
       hash: md5
       md5: bcff71549585d0c5348da82f336b07df

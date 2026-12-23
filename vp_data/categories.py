@@ -76,7 +76,12 @@ EB_RULES: tuple[Rule, ...] = (
     Rule("EB5_UNRESERVED", _bare_set_aside, "set-aside sin sabor reconocido: reservado genérico"),
     Rule("EB5_UNRESERVED", _has("unreserved"), "EB-5 no reservado"),
     # 'targeted employment' CONTIENE 'regional center': debe probarse antes.
-    Rule("EB5_TEA", _has("targeted employment"), "áreas de empleo focalizado (pre-2015)"),
+    # 'employ- ment' y 'employ-ment': guion de fin de línea que la fuente dejó dentro de la palabra (2005-08, 2006-12, 2007-02).
+    Rule(
+        "EB5_TEA",
+        _has("targeted employment", "targeted employ- ment", "targeted employ-ment"),
+        "áreas de empleo focalizado (pre-2015)",
+    ),
     Rule("EB5_PILOT", _has("pilot prog"), "programas piloto; 'prog' tolera el typo 'progams' (2009-04)"),
     # 'non-regional center' CONTIENE 'regional center': debe probarse antes.
     Rule("EB5_NONRC", _has("non-regional center"), "split 2015-2022, lado no-centro regional"),

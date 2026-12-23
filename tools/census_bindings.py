@@ -41,6 +41,7 @@ def census_values(facts: dict, eda: dict) -> dict:
         raise ValueError("census: invalid regimes")
     return {
         **{key: facts[key] for key in ("n_obs", "n_obs_F", "n_months", "n_retro_events", "date_last")},
+        "n_series": facts["n_series_structural"],
         "regime_C": regime["C"],
         "dff_months": dff,
         **groups,
