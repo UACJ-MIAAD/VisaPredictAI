@@ -244,3 +244,34 @@ def test_extract_is_declared_as_a_dvc_dependency() -> None:
         consumes = any("scrape_" in d or d.endswith("build_panel.py") or d.endswith("build_database.py") for d in deps)
         if consumes and stage == "scrape":
             assert "vp_data/extract.py" in deps, stage
+
+
+# --- encabezados de país: la columna no puede desaparecer en silencio ---------------
+
+
+@pytest.mark.parametrize(
+    ("header", "country"),
+    [
+        ("allchargeabilityareas exceptthose listed", "row"),  # 2009-07: «Areas Except\nThose Listed» unido
+        ("all chargeability areas except hose listed", "row"),  # 2014-11, errata de la fuente
+        ("philipp-ines", "philippines"),  # 2009-06
+        ("phillipines", "philippines"),  # 2004-07 y 2006-02, errata de la fuente
+        ("ch", "china"),
+        ("in", "india"),
+        ("me", "mexico"),
+        ("ph", "philippines"),  # empleo 2005-01 a 2006-01
+        ("china-mainland born", "china"),
+    ],
+)
+def test_headers_that_once_lost_a_country_are_recognized(header: str, country: str) -> None:
+    df = _table("employment-based", header, [("1st", "C")])
+    assert extract.select_country_columns(df, extract.search_term(country)) == ("employment-based", header)
+    others = [c for c in ("row", "china", "india", "mexico", "philippines") if c != country]
+    assert all(extract.select_country_columns(df, extract.search_term(c)) is None for c in others)
+
+
+def test_an_unrecognized_country_header_is_reported_not_skipped() -> None:
+    countries = ("row", "china", "india", "mexico", "philippines")
+    assert extract.unknown_country_headers(_table("family", "mexxico", [("1st", "C")]), countries) == ["mexxico"]
+    for known in ("vietnam", "el salvador guatemala honduras", "dominican republic", "\xa0", "india"):
+        assert extract.unknown_country_headers(_table("family", known, [("1st", "C")]), countries) == []
