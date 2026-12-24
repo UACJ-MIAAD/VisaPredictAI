@@ -20,6 +20,7 @@ import json
 import re
 import subprocess
 import sys
+import venv
 from pathlib import Path
 
 import pytest
@@ -107,14 +108,83 @@ def test_el_gate_acredita_el_editable_y_el_toolchain() -> None:
         assert exigencia in cuerpo, f"no se acredita {exigencia}"
 
 
-@MODELADO
-def test_un_editable_que_apunta_a_otro_checkout_no_acredita() -> None:
-    """El caso real: el `ante` de R9 tiene el editable apuntando a otro worktree."""
-    r9 = Path("/Users/haowei/Documents/Anteproyecto/VisaPredictAI")
-    if not (r9 / "ante" / "bin" / "python").exists():
-        pytest.skip("el worktree R9 no está disponible")
-    problemas = el.acreditar_excepciones(r9 / "ante", RAIZ, {"pip": "26.1.2"}, ["visapredictai"])
-    assert any("editable apunta" in p or "vp_model` resuelve" in p for p in problemas), problemas
+def _checkout(alias: Path, real: Path) -> Path:
+    """Un árbol mínimo con `vp_model`, alcanzado por un enlace simbólico: el gate debe resolver las rutas."""
+    (real / "vp_model").mkdir(parents=True)
+    (real / "vp_model" / "__init__.py").write_text("", encoding="utf-8")
+    alias.symlink_to(real, target_is_directory=True)
+    return alias
+
+
+def _venv_con_editable(base: Path, declara: Path, importa: Path, *, editable: bool | None = True) -> Path:
+    """Un venv real con metadatos sintéticos: `direct_url.json` declara un árbol y el `.pth` importa ese u otro.
+
+    Con `editable=None` no hay `direct_url.json`: es el paquete instalado por nombre desde un índice."""
+    raiz = base / "ante"
+    venv.create(raiz, with_pip=False, symlinks=True)
+    (sitio,) = raiz.glob("lib/python*/site-packages")
+    for nombre, version in (("visapredictai", "1.0.0"), ("pip", "26.1.2")):
+        info = sitio / f"{nombre}-{version}.dist-info"
+        info.mkdir()
+        (info / "METADATA").write_text(f"Metadata-Version: 2.1\nName: {nombre}\nVersion: {version}\n", encoding="utf-8")
+    if editable is not None:
+        origen = {"url": declara.as_uri(), "dir_info": {"editable": editable}}
+        (sitio / "visapredictai-1.0.0.dist-info" / "direct_url.json").write_text(json.dumps(origen), encoding="utf-8")
+    (sitio / "visapredictai.pth").write_text(f"{importa}\n", encoding="utf-8")
+    return raiz
+
+
+@pytest.mark.parametrize(
+    ("declara", "importa", "editable", "esperados"),
+    [
+        pytest.param("propio", "propio", True, [], id="propio"),
+        pytest.param("ajeno", "ajeno", True, ["el editable apunta a", "`vp_model` resuelve a"], id="ajeno"),
+        pytest.param("ajeno", "propio", True, ["el editable apunta a"], id="solo-la-declaracion-es-ajena"),
+        pytest.param("propio", "ajeno", True, ["`vp_model` resuelve a"], id="solo-el-import-es-ajeno"),
+        pytest.param("propio", "roto", True, ["`vp_model` resuelve a None"], id="import-roto"),
+        pytest.param("propio", "propio", False, ["no está instalado como EDITABLE"], id="no-editable"),
+        pytest.param(
+            "propio",
+            "propio",
+            None,
+            ["no está instalado como EDITABLE", "el editable apunta a ''"],
+            id="sin-direct-url",
+        ),
+    ],
+)
+def test_solo_acredita_el_editable_de_este_checkout(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    declara: str,
+    importa: str,
+    editable: bool | None,
+    esperados: list[str],
+) -> None:
+    """★ Un editable de otro checkout firmaría código ajeno. El caso se construye aquí: medirlo sobre un
+    venv de la máquina hacía que la prueba fallara al reparar ese venv y se omitiera en CI."""
+    # El ajeno comparte prefijo Y nombre final con el propio: comparar cadenas o nombres no basta.
+    arboles = {
+        "propio": _checkout(tmp_path / "propio", tmp_path / "visa"),
+        "ajeno": _checkout(tmp_path / "ajeno", tmp_path / "visa-r9" / "visa"),
+        "roto": _checkout(tmp_path / "roto", tmp_path / "visa-rota"),
+    }
+    (arboles["roto"] / "vp_model" / "__init__.py").write_text("raise RuntimeError\n", encoding="utf-8")
+    monkeypatch.setenv("PYTHONPATH", str(arboles["ajeno"]))  # el runbook exporta uno: no puede influir
+    ante = _venv_con_editable(tmp_path, arboles[declara], arboles[importa], editable=editable)
+    # Raíz y venv llegan al mismo árbol por enlaces DISTINTOS: sin resolver los dos lados no coinciden.
+    (raiz := tmp_path / "raiz").symlink_to(tmp_path / "visa", target_is_directory=True)
+    problemas = el.acreditar_excepciones(ante, raiz, {"pip": "26.1.2"}, ["pip", "visapredictai"])
+    assert len(problemas) == len(esperados), problemas
+    for esperado in esperados:
+        assert any(esperado in p for p in problemas), problemas
+
+
+def test_sin_visapredictai_en_extras_solo_se_acredita_pip(tmp_path: Path) -> None:
+    propio = _checkout(tmp_path / "propio", tmp_path / "visa")
+    ajeno = _checkout(tmp_path / "ajeno", tmp_path / "visa-r9" / "visa")
+    ante = _venv_con_editable(tmp_path, ajeno, ajeno)
+    (problema,) = el.acreditar_excepciones(ante, propio, {"pip": "0.0"}, extras=["pip"])
+    assert "pip '26.1.2' ≠ el del lockset '0.0'" in problema
 
 
 # ═══════════════════════════════ B3 · se IMPORTA, no se busca
